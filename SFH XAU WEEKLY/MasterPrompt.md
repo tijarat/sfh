@@ -63,7 +63,14 @@ Using Python (`Pillow` / `PIL`), generate a professional 1200x675 (16:9) branded
 
 #### 2. Annotated Technical Charts (via `mplfinance` / `matplotlib`):
 - `gold-weekly-market-structure.png`: D1/W1 chart displaying the macro trendline, PWH, PWL, and major liquidity zones.
+- `gold-weekly-market-structure.jpg`: D1/W1 chart displaying the macro trendline, PWH, PWL, and major liquidity zones.
+- `gold-weekly-market-structure.webp`: D1/W1 chart displaying the macro trendline, PWH, PWL, and major liquidity zones.
 - `gold-4h-smc-order-block-setup.png`: 4H chart displaying the BOS/CHoCH, the unmitigated Order Block (colored box), the Fair Value Gap (shaded zone), and the Trade Setup box (Entry, SL, TP1, TP2).
+- `gold-4h-smc-order-block-setup.jpg`: 4H chart displaying the BOS/CHoCH, the unmitigated Order Block (colored box), the Fair Value Gap (shaded zone), and the Trade Setup box (Entry, SL, TP1, TP2).
+- `gold-4h-smc-order-block-setup.webp`: 4H chart displaying the BOS/CHoCH, the unmitigated Order Block (colored box), the Fair Value Gap (shaded zone), and the Trade Setup box (Entry, SL, TP1, TP2).
+-	`gold-weekly-analysis-[yymmdd]-title-image.png`
+-	`gold-weekly-analysis-[yymmdd]-title-image.jpg`
+-	`gold-weekly-analysis-[yymmdd]-title-image.webp`
 
 ---
 
@@ -100,9 +107,12 @@ SEO METADATA
 - **Target Focus Keyword:** `gold technical analysis`
 - **URL Slug:** `https://www.stockforexhub.com/[YYYY]/[MM]/weekly-gold-technical-analysis-forecast-[DD].html`
 - **Title image URL Slug:** `https://archive.org/details/gold-sfh-[yymmdd]`
-- **Title image download slug:** `https://archive.org/download/gold-sfh-[yymmdd]/gold-weekly-analysis-[yymmdd]-title-image.png`
-- **Image Market Structure slug:** `https://archive.org/download/gold-sfh-market-structure-[yymmdd]/gold-weekly-market-structure.png`
-- **Image Trade Setup slug:** `https://archive.org/download/gold-sfh-trade-setup-[yymmdd]/gold-4h-smc-order-block-setup.png`
+- **Images slugs:** 
+	--	`https://archive.org/download/gold-sfh-[yymmdd]/gold-weekly-analysis-[yymmdd]-title-image.webp`
+	--	`https://archive.org/download/gold-sfh-market-structure-[yymmdd]/gold-weekly-market-structure.webp`
+	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-4h-smc-order-block-setup.webp`
+	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-market-structure.webp`
+	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-analysis-[yymmdd]-title-image.webp`
 - **Symmetric Image Title:** `Title Image - Weekly Gold Technical Analysis & Forecast : [DD MMM – DD MMM YYYY]`
 - **Symmetric Image Market Structure:** `Market Structure - Weekly Gold Technical Analysis & Forecast : [DD MMM – DD MMM YYYY]`
 - **Symmetric Image Trade Setup:** `Trade Setup - Weekly Gold Technical Analysis & Forecast : [DD MMM – DD MMM YYYY]`
@@ -115,7 +125,7 @@ SEO METADATA
 - **Search Description (150 characters):** Crisp, keyword-dense snippet designed for high CTR on Google search results.
 - **Creator:** `StockForexHub.Com Archive`
 - **Two HTML paragraph for Archive.org:** Example Below.
-	<img href="[Title image download slug:]" alt="Gold Weekly Forecast - [yymmdd]" target="_blank"></img>
+	<img href="https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-analysis-261128-title-image.png]" alt="Gold Weekly Forecast - [yymmdd]" target="_blank"></img>
 	<h2>[Symmetric Article Title (H1):]<H2>
 	<p>[about 100 words paragraph]</p>
 	<p>[about 80 words paragraph](* at the end of 2nd paragraph) For detailed article visit <a href="[URL Slug:]">Stock Forex Hub</a></p>
