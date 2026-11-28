@@ -680,11 +680,23 @@ Present the report in this order:
 1. Title: [Company Name]([SYMBOL]): Stock Analysis & Research Report (i.e. Prosperity Weaving Mills Ltd (PRWM): Stock Analysis & Research Report
 2. Labels: Labels for Blogpost
 3. Search Description: Max 150 character for Blogspot
-4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url. after h2 and before <p> image link <img href="Slug for Title Image" alt="[symbol] Analysis"></img>. 
+4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url. after h2 and before <p> image link <img href="https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-image.webp" alt="[symbol] Analysis"></img>. 
 5. Slug for archive.org :  "https://archive.org/details/[company-name]-[symbol]-stock-analysis"
 6. Slug for BlogPost : "https://www.stockforexhub.com/[yyyy]/[mm]/[company-name]-[symbol]-stock-analysis.html"
 7. Slug for Title Image : "https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-bannner.jpg"
 8. Archive Image Title: "Title Image : [Company Name]([SYMBOL]): Stock Analysis & Research Report"
+9. Slug for Images : 
+	https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/[company-name]-[symbol]-title-banner.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/[company-name]-[symbol]-title-banner.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/[company-name]-[symbol]-title-banner.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/[company-name]-[symbol]-title-image.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/[company-name]-[symbol]-title-image.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/[company-name]-[symbol]-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/chart1_*_*.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/chart2_*_*.png	
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/chartn_*_*.png
+
 
 #### DOCX REPORT FORMAT
 

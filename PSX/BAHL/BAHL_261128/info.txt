@@ -1,12 +1,24 @@
-1. Title: Bank AL Habib Limited (BAHL): Stock Analysis & Research Report
+1. Title: Bank AL Habib Limited(BAHL): Stock Analysis & Research Report
 2. Labels: PSX, Stock Analysis, BAHL, Bank AL Habib, Commercial Banks, Trade Finance, Habib Group, High Dividend Stocks, Equity Research, Forensic Valuation, Banking Sector Pakistan
 3. Search Description: Deep research on Bank AL Habib (PSX: BAHL): ~20% trade finance share, PKR 2.6T deposits, 86% CASA, AAA rating, and 8.3% dividend yield thesis.
 4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url:
 <h2>Bank AL Habib Limited (PSX: BAHL) Institutional Equity Research & Valuation Report</h2>
-<img src="https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-banner.jpg" alt="BAHL Analysis"></img>
+<img href="https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-image.webp" alt="BAHL Analysis"></img>
 <p>Comprehensive forensic equity research and long-term investment valuation analysis on Bank AL Habib Limited (PSX: BAHL), Pakistan's premier trade finance commercial bank and AAA-rated financial fortress. This institutional research dossier covers full historical financial performance from CY2021 through CY2025, 9M 2026 earnings dynamics, a deposit base exceeding PKR 2.60 Trillion with an 86%+ CASA ratio, a nationwide footprint of 1,353 branches, non-performing loan infection tightly managed at 4.3% with a 174% provisioning coverage ratio, and an analysis of its sustainable 8.3%+ cash dividend yield. Download the complete institutional DOCX and PDF research dossier.</p>
 <p>Read the complete in-depth equity valuation report and financial model on StockForexHub: <a href="https://www.stockforexhub.com/2026/11/bank-al-habib-bahl-stock-analysis.html">https://www.stockforexhub.com/2026/11/bank-al-habib-bahl-stock-analysis.html</a>.</p>
 5. Slug for archive.org : "https://archive.org/details/bank-al-habib-bahl-stock-analysis"
 6. Slug for BlogPost : "https://www.stockforexhub.com/2026/11/bank-al-habib-bahl-stock-analysis.html"
-7. Slug for Title Image : "https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-banner.jpg"
-8. Archive Image Title: "Title Image : Bank AL Habib Limited (BAHL): Stock Analysis & Research Report"
+7. Slug for Title Image : "https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-bannner.jpg"
+8. Archive Image Title: "Title Image : Bank AL Habib Limited(BAHL): Stock Analysis & Research Report"
+9. Slug for Images : 
+	https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/bank-al-habib-bahl-title-banner.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/bank-al-habib-bahl-title-banner.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/bank-al-habib-bahl-title-banner.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/bank-al-habib-bahl-title-image.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/bank-al-habib-bahl-title-image.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/bank-al-habib-bahl-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/chart1_revenue_pat.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/chart2_deposits_casa_advances.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/chart3_peer_comparison.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/chart4_dividends_npl_coverage.png
