@@ -1,0 +1,14 @@
+{
+  "cftc_source": "CFTC.gov \u2013 Commitments of Traders, Futures Only, Legacy format",
+  "cftc_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+  "as_of_date": "2026-11-17",
+  "official_release_date": "2026-11-20",
+  "official_release_time_et": "15:30 EST",
+  "price_source": "Yahoo Finance \u2013 NZDUSD=X daily OHLC",
+  "price_symbol": "NZDUSD=X",
+  "price_bars_verified": 530,
+  "price_range": "Oct 2024 \u2013 Nov 2026",
+  "data_retrieved_final_pkt": "Saturday, 21 November 2026, 09:47 PKT",
+  "data_retrieved_final_utc": "Saturday, 21 November 2026, 04:47 UTC",
+  "notes": "CFTC data retrieved via direct download from deacmesf.htm; regular Friday 20 Nov release. Price data via Yahoo Finance."
+}

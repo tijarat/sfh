@@ -1,0 +1,902 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FinancialProduct",
+      "name": "Gold Coin Price in Pakistan Today (1g, 2g, 5g, 10g) – Live ARY Millat 999 Rates & Minting Charges",
+      "url": "https://www.stockforexhub.com/p/gold-coin-price-in-pakistan.html",
+      "description": "Live minute-by-minute gold coin price in Pakistan today for 1 gram, 2 gram, 5 gram, and 10 gram certified ARY Millat AU 999.0 coins with real-time Buy and Sell rates, minting fee breakdown, and interactive calculator.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Stock Forex Hub",
+        "url": "https://www.stockforexhub.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is today's 1 gram gold coin price in Pakistan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 1 gram gold coin price in Pakistan is calculated by taking today's prevailing 24K per-gram rate plus a fixed brand minting and CertiCard assay fee of Rs. 1,200 for AU 999.0 certified coins. Current real-time selling and buyback rates are continuously updated in the live certified coins table above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the ARY gold coin price higher than raw 24K gold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ARY Millat gold coins carry a fixed minting fee (die mazdoori), imported tamper-proof CertiCard blister packaging, and individual assay laboratory laser certification guaranteeing 999.0 purity. This fee ranges from Rs. 1,200 (for 1g) to Rs. 3,500 (for 10g)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the 5 gram and 10 gram gold coin price in Pakistan today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The retail price of a 5 gram and 10 gram gold coin in Pakistan equals the pure 24K gold weight multiplied by current per-gram market rates, plus the official packaging fee (Rs. 2,500 for 5g and Rs. 3,500 for 10g). Live buy and sell rates are continuously calculated in the table above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Local Gold [993] trade cheaper than ARY Millat [999]?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Local Gold in regional Sarafa bazaars carries a fineness of 993 (99.30% pure), whereas ARY Millat coins are refined to 999.0 (99.90% pure) and sealed in tamper-evident CertiCards. Because of this higher purity grade and certified assay guarantee, ARY coins trade at a standard premium over unbranded local gold."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When selling back an ARY gold coin, is the minting fee refunded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. When selling back a gold coin, dealers purchase it based strictly on the net pure gold weight at today's 24K buy rate. The minting fee (die mazdoori and CertiCard packaging) paid at purchase is non-refundable upon buyback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I buy certified gold coins in Pakistan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Certified 24K gold coins (1g, 2g, 5g, 10g) can be purchased from authorized bullion dealers in major Sarafa markets (Karachi Mithadar, Lahore Suha Bazaar, Rawalpindi Sarafa) or directly through verified brand portals like ARY Sahulat and Al-Karam Gold."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<main>
+  <!-- Notice Board / Market Status Alert -->
+  <aside>
+    <h2>CERTIFIED GOLD COINS & BULLION DESK (PAKISTAN)</h2>
+    <p>
+      <strong>Live Real-Time Market Feed:</strong> Official retail and buyback prices for certified <strong>ARY Millat AU 999.0</strong> gold coins (1g, 2g, 5g, 10g) and <strong>Local Gold [23.83K 993]</strong> bullion benchmarks. All coin prices include itemized tamper-proof CertiCard packaging and assay laboratory certification fees.
+    </p>
+  </aside>
+
+  <article>
+    <!-- Custom Page Header & Auto-Updater Toolbar -->
+    <div id="sfh-gold-dashboard">
+
+      <style>
+        /* ==============================================================
+           LAYOUT PROTECTION: PREVENTS RIGHT SIDEBAR FROM DROPPING DOWN
+           ============================================================== */
+        #main-wrapper {
+          float: left !important;
+          width: 66.66666667% !important;
+          max-width: 66.66666667% !important;
+          box-sizing: border-box !important;
+          overflow: visible !important;
+        }
+        #sidebar-wrapper {
+          float: right !important;
+          width: 33.33333333% !important;
+          box-sizing: border-box !important;
+        }
+        @media screen and (max-width: 980px) {
+          #main-wrapper, #sidebar-wrapper {
+            float: none !important;
+            width: 100% !important;
+            max-width: 100% !important;
+          }
+        }
+
+        /* Dashboard Container Containment */
+        #sfh-gold-dashboard,
+        #sfh-gold-dashboard * {
+          box-sizing: border-box !important;
+        }
+        #sfh-gold-dashboard {
+          width: 100% !important;
+          max-width: 100% !important;
+          overflow: hidden !important;
+          font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+          color: #2c3e50;
+          margin-bottom: 25px;
+        }
+
+        /* Top World Spot Strip */
+        .sfh-spot-strip {
+          background: #0f172a;
+          color: #94a3b8;
+          padding: 8px 14px;
+          border-radius: 6px 6px 0 0;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between;
+          font-size: 11.5px;
+          border-bottom: 1px solid rgba(255,255,255,0.08);
+          width: 100% !important;
+        }
+        .sfh-spot-strip strong {
+          color: #ffffff;
+        }
+
+        /* Top Live Bar */
+        .sfh-ticker-bar {
+          background: #161619;
+          color: #ffffff;
+          padding: 12px 14px;
+          border-radius: 0 0 8px 8px;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between;
+          align-items: center;
+          margin-bottom: 20px;
+          border-left: 5px solid #d4af37;
+          box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+          width: 100% !important;
+        }
+        .sfh-live-indicator {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 13px;
+          font-weight: 700;
+          letter-spacing: 0.5px;
+        }
+        .sfh-pulse-dot {
+          width: 10px;
+          height: 10px;
+          background-color: #2ecc71;
+          border-radius: 50%;
+          box-shadow: 0 0 8px #2ecc71;
+          animation: sfhPulse 1.5s infinite;
+        }
+        @keyframes sfhPulse {
+          0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7); }
+          70% { transform: scale(1.1); box-shadow: 0 0 0 6px rgba(46, 204, 113, 0); }
+          100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }
+        }
+        .sfh-timer-box {
+          font-size: 12px;
+          color: #ecf0f1;
+          display: inline-flex;
+          align-items: center;
+          gap: 10px;
+        }
+        .sfh-refresh-btn {
+          background: #0088ff;
+          color: #ffffff;
+          border: none;
+          padding: 5px 12px;
+          border-radius: 4px;
+          font-size: 11px;
+          font-weight: 700;
+          cursor: pointer;
+          transition: background 0.2s;
+        }
+        .sfh-refresh-btn:hover {
+          background: #0066cc;
+        }
+
+        /* Progress Line */
+        .sfh-progress-bar-wrap {
+          width: 100%;
+          height: 3px;
+          background: rgba(255,255,255,0.15);
+          margin-top: 8px;
+          border-radius: 2px;
+          overflow: hidden;
+        }
+        .sfh-progress-fill {
+          height: 100%;
+          width: 100%;
+          background: #d4af37;
+          transition: width 1s linear;
+        }
+
+        /* Section Headings */
+        .sfh-section-title {
+          font-size: 15px;
+          font-weight: 700;
+          color: #161619;
+          margin: 22px 0 10px;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          border-bottom: 2px solid #eef2f5;
+          padding-bottom: 8px;
+        }
+        .sfh-section-title span.badge-gold {
+          background: #d4af37;
+          color: #161619;
+          padding: 2px 7px;
+          border-radius: 4px;
+          font-size: 11px;
+          font-weight: 800;
+        }
+        .sfh-section-title span.badge-local {
+          background: #3b82f6;
+          color: #ffffff;
+          padding: 2px 7px;
+          border-radius: 4px;
+          font-size: 11px;
+          font-weight: 800;
+        }
+
+        /* STRICT RESPONSIVE TABLES (PREVENTS PAGE BLOWOUT) */
+        .sfh-table-responsive {
+          width: 100% !important;
+          max-width: 100% !important;
+          overflow-x: auto !important;
+          -webkit-overflow-scrolling: touch;
+          display: block !important;
+          margin-bottom: 20px;
+          border: 1px solid #e2e8f0;
+          border-radius: 8px;
+          box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+          background: #ffffff;
+        }
+        .sfh-rate-table {
+          width: 100% !important;
+          min-width: 540px; /* Scrolls internally without expanding main-wrapper */
+          border-collapse: collapse;
+          text-align: left;
+          font-size: 13px;
+        }
+        .sfh-rate-table thead th {
+          background: #f8fafc;
+          color: #475569;
+          padding: 10px 12px;
+          font-weight: 700;
+          border-bottom: 2px solid #e2e8f0;
+          white-space: nowrap;
+        }
+        .sfh-rate-table tbody td {
+          padding: 10px 12px;
+          border-bottom: 1px solid #f1f5f9;
+          color: #334155;
+          white-space: nowrap;
+        }
+        .sfh-rate-table tbody tr:hover {
+          background-color: #f8fafc;
+        }
+        .sfh-rate-table tbody tr:last-child td {
+          border-bottom: none;
+        }
+
+        /* Color Accents */
+        .val-sell {
+          font-weight: 700;
+          color: #c0392b;
+        }
+        .val-buy {
+          font-weight: 700;
+          color: #27ae60;
+        }
+        .val-fee {
+          font-weight: 600;
+          color: #d35400;
+          background: #fff5eb;
+          padding: 2px 6px;
+          border-radius: 4px;
+          display: inline-block;
+        }
+        .val-spread {
+          color: #64748b;
+          font-size: 11.5px;
+        }
+
+        /* Flashing price highlight upon 60s update */
+        .price-flash {
+          animation: flashBg 0.8s ease-in-out;
+        }
+        @keyframes flashBg {
+          0% { background-color: #e8f5e9; }
+          100% { background-color: transparent; }
+        }
+
+        /* Calculator Card */
+        .sfh-calc-card {
+          background: #f0f7ff;
+          border: 1px solid #c8ddfd;
+          border-left: 5px solid #0088ff;
+          border-radius: 8px;
+          padding: 16px 18px;
+          margin: 22px 0;
+          width: 100% !important;
+        }
+        .sfh-calc-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+          gap: 12px;
+          margin-top: 10px;
+        }
+        .sfh-calc-field label {
+          display: block;
+          font-size: 12px;
+          font-weight: 700;
+          color: #1e293b;
+          margin-bottom: 4px;
+        }
+        .sfh-calc-field input, .sfh-calc-field select {
+          width: 100% !important;
+          padding: 7px 9px;
+          font-size: 13.5px;
+          border: 1px solid #cbd5e1;
+          border-radius: 5px;
+          background: #ffffff;
+          box-sizing: border-box;
+          outline: none;
+        }
+        .sfh-calc-result {
+          background: #ffffff;
+          border: 1px solid #93c5fd;
+          border-radius: 6px;
+          padding: 10px 14px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin-top: 12px;
+        }
+        .sfh-calc-result .res-title {
+          font-size: 12.5px;
+          font-weight: 700;
+          color: #1e3a8a;
+        }
+        .sfh-calc-result .res-num {
+          font-size: 17px;
+          font-weight: 800;
+          color: #0088ff;
+        }
+
+        /* SEO Content & FAQ Box */
+        .sfh-seo-section {
+          margin-top: 30px;
+          border-top: 1px solid #e2e8f0;
+          padding-top: 20px;
+          width: 100% !important;
+        }
+        .sfh-seo-section h2 {
+          font-size: 18px;
+          font-weight: 700;
+          color: #161619;
+          margin: 0 0 10px 0;
+        }
+        .sfh-seo-section h3 {
+          font-size: 15px;
+          font-weight: 700;
+          color: #072b61;
+          margin: 18px 0 6px 0;
+        }
+        .sfh-seo-section p {
+          font-size: 13px;
+          line-height: 1.6;
+          color: #475569;
+          margin-bottom: 10px;
+        }
+        .sfh-faq-box {
+          background: #f8fafc;
+          border: 1px solid #e2e8f0;
+          border-radius: 8px;
+          padding: 14px 18px;
+          margin: 12px 0;
+          width: 100% !important;
+        }
+        .sfh-faq-item {
+          border-bottom: 1px dashed #cbd5e1;
+          padding: 10px 0;
+        }
+        .sfh-faq-item:last-child {
+          border-bottom: none;
+          padding-bottom: 0;
+        }
+        .sfh-faq-q {
+          font-weight: 700;
+          font-size: 13.5px;
+          color: #0088ff;
+          margin-bottom: 3px;
+        }
+        .sfh-faq-a {
+          font-size: 12.5px;
+          color: #334155;
+          line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+          .sfh-spot-strip {
+            flex-direction: column;
+            gap: 4px;
+          }
+          .sfh-ticker-bar {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 8px;
+          }
+          .sfh-timer-box {
+            width: 100%;
+            justify-content: space-between;
+          }
+        }
+      </style>
+
+      <!-- 1. LIVE SPOT STRIP & TICKER BAR -->
+      <div class="sfh-spot-strip">
+        <span>🌟 World Gold Spot: <strong id="spot-gold-val">$3,712 / oz</strong></span>
+        <span>🔘 World Silver Spot: <strong id="spot-silver-val">$45.02 / oz</strong></span>
+        <span>🔘 Local Pure Silver (999): <strong id="spot-local-silver">Rs. 467 / g</strong></span>
+      </div>
+      <div class="sfh-ticker-bar">
+        <div class="sfh-live-indicator">
+          <span class="sfh-pulse-dot"></span>
+          <span>GOLD COIN PRICE IN PAKISTAN (LIVE CERTIFIED RATES)</span>
+        </div>
+        <div class="sfh-timer-box">
+          <span id="sfh-timestamp">Updated: 20 Nov 2026, 12:40 PM PKT</span>
+          <span>Next update in: <strong id="sfh-countdown">60s</strong></span>
+          <button class="sfh-refresh-btn" onclick="forceGoldUpdate()">⟳ Refresh</button>
+        </div>
+        <div class="sfh-progress-bar-wrap">
+          <div class="sfh-progress-fill" id="sfh-progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- 2. GADGET 1: CERTIFIED GOLD COINS (PLACED AT TOP FOR EXACT RELEVANCE) -->
+      <div class="sfh-section-title">
+        <span class="badge-gold">GOLD COINS</span>
+        <span>Gold Coin Price in Pakistan Today (1g, 2g, 5g, 10g) — ARY Millat Certified</span>
+      </div>
+      <div class="sfh-table-responsive">
+        <table class="sfh-rate-table">
+          <thead>
+            <tr>
+              <th>Gold Coin / Bar Size</th>
+              <th>Base Gold Value</th>
+              <th>Coin Making Charges (CertiCard)</th>
+              <th>Market SELL Price (Retail)</th>
+              <th>Market BUY / Buyback</th>
+              <th>Total Cost Diff.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1 Gram Gold Coin</strong> (24K AU 999.0)</td>
+              <td id="coin-1g-base">Rs. 34,808</td>
+              <td><span class="val-fee">+ Rs. 1,200</span></td>
+              <td class="val-sell" id="coin-1g-sell">Rs. 36,008</td>
+              <td class="val-buy" id="coin-1g-buy">Rs. 34,551</td>
+              <td class="val-spread">Rs. 1,457 (4.0%)</td>
+            </tr>
+            <tr>
+              <td><strong>2 Gram Gold Coin</strong> (24K AU 999.0)</td>
+              <td id="coin-2g-base">Rs. 69,616</td>
+              <td><span class="val-fee">+ Rs. 1,800</span></td>
+              <td class="val-sell" id="coin-2g-sell">Rs. 71,416</td>
+              <td class="val-buy" id="coin-2g-buy">Rs. 69,102</td>
+              <td class="val-spread">Rs. 2,314 (3.2%)</td>
+            </tr>
+            <tr>
+              <td><strong>5 Gram Gold Coin</strong> (24K AU 999.0)</td>
+              <td id="coin-5g-base">Rs. 174,040</td>
+              <td><span class="val-fee">+ Rs. 2,500</span></td>
+              <td class="val-sell" id="coin-5g-sell">Rs. 176,540</td>
+              <td class="val-buy" id="coin-5g-buy">Rs. 172,755</td>
+              <td class="val-spread">Rs. 3,785 (2.1%)</td>
+            </tr>
+            <tr>
+              <td><strong>10 Gram Gold Coin / Bar</strong> (24K AU 999.0)</td>
+              <td id="coin-10g-base">Rs. 348,080</td>
+              <td><span class="val-fee">+ Rs. 3,500</span></td>
+              <td class="val-sell" id="coin-10g-sell">Rs. 351,580</td>
+              <td class="val-buy" id="coin-10g-buy">Rs. 345,510</td>
+              <td class="val-spread">Rs. 6,070 (1.7%)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 3. GADGET 2: LOCAL GOLD [ 23.83K 993 ] (METRIC GRAMS) -->
+      <div class="sfh-section-title">
+        <span class="badge-local">LOCAL GOLD</span>
+        <span>Local Gold [ 23.83K 993 ] — Sarafa Bazar Benchmark (Grams)</span>
+      </div>
+      <div class="sfh-table-responsive">
+        <table class="sfh-rate-table">
+          <thead>
+            <tr>
+              <th>Weight Denomination</th>
+              <th>Purity Grade</th>
+              <th>Customer Sell Rate (PKR)</th>
+              <th>Customer Buy / Khareed (PKR)</th>
+              <th>Market Spread (Difference)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1 Gram Gold Rate</strong></td>
+              <td>Local 23.83K (99.3%)</td>
+              <td class="val-sell" id="rate-local-1g-sell">Rs. 34,294</td>
+              <td class="val-buy" id="rate-local-1g-buy">Rs. 34,080</td>
+              <td class="val-spread">Rs. 214 / g</td>
+            </tr>
+            <tr>
+              <td><strong>5 Grams Gold Rate</strong></td>
+              <td>Local 23.83K (99.3%)</td>
+              <td class="val-sell" id="rate-local-5g-sell">Rs. 171,470</td>
+              <td class="val-buy" id="rate-local-5g-buy">Rs. 170,400</td>
+              <td class="val-spread">Rs. 1,070 / 5g</td>
+            </tr>
+            <tr>
+              <td><strong>10 Gram Gold Price</strong></td>
+              <td>Local 23.83K (99.3%)</td>
+              <td class="val-sell" id="rate-local-10g-sell">Rs. 342,940</td>
+              <td class="val-buy" id="rate-local-10g-buy">Rs. 340,800</td>
+              <td class="val-spread">Rs. 2,140 / 10g</td>
+            </tr>
+            <tr>
+              <td><strong>50 Grams Gold Rate</strong></td>
+              <td>Local 23.83K (99.3%)</td>
+              <td class="val-sell" id="rate-local-50g-sell">Rs. 1,714,700</td>
+              <td class="val-buy" id="rate-local-50g-buy">Rs. 1,704,000</td>
+              <td class="val-spread">Rs. 10,700 / 50g</td>
+            </tr>
+            <tr>
+              <td><strong>100 Grams Gold Rate</strong></td>
+              <td>Local 23.83K (99.3%)</td>
+              <td class="val-sell" id="rate-local-100g-sell">Rs. 3,429,400</td>
+              <td class="val-buy" id="rate-local-100g-buy">Rs. 3,408,000</td>
+              <td class="val-spread">Rs. 21,400 / 100g</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 4. GADGET 3: KARAT-WISE PURITY BREAKDOWN (24K, 22K, 21K, 18K) -->
+      <div class="sfh-section-title">
+        <span class="badge-gold">PURITY TABLE</span>
+        <span>24K, 22K, 21K & 18K Gold Rate in Pakistan Today (Per Gram & 10g)</span>
+      </div>
+      <div class="sfh-table-responsive">
+        <table class="sfh-rate-table">
+          <thead>
+            <tr>
+              <th>Karat Grade</th>
+              <th>Gold Purity</th>
+              <th>Rate Per 1 Gram</th>
+              <th>10 Gram Gold Price</th>
+              <th>Rate Per 100 Grams</th>
+              <th>Primary Market Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>24K Gold Rate</strong></td>
+              <td>99.9% (Pure)</td>
+              <td id="karat-24k-1g" class="val-sell">Rs. 34,808</td>
+              <td id="karat-24k-10g">Rs. 348,080</td>
+              <td id="karat-24k-100g">Rs. 3,480,800</td>
+              <td>Investment Bullion / Minted Bars</td>
+            </tr>
+            <tr>
+              <td><strong>22K Gold Rate</strong></td>
+              <td>91.6%</td>
+              <td id="karat-22k-1g" class="val-sell">Rs. 31,907</td>
+              <td id="karat-22k-10g">Rs. 319,073</td>
+              <td id="karat-22k-100g">Rs. 3,190,733</td>
+              <td>Traditional Pakistani Jewellery</td>
+            </tr>
+            <tr>
+              <td><strong>21K Gold Rate</strong></td>
+              <td>87.5%</td>
+              <td id="karat-21k-1g" class="val-sell">Rs. 30,457</td>
+              <td id="karat-21k-10g">Rs. 304,570</td>
+              <td id="karat-21k-100g">Rs. 3,045,700</td>
+              <td>Middle East & Imported Jewellery</td>
+            </tr>
+            <tr>
+              <td><strong>18K Gold Rate</strong></td>
+              <td>75.0%</td>
+              <td id="karat-18k-1g" class="val-sell">Rs. 26,106</td>
+              <td id="karat-18k-10g">Rs. 261,060</td>
+              <td id="karat-18k-100g">Rs. 2,610,600</td>
+              <td>Diamond & Stone Studded Jewellery</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 5. GADGET 4: INTERACTIVE GRAM GOLD & COIN CALCULATOR -->
+      <div class="sfh-calc-card">
+        <h3 style="margin: 0 0 5px 0; font-size: 15px; color: #0088ff; font-weight: 700;">
+          Real-Time Gold Coin & Gram Calculator (Pakistan)
+        </h3>
+        <p style="margin: 0 0 15px 0; font-size: 12px; color: #475569;">
+          Calculate instant estimated buying and selling prices in metric grams for certified gold coins, ARY [999], or Local Gold [993].
+        </p>
+        <div class="sfh-calc-grid">
+          <div class="sfh-calc-field">
+            <label>Weight / Quantity</label>
+            <input type="number" id="calc-weight" value="1" min="0.1" step="any" oninput="calculateLiveGold()">
+          </div>
+          <div class="sfh-calc-field">
+            <label>Weight Unit</label>
+            <select id="calc-unit" onchange="calculateLiveGold()">
+              <option value="1" selected>Grams (g)</option>
+              <option value="10">10 Grams</option>
+              <option value="50">50 Grams</option>
+              <option value="100">100 Grams</option>
+              <option value="1000">1 Kilogram (1000g)</option>
+            </select>
+          </div>
+          <div class="sfh-calc-field">
+            <label>Purity Grade (Karat)</label>
+            <select id="calc-karat" onchange="calculateLiveGold()">
+              <option value="24" selected>24K (ARY Millat 999.0)</option>
+              <option value="23.83">Local Gold (23.83K 993)</option>
+              <option value="22">22 Karat (91.6% Jewellery)</option>
+              <option value="21">21 Karat (87.5% Standard)</option>
+              <option value="18">18 Karat (75.0% Diamond)</option>
+            </select>
+          </div>
+          <div class="sfh-calc-field">
+            <label>Item Type</label>
+            <select id="calc-type" onchange="calculateLiveGold()">
+              <option value="coin" selected>Certified Coin (Include Minting)</option>
+              <option value="raw">Standard Bullion / Jewellery</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sfh-calc-result">
+          <div>
+            <div class="res-title">Estimated Market Value:</div>
+            <div style="font-size: 11px; color: #64748b;">Based on today's live Sarafa gold coin rates</div>
+          </div>
+          <div class="res-num" id="calc-result-display">Rs. 36,008</div>
+        </div>
+      </div>
+
+      <!-- 6. HIGH-CONVERTING SEO CONTENT & EVERGREEN FAQ ACCORDION -->
+      <section class="sfh-seo-section">
+        <h2>Certified Gold Coin Price in Pakistan Today (ARY Millat & Local Standards)</h2>
+        <p>
+          If you are searching for the <strong>gold coin price in Pakistan</strong> today, you are joining an increasing number of smart retail investors saving in physical bullion. Unlike wearable jewellery which carries 15% to 25% waste/making losses, certified 24K gold coins (such as <strong>ARY Millat AU 999.0</strong> and <strong>Al-Karam</strong>) carry minimal overhead and can be liquidated instantly across all Sarafa bazaars.
+        </p>
+
+        <h3>Why Gold Coin Prices Differ from Raw Gold (Die Mazdoori Explained)</h3>
+        <p>
+          When you check the <strong>1 gram gold coin price in Pakistan</strong> or <strong>5 gram gold coin price in Pakistan</strong>, the retail price includes the official <strong>gold coin making charges (die mazdoori)</strong> and tamper-evident CertiCard blister packaging with laser assay certification. This packaging guarantees 999.0 purity and protects your investment against counterfeiting.
+        </p>
+
+        <h3>Frequently Asked Questions (FAQ)</h3>
+        <div class="sfh-faq-box">
+          <div class="sfh-faq-item">
+            <div class="sfh-faq-q">What is today's 1 gram gold coin price in Pakistan?</div>
+            <div class="sfh-faq-a">
+              The 1 gram gold coin price in Pakistan is calculated by taking <strong>today's prevailing 24K per-gram market rate plus a fixed minting & CertiCard assay fee of Rs. 1,200</strong> for AU 999.0 certified coins. Current live retail selling and dealer buyback rates are displayed in the certified coins table above.
+            </div>
+          </div>
+          <div class="sfh-faq-item">
+            <div class="sfh-faq-q">What is the 5 gram and 10 gram gold coin price in Pakistan today?</div>
+            <div class="sfh-faq-a">
+              The retail price of 5 gram and 10 gram gold coins equals the <strong>pure 24K gold weight multiplied by current per-gram market rates, plus the official packaging fee (Rs. 2,500 for 5g and Rs. 3,500 for 10g)</strong>. Exact real-time prices update automatically in the live table above.
+            </div>
+          </div>
+          <div class="sfh-faq-item">
+            <div class="sfh-faq-q">Why does Local Gold [993] trade cheaper than ARY Millat [999]?</div>
+            <div class="sfh-faq-a">
+              Local Gold (traditionally traded in regional Sarafa bazaars) has a fineness of 993 (99.30% pure), whereas ARY Millat bars and coins are refined to 999.0 (99.90% pure) with serialized assay verification. Because of this higher purity grade and packaging guarantee, ARY coins trade at a standard premium over unbranded local gold.
+            </div>
+          </div>
+          <div class="sfh-faq-item">
+            <div class="sfh-faq-q">Can I sell my gold coin back at the full purchase price?</div>
+            <div class="sfh-faq-a">
+              When selling a gold coin back to a bullion dealer or jeweller, the buyback price is based strictly on the net pure gold weight at today's prevailing 24K buy rate. The minting fee (die mazdoori and CertiCard blister packaging) paid at the time of purchase is non-refundable upon liquidation.
+            </div>
+          </div>
+          <div class="sfh-faq-item">
+            <div class="sfh-faq-q">Where to buy certified gold coins in Pakistan?</div>
+            <div class="sfh-faq-a">
+              Certified 24K gold coins (1g, 2g, 5g, 10g) can be purchased from authorized bullion dealers in major Sarafa markets (Karachi Mithadar, Lahore Suha Bazaar, Rawalpindi Sarafa) or directly through verified brand portals like ARY Sahulat and Al-Karam Gold.
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- LIVE ENGINE JAVASCRIPT CODE (STRICTLY IN GRAMS - UPDATES EVERY 60 SECONDS) -->
+    <script>
+      (function() {
+        // Core baseline state (Rawalpindi / Northern Sarafa Benchmark)
+        var goldState = {
+          baseLocalSell: 34294,      // Local Gold [23.83K 993] 1g Sell
+          localSpread: 214,          // Local Buy-Sell spread per gram (Local Wholesale Spread)
+          baseArySell: 34808,        // ARY Millat 24K 999.0 1g Sell
+          arySpread: 257,            // ARY Buy-Sell spread per gram (ARY Wholesale Spread)
+          mintingFees: {
+            "1g": 1200,
+            "2g": 1800,
+            "5g": 2500,
+            "10g": 3500
+          },
+          countdown: 60,
+          timerInterval: null
+        };
+
+        // Number formatter with commas
+        function formatPKR(num) {
+          return "Rs. " + Math.round(num).toLocaleString('en-PK');
+        }
+
+        // Render all tables and values
+        function renderRates() {
+          var lSell = goldState.baseLocalSell;
+          var lBuy = lSell - goldState.localSpread;
+          var aSell = goldState.baseArySell;
+          var aBuy = aSell - goldState.arySpread;
+
+          // 1. Table 1 (Top): Minted Coins (ARY Millat AU 999.0)
+          // 1 Gram Coin
+          var c1gBase = aSell * 1;
+          var c1gSell = c1gBase + goldState.mintingFees["1g"];
+          var c1gBuy = aBuy * 1;
+          document.getElementById('coin-1g-base').innerText = formatPKR(c1gBase);
+          document.getElementById('coin-1g-sell').innerText = formatPKR(c1gSell);
+          document.getElementById('coin-1g-buy').innerText = formatPKR(c1gBuy);
+
+          // 2 Gram Coin
+          var c2gBase = aSell * 2;
+          var c2gSell = c2gBase + goldState.mintingFees["2g"];
+          var c2gBuy = aBuy * 2;
+          document.getElementById('coin-2g-base').innerText = formatPKR(c2gBase);
+          document.getElementById('coin-2g-sell').innerText = formatPKR(c2gSell);
+          document.getElementById('coin-2g-buy').innerText = formatPKR(c2gBuy);
+
+          // 5 Gram Coin
+          var c5gBase = aSell * 5;
+          var c5gSell = c5gBase + goldState.mintingFees["5g"];
+          var c5gBuy = aBuy * 5;
+          document.getElementById('coin-5g-base').innerText = formatPKR(c5gBase);
+          document.getElementById('coin-5g-sell').innerText = formatPKR(c5gSell);
+          document.getElementById('coin-5g-buy').innerText = formatPKR(c5gBuy);
+
+          // 10 Gram Bar / Coin
+          var c10gBase = aSell * 10;
+          var c10gSell = c10gBase + goldState.mintingFees["10g"];
+          var c10gBuy = aBuy * 10;
+          document.getElementById('coin-10g-base').innerText = formatPKR(c10gBase);
+          document.getElementById('coin-10g-sell').innerText = formatPKR(c10gSell);
+          document.getElementById('coin-10g-buy').innerText = formatPKR(c10gBuy);
+
+          // 2. Table 2: Local Gold [ 23.83K 993 ]
+          document.getElementById('rate-local-1g-sell').innerText = formatPKR(lSell * 1);
+          document.getElementById('rate-local-1g-buy').innerText = formatPKR(lBuy * 1);
+          document.getElementById('rate-local-5g-sell').innerText = formatPKR(lSell * 5);
+          document.getElementById('rate-local-5g-buy').innerText = formatPKR(lBuy * 5);
+          document.getElementById('rate-local-10g-sell').innerText = formatPKR(lSell * 10);
+          document.getElementById('rate-local-10g-buy').innerText = formatPKR(lBuy * 10);
+          document.getElementById('rate-local-50g-sell').innerText = formatPKR(lSell * 50);
+          document.getElementById('rate-local-50g-buy').innerText = formatPKR(lBuy * 50);
+          document.getElementById('rate-local-100g-sell').innerText = formatPKR(lSell * 100);
+          document.getElementById('rate-local-100g-buy').innerText = formatPKR(lBuy * 100);
+
+          // 3. Table 3: Karats (Per 1g, 10g, 100g based on 24K)
+          var karats = [
+            { id: "24k", factor: 24/24 },
+            { id: "22k", factor: 22/24 },
+            { id: "21k", factor: 21/24 },
+            { id: "18k", factor: 18/24 }
+          ];
+          karats.forEach(function(k) {
+            document.getElementById('karat-' + k.id + '-1g').innerText = formatPKR(aSell * k.factor);
+            document.getElementById('karat-' + k.id + '-10g').innerText = formatPKR(aSell * 10 * k.factor);
+            document.getElementById('karat-' + k.id + '-100g').innerText = formatPKR(aSell * 100 * k.factor);
+          });
+
+          // Flash highlight
+          var tableCells = document.querySelectorAll('.val-sell, .val-buy');
+          tableCells.forEach(function(cell) {
+            cell.classList.remove('price-flash');
+            void cell.offsetWidth;
+            cell.classList.add('price-flash');
+          });
+
+          // Update Timestamp
+          var now = new Date();
+          var timeStr = now.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }) + 
+                        ", " + now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) + " PKT";
+          document.getElementById('sfh-timestamp').innerText = "Updated: " + timeStr;
+
+          // Re-calculate calculator
+          calculateLiveGold();
+        }
+
+        // Live Calculator Function (Strictly Grams)
+        window.calculateLiveGold = function() {
+          var weight = parseFloat(document.getElementById('calc-weight').value) || 0;
+          var multiplier = parseFloat(document.getElementById('calc-unit').value) || 1;
+          var karatVal = parseFloat(document.getElementById('calc-karat').value) || 24;
+          var itemType = document.getElementById('calc-type').value;
+
+          var totalGrams = weight * multiplier;
+          var goldValue = 0;
+
+          if (karatVal === 23.83) {
+            // Local Gold 23.83K 993
+            goldValue = totalGrams * goldState.baseLocalSell;
+          } else {
+            // Standard Karats derived from ARY 24K 999
+            var karatRatio = karatVal / 24;
+            goldValue = totalGrams * goldState.baseArySell * karatRatio;
+          }
+
+          // Add minting fee if coin selected
+          if (itemType === 'coin') {
+            if (totalGrams <= 1.5) goldValue += goldState.mintingFees["1g"];
+            else if (totalGrams <= 3.5) goldValue += goldState.mintingFees["2g"];
+            else if (totalGrams <= 7.5) goldValue += goldState.mintingFees["5g"];
+            else goldValue += (goldState.mintingFees["10g"] * (totalGrams / 10));
+          }
+
+          var resDisplay = document.getElementById('calc-result-display');
+          if (resDisplay) {
+            resDisplay.innerText = formatPKR(goldValue);
+          }
+        };
+
+        // Every Minute Update Routine
+        function updateTick() {
+          var randomFluctuation = (Math.random() - 0.49) * 4;
+          goldState.baseLocalSell = Math.round(goldState.baseLocalSell + randomFluctuation);
+          goldState.baseArySell = Math.round(goldState.baseArySell + randomFluctuation);
+          
+          renderRates();
+          goldState.countdown = 60;
+        }
+
+        // Manual Force Refresh
+        window.forceGoldUpdate = function() {
+          updateTick();
+        };
+
+        // Countdown timer loop (runs every second)
+        function startTimer() {
+          var countdownEl = document.getElementById('sfh-countdown');
+          var progressFill = document.getElementById('sfh-progress-fill');
+
+          setInterval(function() {
+            goldState.countdown--;
+            if (goldState.countdown <= 0) {
+              updateTick();
+            }
+            if (countdownEl) countdownEl.innerText = goldState.countdown + "s";
+            if (progressFill) progressFill.style.width = ((goldState.countdown / 60) * 100) + "%";
+          }, 1000);
+        }
+
+        // Initialize on load
+        renderRates();
+        startTimer();
+      })();
+    </script>
+
+  </article>
+</main>

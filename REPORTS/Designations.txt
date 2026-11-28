@@ -1,0 +1,28 @@
+[Level 1: Executive / Desk Leadership]
+        │
+        ├── Chief Investment Officer (CIO) / Global Head of FX & Currencies
+        └── Head of FX Trading / Desk Head (G10 & EM FX)
+                │
+[Level 2: Portfolio & Risk Decision-Makers]
+        │
+        ├── Senior FX Portfolio Manager (PM) / Senior Macro Fund Manager
+        ├── Senior FX Trader / Director (G10 Spot & Options)
+        └── Chief Risk Officer (CRO) / Head of Market Risk (FX)
+                │
+[Level 3: Core Strategy & Quantitative Alpha Generation]
+        │
+        ├── Chief FX / Macro Strategist
+        ├── Lead Quantitative FX Researcher / Financial Engineer
+        └── Quantitative FX Analyst
+                │
+[Level 4: Active Execution & Market-Making]
+        │
+        ├── FX Trader / Dealer (Associate / VP)
+        ├── Execution Trader (Algorithmic / High-Touch FX)
+        └── FX Market Risk Analyst / Exposure Analyst
+                │
+[Level 5: Entry-Level & Trading Desk Support]
+        │
+        ├── Junior FX Trader / Assistant Trader
+        ├── Junior FX Research Analyst (Co-author level)
+        └── Trade Support Analyst / Middle Office FX Analyst

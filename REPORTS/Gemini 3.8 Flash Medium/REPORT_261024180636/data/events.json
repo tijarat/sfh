@@ -1,0 +1,48 @@
+{
+  "week_start_date": "2026-10-26",
+  "week_end_date": "2026-10-30",
+  "leading_currencies": ["NZD", "JPY"],
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 5:00 p.m. New York Time (EDT, UTC-4)",
+    "close_utc": "2026-10-30 21:00 UTC",
+    "us_dst_ends": "2026-11-01 (US DST in force on 30 Oct — EDT applies)",
+    "pending_order_expiry": "23:00 PKT Friday 30 Oct (18:00 UTC) = 3 h before NY close",
+    "position_close": "01:00 PKT Saturday 31 Oct (20:00 UTC) = 1 h before NY close",
+    "status": "verified"
+  },
+  "events": [
+    {
+      "date": "28 Oct",
+      "event": "RBNZ Monetary Policy Review & OCR Decision",
+      "currency": "NZD",
+      "impact": "High",
+      "time_local": "14:00",
+      "local_tz": "NZDT (UTC+13)",
+      "pkt": "Wednesday 28 October 2026 06:00 PKT",
+      "verified": true,
+      "source": "RBNZ rbnz.govt.nz/monetary-policy/monetary-policy-committee/mpc-decision-dates"
+    },
+    {
+      "date": "29-30 Oct",
+      "event": "Bank of Japan MPM & Outlook Report",
+      "currency": "JPY",
+      "impact": "High",
+      "time_local": "not published",
+      "local_tz": "JST (UTC+9)",
+      "pkt": "not published",
+      "verified": false,
+      "source": "UNAVAILABLE: BOJ meeting time not yet published; stand aside until release confirmed"
+    },
+    {
+      "date": "30 Oct",
+      "event": "Tokyo CPI (October, preliminary)",
+      "currency": "JPY",
+      "impact": "Medium",
+      "time_local": "08:30",
+      "local_tz": "JST (UTC+9)",
+      "pkt": "Thursday 30 October 2026 04:30 PKT",
+      "verified": true,
+      "source": "Statistics Bureau Japan stat.go.jp"
+    }
+  ]
+}

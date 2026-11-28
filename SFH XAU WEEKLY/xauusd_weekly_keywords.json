@@ -1,0 +1,132 @@
+{
+  "project": "StockForexHub (SFH) - Gold Weekly Technical Analysis",
+  "symbol": "XAUUSD",
+  "asset_name": "Spot Gold",
+  "analysis_style": "Smart Money Concepts (SMC) & ICT Institutional Order Flow",
+  "timeframes": {
+    "macro": "W1",
+    "swing_structure": "D1",
+    "intermediate_order_flow": "H4",
+    "execution_alignment": "H1",
+    "entry_refinement": "M15"
+  },
+  "data_integrity_rules": {
+    "market_close_enforcement": "Friday Close Mandatory",
+    "weekend_validation": {
+      "applicable_days": ["Saturday", "Sunday"],
+      "expected_last_bar_day": "Friday",
+      "expected_last_bar_time_utc": "21:00 - 22:00",
+      "max_tick_to_close_discrepancy_usd": 2.00
+    },
+    "error_handling": "Halt execution if last bar date != Friday close date"
+  },
+  "primary_seed_keywords": [
+    {
+      "keyword": "gold technical analysis",
+      "target_volume": "40,000 - 60,000",
+      "placement": "Title (H1), First 100 words, Final Conclusion"
+    },
+    {
+      "keyword": "xauusd technical analysis",
+      "target_volume": "25,000 - 35,000",
+      "placement": "Title, Intro paragraph, Chart Alt Tag"
+    },
+    {
+      "keyword": "gold weekly technical analysis",
+      "target_volume": "4,000 - 6,500",
+      "placement": "H1 Headline, Meta Description, URL Slug"
+    },
+    {
+      "keyword": "weekly gold forecast",
+      "target_volume": "6,000 - 10,000",
+      "placement": "Subheading H2, Meta Description"
+    },
+    {
+      "keyword": "gold price forecast next week",
+      "target_volume": "6,000 - 9,000",
+      "placement": "Intro hook, Schema Description"
+    }
+  ],
+  "smc_ict_keywords": [
+    {
+      "keyword": "smc gold analysis",
+      "intent": "Informational",
+      "placement": "H2 Subheading"
+    },
+    {
+      "keyword": "gold fair value gap",
+      "synonyms": ["xauusd fvg", "imbalance"],
+      "placement": "Section 4 H2"
+    },
+    {
+      "keyword": "xauusd order block",
+      "synonyms": ["bullish order block", "bearish order block", "institutional demand"],
+      "placement": "Section 5 H2"
+    },
+    {
+      "keyword": "gold liquidity sweep",
+      "synonyms": ["buy-side liquidity", "sell-side liquidity", "BSL", "SSL"],
+      "placement": "Section 3 H2"
+    },
+    {
+      "keyword": "xauusd break of structure",
+      "synonyms": ["BOS", "change of character", "CHoCH"],
+      "placement": "Section 2 H2"
+    },
+    {
+      "keyword": "ict killzones gold",
+      "synonyms": ["london open killzone", "new york open killzone"],
+      "placement": "Section 6 H2"
+    },
+    {
+      "keyword": "optimal trade entry gold",
+      "synonyms": ["OTE 62-79%"],
+      "placement": "Section 4 Body"
+    },
+    {
+      "keyword": "premium and discount zones gold",
+      "synonyms": ["equilibrium", "discount accumulation"],
+      "placement": "Section 5 Body"
+    }
+  ],
+  "commercial_execution_keywords": [
+    {
+      "keyword": "xauusd trade setup this week",
+      "intent": "Commercial",
+      "placement": "Section 7 H2"
+    },
+    {
+      "keyword": "gold stop loss and take profit",
+      "intent": "Commercial",
+      "placement": "Section 7 Setup Box"
+    },
+    {
+      "keyword": "gold lot size calculator",
+      "intent": "Informational / Utility",
+      "placement": "Section 7 Risk Table"
+    }
+  ],
+  "analysts_team": [
+    {
+      "name": "Ghulam Muhiuddin",
+      "jobTitle": "Certified Technical Market Analyst",
+      "experience": "18 Years of consistent market analysis and forecasting, specializing in Elliott Wave Principle and advanced institutional technical structures",
+      "url": "https://www.stockforexhub.com/p/ghulam-muhiuddin.html",
+      "linkedin": "https://www.linkedin.com/in/ghulammahiuddin/"
+    },
+    {
+      "name": "Naveed Anjum",
+      "jobTitle": "Quantitative Market Analyst"
+    },
+    {
+      "name": "Nabi Ahmad Khan",
+      "jobTitle": "Macroeconomic Risk Analyst"
+    }
+  ],
+  "site_metadata": {
+    "publisher_name": "StockForexHub",
+    "site_url": "https://www.stockforexhub.com/",
+    "logo_url": "https://blogger.googleusercontent.com/img/a/AVvXsEiHJvOWmJyGx-M80sHET98yZyB04hXBestzUthnVstACcwgvWWeTIMVZo6FPB9ZzeFxuwXKlRDkjfLaQnVWlH2z-YFbOyzhlHCOdLWnulw9k_g9u1yQT3EBgznwt6-SsmiE929PlD1K37LTidinEWceBuL_fVrTLZHWrM2e_IZRncAu5zPyfo8RITQsIUID=s512",
+    "default_disclaimer": "This content is for educational and analytical purposes only and is not financial or investment advice. Trading financial instruments, especially on margin, carries a high risk of loss."
+  }
+}

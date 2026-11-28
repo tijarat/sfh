@@ -1,0 +1,265 @@
+STOCKFOREXHUB.COM — INSTITUTIONAL REVIEW & AI PRE-FINALIZATION CHECKLIST
+================================================================================
+File Reference: 5. Institutional Review & QA Checklist.txt
+Authority: Linked Operational Standard extending 1. COT Weekly Prompt.txt, 
+           2. Instructions.txt, 3. PDF Format.txt, and 4. MD Format.txt.
+Status: Mandatory Pre-Publication Clearance Gate — Zero Operational Gaps
+================================================================================
+
+PURPOSE & SCOPE
+This document incorporates the collective audit requirements and operational directives 
+from senior institutional market practitioners:
+  • Level 1: Chief Investment Officer (CIO) & Head of FX Trading (Desk Head)
+  • Level 2: Chief Risk Officer (CRO) & Senior FX Options Trader / Director
+  • Level 3: Chief FX / Macro Strategist
+  • Level 4: FX Market Risk & Exposure Analyst, Algorithmic Execution Trader
+
+Its purpose is to eliminate execution landmines, mathematical boundary errors, 
+operational contradictions, and analytical blind spots from every weekly COT report, 
+ensuring the output meets tier-1 institutional research and trading desk standards.
+
+################################################################################
+PART I: THE TEN INSTITUTIONAL OPERATIONAL DIRECTIVES
+################################################################################
+
+DIRECTIVE 1: STRICT EVENT EXPIRY & BLACKOUT SYNCHRONIZATION
+  • Contradiction Prohibited: Section 1 (Executive Summary), Section 6 (Trade Plan Table 
+    Parameter 9), and Section 8 (Economic Events) must never provide conflicting expiry dates.
+  • Central Bank Blackout: When a high-impact central bank rate decision (e.g., RBNZ OCR, 
+    FOMC, ECB, BoJ) is scheduled on a currency in the leading pair, resting limit orders 
+    must NOT remain active into the release.
+  • Exact Rule: Order expiry in Parameter 9 must state:
+    "MANDATORY EXPIRY: [TIME] PKT [DATE] (30-45 minutes prior to [EVENT] to eliminate rate-shock risk)."
+  • If the order is not filled before the event blackout, it is cancelled automatically. 
+    Never leave a default Friday market-close expiry when an intervening rate decision exists.
+
+DIRECTIVE 2: WORST-CASE BOUNDARY POSITION SIZING MANDATE
+  • The Boundary Rule: When an entry zone is specified (e.g., 89.90 – 90.10), position 
+    sizing MUST be calculated from the worst-case boundary of the zone relative to the stop loss.
+  • Math Proof: For a SELL limit zone of 89.90–90.10 with Stop Loss at 90.50:
+      - Stop distance at nearest fill (89.90) = |89.90 - 90.50| = 60.0 pips.
+      - At midpoint (90.00) = 50.0 pips.
+      - At far edge (90.10) = 40.0 pips.
+    Sizing based on 50 pips (0.31 lots) results in $118.61 risk at an 89.90 fill (1.19% loss, 
+    violating the 1.00% capital preservation mandate).
+  • Mandatory Sizing Formula:
+      Allowable Lots = Floor_to_0.01( Planned Risk Budget $ / (Max Boundary Pips × Pip Value $) )
+      Example: $100.00 / (60.0 pips × $6.37704) = 0.2613 → 0.26 lots max.
+      Actual Risk at 89.90: 60.0 × $6.37704 × 0.26 = $99.48 (0.995% — fully compliant).
+  • Both Section 7 (Position-Sizing Example) and the Trade Plan Table must reflect this 
+    worst-case boundary discipline.
+
+DIRECTIVE 3: REAL PRICE-ACTION CHARTING & VISUAL INTEGRITY
+  • No Broken Containers: Never publish an empty chart frame displaying "verified OHLC 
+    data not obtained" or similar placeholder errors.
+  • Execution Requirement: Chart 4 must render actual programmatic candlestick price data 
+    (from verified daily/H4 OHLC feeds) overlaying the entry band, stop loss, H4 support/resistance 
+    shelves, and Take Profit targets.
+  • Graceful Fallback: If live feeds fail after reasonable automated attempts, script the 
+    data handler to collapse the visual container gracefully and expand the tabular structural 
+    price ladder rather than displaying an unrendered box.
+
+DIRECTIVE 4: NEGATIVE CARRY & FINANCING DRAG QUANTIFICATION
+  • Carry Disclosure: Cross pairs with adverse interest rate differentials (e.g., short 
+    higher-yielding NZD against low-yielding JPY) incur daily negative swap debits.
+  • Requirement: The report must explicitly quantify the financing drag:
+      "Estimated negative carry: ~-0.45 to -0.60 pips/day per standard lot. 
+       Target holding window: 3 to 7 trading days. If spot consolidates beyond 10-12 days, 
+       financing costs erode net R:R expectancy."
+  • This informs institutional portfolio managers of holding-period decay.
+
+DIRECTIVE 5: MACROECONOMIC TRANSMISSION CONTEXT ("THE WHY")
+  • Beyond Pure Numbers: A table of contract counts and delta points describes the symptom. 
+    Institutional research must explain the macroeconomic driver.
+  • Thematic Requirements: Include a concise 2–3 sentence macroeconomic synthesis in Section 1:
+      - Monetary Policy Divergence: State the central bank policy stance for both currencies 
+        (e.g., RBNZ aggressive easing cycle to alleviate mortgage stress and domestic stagnation 
+        vs. BoJ policy normalization supported by Shunto wage growth).
+      - Cross-Border Drivers: Note terms-of-trade drivers (e.g., Chinese demand slowdown and 
+        dairy commodity deflation impacting antipodean currencies).
+      - Contrarian Exhaustion Warning: When an NPI reaches extremes (e.g., NZD at -57.23%), 
+        explicitly warn that heavy short crowding elevates short-squeeze risk on any hawkish surprise.
+
+DIRECTIVE 6: CROSS-ASSET DEPENDENCY & USD/JPY VETO FILTER
+  • Synthetic Cross Microstructure: A cross like NZDJPY is mathematically derived: 
+    NZDJPY = NZDUSD × USDJPY. Liquidity originates in the primary legs.
+  • Cross-Asset Veto Rule: The report must define an explicit cross-currency condition:
+    "Cross-Asset Veto: Cancel resting orders or reduce position size if USD/JPY surges above 
+     key overhead resistance (e.g., 157.50), as US Treasury yield spikes can override NZD weakness."
+
+DIRECTIVE 7: POST-TP1 TRADE MANAGEMENT & TRAILING STOP PROTOCOL
+  • Trade Evolution: Once an order is filled and moves favorably, static risk management is obsolete.
+  • Protocol Requirement: State the explicit trade management rules:
+      - At TP1 (+130 pips / 88.70): Close 50% of the position to secure banked profit.
+      - Stop Adjustment: Immediately trail the stop loss on the remaining 50% to Break-Even 
+        (Entry price minus 5 pips to cover execution spread/commissions).
+      - Target 2: Allow the residual 50% to target TP2 (87.80, +220 pips) with zero capital risk.
+
+DIRECTIVE 8: MULTI-TRANCHE EXECUTION LADDER (ORDER SLICING)
+  • Microstructure Hygiene: Avoid ambiguous single-price assumptions in a 20-pip range.
+  • Recommended Staging: Present an institutional multi-tranche execution ladder:
+      - Tranche 1 (30% volume / ~0.08 lots): Limit Sell at 89.90 (captures shallow turn).
+      - Tranche 2 (40% volume / ~0.10 lots): Limit Sell at 90.00 (midpoint liquidity).
+      - Tranche 3 (30% volume / ~0.08 lots): Limit Sell at 90.10 (deep supply retest).
+      - Blended Entry: 90.00; Total Sizing: 0.26 lots max.
+  • This eliminates adverse selection where limit orders get filled only on runaway adverse spikes.
+
+DIRECTIVE 9: CENTRAL BANK OIS PRICING & UNVERIFIED EVENT DEFENSE
+  • OIS Market Expectations: For scheduled rate decisions (e.g., RBNZ), report market-implied 
+    pricing (e.g., OIS pricing 72% chance of 50 bps cut vs 28% chance of 25 bps cut).
+  • Unscheduled / Variable Release Windows: For central bank meetings without fixed clock times 
+    (e.g., Bank of Japan MPM on 29–30 Oct):
+      "Defensive Stand-Down: If an NZDJPY position is open ahead of the BoJ meeting, move stop to 
+       break-even or reduce exposure by 50% prior to Tokyo session open (00:00 UTC) on 29 October."
+
+DIRECTIVE 10: MODEL GOVERNANCE & NEUTRAL FACTOR INTEGRITY
+  • C3 Factor Transparency: Disclose clearly that C3 = 0.00 is a deliberate, neutral historical 
+    crowding parameter under active model governance, preserving the approved formula weights 
+    (60% C1, 25% C2, 15% C3) without improvising unvalidated ad-hoc weight redistributions.
+  • Synthetic USD Methodology: Explicitly label USD as "Synthetic USD (Method 1A: Equal-weighted 
+    inverse basket of 7 foreign-currency futures)" across all tables, charts, and disclosures.
+
+################################################################################
+PART II: MANDATORY AI PRE-FINALIZATION QA CHECKLIST
+################################################################################
+
+Every AI analyst must execute this audit checklist against the generated deliverables 
+(PDF, CSV, MD, and data tokens) before claiming completion. Every check is strictly binary: 
+PASS or FAIL. Any failure halts delivery.
+
+--------------------------------------------------------------------------------
+GATE 1: SPECIFICATION & ASSET INTEGRITY
+--------------------------------------------------------------------------------
+[ ] 1.1 Original Spec Lock: The four core files in \REPORT PROMPT\ (1. COT Weekly Prompt.txt, 
+        2. Instructions.txt, 3. PDF Format.txt, 4. MD Format.txt) are 100% UNCHANGED.
+[ ] 1.2 Frozen Layout Compliance: The six-page PDF is rendered exclusively from 
+        master_6page.html via build_pdf.py; tokens.json is the sole modified input.
+[ ] 1.3 Folder Hierarchy: The run folder matches the exact naming standard:
+        \REPORTS\[FULL_MODEL_NAME_AND_VERSION]\REPORT_YYMMDDHH24MISS\
+        containing report.pdf, 6 JPG screenshots (910x1287), .csv, .md, data/, charts/, qa/.
+
+--------------------------------------------------------------------------------
+GATE 2: TIMESTAMPS & SOURCE RECONCILIATION
+--------------------------------------------------------------------------------
+[ ] 2.1 Four Distinct Timestamps:
+        - COT Positions As-Of Date (e.g., Tuesday, 20 October 2026)
+        - Official Release Date & Time (e.g., Friday, 23 October 2026, 15:30 EDT)
+        - Data Retrieved Timestamp in PKT and UTC (e.g., Saturday, 24 October 2026, 09:48 PKT / 04:48 UTC)
+        - Publication Date = Official Release + 1 calendar day (e.g., Saturday, 24 October 2026)
+[ ] 2.2 No Build-Time Substitution: Data retrieval time is NEVER the PDF generation time.
+[ ] 2.3 Cross-File Date Harmony: PDF Cover, Page 2 Header, CSV metadata, and MD article 
+        all display identical, verified timestamps.
+[ ] 2.4 Strict 4-Day Cycle Delta Gate (Anti-Staleness):
+        On any Saturday publication run (D_pub), verify that D_pub - D_as_of == 4 calendar days (preceding Tuesday snapshot).
+        If D_pub - D_as_of > 4 days (e.g., 11 days), verify the official CFTC release schedule for US Federal Holiday delays.
+        If the release is delayed to Monday by the CFTC, HARD-STOP IMMEDIATELY. Never publish a prior week's report under the current date.
+[ ] 2.5 Historical Cycle Deduplication Gate:
+        Verify that the COT As-Of Date (D_as_of) has not already been analyzed and published in a prior report. 
+        Re-publishing an identical As-Of date under a new calendar date is a severe, unacceptable institutional QA violation.
+
+--------------------------------------------------------------------------------
+GATE 3: MATHEMATICAL SCORING & SEPARATION
+--------------------------------------------------------------------------------
+[ ] 3.1 NPI Formula Exactness: NPI = ((Non-Comm Long - Non-Comm Short) / Total Non-Comm) × 100 
+        calculated correctly for all 7 primary currency futures.
+[ ] 3.2 Synthetic USD Arithmetic: USD C1 = -mean(7 foreign-currency NPIs); USD C2 calculated 
+        identically from previous week's synthetic USD NPI.
+[ ] 3.3 Score Parameters: K = 20.00 scaling strictly applied; C3 = 0.00 neutral; weights are 
+        strictly 60% C1, 25% C2, 15% C3.
+[ ] 3.4 28-Pair Matrix Ranking: All 28 pairs sorted from highest separation to lowest; 
+        Rank 1 pair mechanically chosen as the leading candidate with correct FX quote direction.
+
+--------------------------------------------------------------------------------
+GATE 4: TRADE PLAN & BOUNDARY RISK SIZING
+--------------------------------------------------------------------------------
+[ ] 4.1 Boundary-Condition Lot Sizing: Position size is calibrated to the WIDEST boundary 
+        of the entry zone (e.g., 89.90 entry to 90.50 stop = 60.0 pips -> 0.26 lots max), 
+        ensuring dollar risk at any fill within the zone does not exceed the 1.00% ($100) budget.
+[ ] 4.2 Pip Value Currency Conversion: JPY cross pip value calculated against live USD/JPY 
+        quote (e.g., 1,000 JPY / 156.814 = $6.377/lot); not assumed as flat $10.
+[ ] 4.3 Truncation Safety: Lot size is strictly truncated down to two decimal places, never 
+        rounded up to prevent budget overrun.
+[ ] 4.4 Risk:Reward Math: R:R to TP1 >= 2.0x (e.g., 130 / 50 = 2.60) and TP2 >= 4.0x 
+        (e.g., 220 / 50 = 4.40) verified.
+
+--------------------------------------------------------------------------------
+GATE 5: OPERATIONAL & EVENT SYNCHRONIZATION
+--------------------------------------------------------------------------------
+[ ] 5.1 Expiry Harmony: Parameter 9 in Section 6 Trade Plan Table matches Section 1 executive 
+        narrative exactly (e.g., "05:30 PKT Wed 28 Oct — cancels 30 min pre-RBNZ OCR"). 
+        Zero contradictory Friday expiry dates when an earlier rate shock exists.
+[ ] 5.2 Event Blackout Enforced: Section 8 applies the 30-minute pre/post blackout on all 
+        verified high-impact releases.
+[ ] 5.3 Unverified Meeting Protocol: Bank of Japan / unverified calendar items marked with 
+        defensive stand-down rules (trail to break-even before session open).
+[ ] 5.4 Weekend Protocol Times: Correct EDT/EST offset applied; 23:00 PKT pending cancellation 
+        and 01:00 PKT position closure verified for US Daylight Time.
+
+--------------------------------------------------------------------------------
+GATE 6: VISUAL & CHART RENDERING INTEGRITY
+--------------------------------------------------------------------------------
+[ ] 6.1 Chart Dimensions: All four charts drawn programmatically at exactly 1500 × 420 px 
+        using Arial font and approved navy/green/red palette.
+[ ] 6.2 Chart 4 Price Candles: Real verified OHLC candlesticks rendered with clear entry span, 
+        stop loss line, TP1, and TP2 targets. No "data not obtained" empty frames.
+[ ] 6.3 Axis & Reference Lines: Charts 1 and 2 include clear 0.0 reference lines and 
+        proper axis titles.
+
+--------------------------------------------------------------------------------
+GATE 7: PDF GEOMETRY & TYPOGRAPHY GATE (ZERO FAILURES)
+--------------------------------------------------------------------------------
+[ ] 7.1 Page Count: Exactly 6 pages A4 portrait (210 × 297 mm).
+[ ] 7.2 Geometry Measurement: gate_layout.py reports 0 failing checks across all 30 
+        calibrated millimeter coordinate positions.
+[ ] 7.3 Bottom Content Clearances: Every page (2 through 6) maintains >= 2.0 mm clearance 
+        above the footer line.
+[ ] 7.4 Content Checks: Exactly 25 content checks pass:
+        - 0 leftover template tokens ({{...}})
+        - 100% text in approved Arial font family
+        - 100% colours within approved palette
+        - All 10 frozen section headings at exactly 16.0 pt
+        - 4 chart titles at Arial Bold 14 pt navy
+        - Cover super-header (20 pt bold), title (28 pt bold), subtitle (14 pt bold)
+        - Body text 12 pt; disclosures 11 pt; tables 10 pt; footers 8 pt
+        - Leading candidate formatted as exactly two text runs with direction-coloured pair.
+
+--------------------------------------------------------------------------------
+GATE 8: MARKDOWN ARTICLE CONFORMANCE (MD Format.txt)
+--------------------------------------------------------------------------------
+[ ] 8.1 Date-Specific Filename: StockForexHub_Weekly_COT_Outlook_YYYY-MM-DD.md.
+[ ] 8.2 Exact Title & Subtitle:
+        # Weekly Forex COT Outlook — [Publication Date]
+        **Institutional Positioning, Currency Strength & the Weekly Trade Plan**
+[ ] 8.3 Word Count Discipline: Exactly 750–900 words targeting ~850 words.
+[ ] 8.4 Ten Mandatory Sections: All ten sections present and in exact sequential order:
+        1. Executive Answer
+        2. COT Data Snapshot
+        3. Currency-Strength Results
+        4. Weekly Positioning Change
+        5. TFF Comparison
+        6. USD Methodology
+        7. Why This Pair Leads
+        8. Technical Trade Plan
+        9. Economic Catalysts and Risks
+        10. Weekly Conclusion
+[ ] 8.5 100% Value Equality: Every score, price level, stop, target, and date in the .md 
+        file is identical to the PDF and CSV.
+
+--------------------------------------------------------------------------------
+GATE 9: CSV SCORECARD CONFORMANCE
+--------------------------------------------------------------------------------
+[ ] 9.1 Date-Specific Filename: StockForexHub_Weekly_COT_Outlook_YYYY-MM-DD.csv.
+[ ] 9.2 Complete Data Tables: Contains Currency Scorecard (all 8 currencies with C1, C2, C3, 
+        Final, Bias), 28-Pair Separation Matrix, Trade Plan summary, and Key Events.
+[ ] 9.3 Valid Encoding & Format: UTF-8 encoding with standard comma-delimited structure.
+
+--------------------------------------------------------------------------------
+GATE 10: SCREENSHOT VERIFICATION
+--------------------------------------------------------------------------------
+[ ] 10.1 Post-Gate Generation: Screenshots are captured ONLY after the PDF conformance gate 
+         passes with 0 failures.
+[ ] 10.2 Image Dimensions: Exactly six JPG files (page_1.jpg to page_6.jpg) at 910 × 1287 px.
+
+================================================================================
+END OF INSTITUTIONAL REVIEW & AI PRE-FINALIZATION CHECKLIST
+================================================================================

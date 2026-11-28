@@ -1,0 +1,167 @@
+{
+  "as_of_date": "2026-10-20",
+  "previous_as_of_date": "2026-10-13",
+  "currencies": {
+    "EUR": {
+      "dealer": {
+        "current_long": 57445,
+        "current_short": 213163,
+        "current_npi": -57.54375332584403,
+        "previous_npi": -59.814851790673615,
+        "delta_npi": 2.271098464829585
+      },
+      "asset_mgr": {
+        "current_long": 499827,
+        "current_short": 309406,
+        "current_npi": 23.531047300344895,
+        "previous_npi": 24.821152322847063,
+        "delta_npi": -1.2901050225021677
+      },
+      "lev_money": {
+        "current_long": 124951,
+        "current_short": 193791,
+        "current_npi": -21.597404797610604,
+        "previous_npi": -22.075164830884,
+        "delta_npi": 0.47776003327339467
+      }
+    },
+    "GBP": {
+      "dealer": {
+        "current_long": 135751,
+        "current_short": 10631,
+        "current_npi": 85.47499009441051,
+        "previous_npi": 88.70666023506712,
+        "delta_npi": -3.231670140656604
+      },
+      "asset_mgr": {
+        "current_long": 21818,
+        "current_short": 156439,
+        "current_npi": -75.5207369135574,
+        "previous_npi": -79.32235678323582,
+        "delta_npi": 3.8016198696784187
+      },
+      "lev_money": {
+        "current_long": 59534,
+        "current_short": 35430,
+        "current_npi": 25.382250115833365,
+        "previous_npi": 10.19685778977447,
+        "delta_npi": 15.185392326058896
+      }
+    },
+    "JPY": {
+      "dealer": {
+        "current_long": 52370,
+        "current_short": 151660,
+        "current_npi": -48.66441209626036,
+        "previous_npi": -40.188717256249284,
+        "delta_npi": -8.475694840011073
+      },
+      "asset_mgr": {
+        "current_long": 151477,
+        "current_short": 72374,
+        "current_npi": 35.337344930333124,
+        "previous_npi": 29.041851435126965,
+        "delta_npi": 6.295493495206159
+      },
+      "lev_money": {
+        "current_long": 69351,
+        "current_short": 92241,
+        "current_npi": -14.165305213129361,
+        "previous_npi": -20.495949260762913,
+        "delta_npi": 6.330644047633552
+      }
+    },
+    "CHF": {
+      "dealer": {
+        "current_long": 78398,
+        "current_short": 23755,
+        "current_npi": 53.491331630005966,
+        "previous_npi": 55.768582030810755,
+        "delta_npi": -2.277250400804789
+      },
+      "asset_mgr": {
+        "current_long": 26680,
+        "current_short": 52215,
+        "current_npi": -32.36580264909056,
+        "previous_npi": -40.954067284657846,
+        "delta_npi": 8.588264635567285
+      },
+      "lev_money": {
+        "current_long": 10101,
+        "current_short": 23708,
+        "current_npi": -40.246679878138956,
+        "previous_npi": -42.92034127143719,
+        "delta_npi": 2.6736613932982323
+      }
+    },
+    "CAD": {
+      "dealer": {
+        "current_long": 186965,
+        "current_short": 86167,
+        "current_npi": 36.90450038809074,
+        "previous_npi": 44.52692830038682,
+        "delta_npi": -7.622427912296082
+      },
+      "asset_mgr": {
+        "current_long": 115723,
+        "current_short": 121122,
+        "current_npi": -2.2795499166121305,
+        "previous_npi": -13.019772268104854,
+        "delta_npi": 10.740222351492722
+      },
+      "lev_money": {
+        "current_long": 28341,
+        "current_short": 119454,
+        "current_npi": -61.648228965797216,
+        "previous_npi": -64.91520179173973,
+        "delta_npi": 3.266972825942517
+      }
+    },
+    "AUD": {
+      "dealer": {
+        "current_long": 125601,
+        "current_short": 65327,
+        "current_npi": 31.56896840693874,
+        "previous_npi": 24.241658115336374,
+        "delta_npi": 7.327310291602366
+      },
+      "asset_mgr": {
+        "current_long": 80700,
+        "current_short": 209439,
+        "current_npi": -44.37149090608295,
+        "previous_npi": -40.73314030303882,
+        "delta_npi": -3.638350603044124
+      },
+      "lev_money": {
+        "current_long": 88761,
+        "current_short": 36264,
+        "current_npi": 41.98920215956809,
+        "previous_npi": 40.57895454508996,
+        "delta_npi": 1.4102476144781306
+      }
+    },
+    "NZD": {
+      "dealer": {
+        "current_long": 92488,
+        "current_short": 25206,
+        "current_npi": 57.166890410726126,
+        "previous_npi": 50.89676413694668,
+        "delta_npi": 6.2701262737794465
+      },
+      "asset_mgr": {
+        "current_long": 11643,
+        "current_short": 60956,
+        "current_npi": -67.92517803275527,
+        "previous_npi": -64.57696302907053,
+        "delta_npi": -3.348215003684743
+      },
+      "lev_money": {
+        "current_long": 13783,
+        "current_short": 33063,
+        "current_npi": -41.15612859155531,
+        "previous_npi": -24.744968586944946,
+        "delta_npi": -16.411160004610363
+      }
+    }
+  }
+}

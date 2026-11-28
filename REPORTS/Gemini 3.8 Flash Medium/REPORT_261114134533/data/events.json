@@ -1,0 +1,73 @@
+{
+  "week_start_date": "2026-11-09",
+  "week_end_date": "2026-11-13",
+  "leading_currencies": [
+    "NZD",
+    "JPY"
+  ],
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 5:00 p.m. New York Time (EST, UTC-5)",
+    "close_utc": "2026-11-13 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (EST applies)",
+    "pending_order_expiry": "23:00 PKT Friday 13 Nov (18:00 UTC) = 4 h before NY close",
+    "position_close": "01:00 PKT Saturday 14 Nov (20:00 UTC) = 2 h before NY close",
+    "status": "verified"
+  },
+  "events": [
+    {
+      "date": "10 Nov",
+      "event": "US Consumer Price Index (CPI YoY)",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Tuesday 10 November 2026 18:30 PKT",
+      "verified": true,
+      "source": "BLS bls.gov/schedule/news_release"
+    },
+    {
+      "date": "10 Nov",
+      "event": "Bank of Canada Summary of Deliberations",
+      "currency": "CAD",
+      "impact": "Medium",
+      "time_local": "13:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Tuesday 10 November 2026 23:30 PKT",
+      "verified": true,
+      "source": "Bank of Canada bankofcanada.ca"
+    },
+    {
+      "date": "12 Nov",
+      "event": "UK Preliminary GDP (QoQ / YoY)",
+      "currency": "GBP",
+      "impact": "High",
+      "time_local": "07:00",
+      "local_tz": "GMT (UTC+0)",
+      "pkt": "Thursday 12 November 2026 12:00 PKT",
+      "verified": true,
+      "source": "ONS ons.gov.uk/releasecalendar"
+    },
+    {
+      "date": "13 Nov",
+      "event": "Eurozone Flash Employment & GDP",
+      "currency": "EUR",
+      "impact": "Medium",
+      "time_local": "10:00",
+      "local_tz": "CET (UTC+1)",
+      "pkt": "Friday 13 November 2026 14:00 PKT",
+      "verified": true,
+      "source": "Eurostat ec.europa.eu/eurostat"
+    },
+    {
+      "date": "13 Nov",
+      "event": "US Producer Price Index (PPI MoM)",
+      "currency": "USD",
+      "impact": "Medium",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Friday 13 November 2026 18:30 PKT",
+      "verified": true,
+      "source": "BLS bls.gov/schedule/news_release"
+    }
+  ]
+}

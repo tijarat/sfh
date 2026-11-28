@@ -1,0 +1,12 @@
+1. Title: Zarea Limited (ZAL): Stock Analysis & Research Report
+2. Labels: PSX, Stock Analysis, ZAL, Zarea Limited, B2B E-Commerce, Pakistan Stock Exchange, Technology Sector, Equity Research, Forensic Valuation, STZA, Commodity Trading
+3. Search Description: Deep research on Zarea Limited (PSX: ZAL): B2B commodity marketplace, 10-yr STZA tax holiday, FY26 PAT PKR 1.39B (+108%), and PKR 3.0B right issue thesis.
+4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url:
+<h2>Zarea Limited (PSX: ZAL) Institutional Equity Research & Valuation Report</h2>
+<img src="https://archive.org/download/zal-sfh-1123/zarea-limited-zal-title-bannner.jpg" alt="ZAL Analysis"></img>
+<p>Comprehensive forensic equity research and long-term investment valuation analysis on Zarea Limited (PSX: ZAL), Pakistan's pioneer listed tech-enabled B2B commodity trading marketplace. This institutional research dossier covers full-year audited financial performance from FY2023 through FY2026, Q1 FY2027 earnings dynamics, 10-year tax exemption benefits under the Special Technology Zones Authority (STZA), working capital cycle, commodity verticals across coal, agri-biomass, steel, and grains, and the strategic implications of the PKR 3.0 billion Right Issue (120M shares at PKR 25.00). Download the complete institutional DOCX and PDF research dossier.</p>
+<p>Read the complete in-depth equity valuation report and financial model on StockForexHub: <a href="https://www.stockforexhub.com/2026/11/zarea-limited-zal-stock-analysis.html">https://www.stockforexhub.com/2026/11/zarea-limited-zal-stock-analysis.html</a>.</p>
+5. Slug for archive.org : "https://archive.org/details/zarea-limited-zal-stock-analysis"
+6. Slug for BlogPost : "https://www.stockforexhub.com/2026/11/zarea-limited-zal-stock-analysis.html"
+7. Slug for Title Image : "https://archive.org/download/zal-sfh-1123/zarea-limited-zal-title-bannner.jpg"
+8. Archive Image Title: "Title Image : Zarea Limited (ZAL): Stock Analysis & Research Report"

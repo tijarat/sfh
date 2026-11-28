@@ -1,0 +1,201 @@
+{
+ "_what": "Every fixed position the six-page PDF must hit, in millimetres from the A4 page edge. build_pdf.py renders master_6page.html and gate_layout.py measures the result against this file.",
+ "_units": "mm; page origin is top-left; 'ink_top' = topmost visible pixel row of the text; 'ink_bottom_from_bottom' = lowest visible pixel row measured up from the page's bottom edge",
+ "page": {
+  "width_mm": 210.0,
+  "height_mm": 297.0,
+  "tolerance_mm": 0.15,
+  "tolerance_note": "Edge/CSS quantises to 0.265 mm; 0.15 mm is achievable on every stated anchor after the one-time calibration in calibrate.py"
+ },
+ "cover": {
+  "_source": "3. PDF Format.txt, PAGE 1",
+  "super_header": {
+   "text": "STOCKFOREXHUB.COM RESEARCH DESK",
+   "font": "Arial",
+   "weight": "bold",
+   "size_pt": 20,
+   "color": "#122E59",
+   "align": "center",
+   "ink_top_mm": 18.0
+  },
+  "divider": {
+   "color": "#122E59",
+   "width_mm": 150.0,
+   "align": "center",
+   "line_top_mm": 24.0,
+   "stroke_pt": 0.6
+  },
+  "title": {
+   "text": "Weekly Forex COT Outlook",
+   "font": "Arial",
+   "weight": "bold",
+   "size_pt": 28,
+   "color": "#122E59",
+   "align": "center",
+   "ink_top_mm": 65.0
+  },
+  "subtitle": {
+   "lines": [
+    "Institutional Positioning, Eight-Currency Strength Model &",
+    "the Weekly Trade Plan"
+   ],
+   "font": "Arial",
+   "weight": "bold",
+   "size_pt": 14,
+   "color": "#000000",
+   "align": "center",
+   "ink_top_line1_mm": 77.0,
+   "ink_top_line2_mm": 82.5
+  },
+  "metadata_box": {
+   "top_mm": 97.0,
+   "width_mm": 165.0,
+   "align": "center",
+   "radius_px": 5,
+   "border_color": "#122E59",
+   "border_pt": 0.6,
+   "padding_top_pt": 12,
+   "padding_bottom_pt": 12,
+   "padding_side_mm": 3.0,
+   "row_spacing_pt": 15,
+   "wrapped_line_spacing_pt": 14,
+   "column_split": [
+    0.3,
+    0.7
+   ],
+   "title": {
+    "text": "REPORT DETAILS",
+    "size_pt": 12,
+    "weight": "bold",
+    "align": "center",
+    "underline": {
+     "color": "#122E59",
+     "thickness_pt": 0.6,
+     "gap_below_ink_pt": 1.5,
+     "width": "rendered title text width"
+    }
+   }
+  },
+  "callout_box": {
+   "top_mm": 207.0,
+   "width_mm": 165.0,
+   "align": "center",
+   "radius_px": 5,
+   "border_color": "#122E59",
+   "border_pt": 0.6,
+   "padding_mm": 4.0,
+   "heading": {
+    "text": "THE WEEK AHEAD: PREPARE BEFORE MONDAY",
+    "size_pt": 12,
+    "weight": "bold",
+    "align": "center"
+   },
+   "body": {
+    "size_pt": 12,
+    "align": "justify"
+   }
+  },
+  "prepared_by": {
+   "text": "Prepared by StockForexHub.com Research Desk",
+   "size_pt": 12,
+   "color": "#122E59",
+   "align": "center",
+   "ink_bottom_from_bottom_mm": 26.0
+  },
+  "disclaimer": {
+   "size_pt": 8,
+   "color": "#122E59",
+   "align": "center",
+   "ink_bottom_from_bottom_mm": 12.0,
+   "max_width_mm": 165.0
+  },
+  "forbidden": [
+   "running header",
+   "footer",
+   "page number"
+  ]
+ },
+ "pages_2_to_6": {
+  "_source": "recovered from the approved rendered report REPORTS/_backup/GEMINI/REPORT_261024120757 (the layout the publisher has been reviewing); 3. PDF Format.txt does not state these numbers",
+  "margin_left_mm": 9.88,
+  "content_width_mm": 190.14,
+  "header": {
+   "left": "STOCKFOREXHUB.COM",
+   "center": "Weekly Forex COT Outlook & Quantitative Currency Strength",
+   "right": "{{PUBLICATION_DATE}}",
+   "size_pt": 8.5,
+   "color": "#122E59",
+   "ink_top_mm": 17.82,
+   "rule_below": {
+    "y_mm": 23.0,
+    "width_mm": 190.24,
+    "color": "#dbeafe",
+    "stroke_pt": 0.6
+   }
+  },
+  "content_top_mm": 29.05,
+  "section_heading": {
+   "font": "Arial",
+   "weight": "bold",
+   "size_pt": 16,
+   "color": "#122E59",
+   "ink_top_first_mm": 29.05
+  },
+  "body_text": {
+   "font": "Arial",
+   "size_pt": 12,
+   "color": "#122E59",
+   "leading_pt": 15,
+   "align": "justify"
+  },
+  "divider": {
+   "color": "#122E59",
+   "width_mm": 200.0,
+   "align": "center",
+   "stroke_pt": 0.6,
+   "gap_before_pt": 10,
+   "gap_after_pt": 8
+  },
+  "chart_box": {
+   "width_mm": 150.0,
+   "height_mm": 42.0,
+   "align": "center",
+   "image_fit": "contain",
+   "_height_source": "reduced from 51.5 (approved render) so page 5 fits its mandated content; 3. PDF Format.txt sets no chart size"
+  },
+  "footer": {
+   "left": "Financial Research | For Educational & Analytical Purposes Only",
+   "right": "Page {{N}} of 6",
+   "size_pt": 8.2,
+   "color": "#122E59",
+   "ink_top_mm": 276.89,
+   "ink_bottom_mm": 279.61
+  },
+  "page_numbers": {
+   "first": 2,
+   "last": 6,
+   "format": "Page N of 6"
+  }
+ },
+ "drift_measured_2026-10-24": {
+  "_why": "four agents rendered the same report from the same prose: this is the spread the frozen master removes",
+  "header_ink_top_mm": {
+   "GPT-6": 6.96,
+   "MiniMax": 9.82,
+   "Gemini/Claude": 17.82,
+   "spread": 10.86
+  },
+  "body_left_mm": {
+   "GPT-6": 6.0,
+   "Gemini/Claude": 9.88,
+   "MiniMax": 14.0,
+   "spread": 8.0
+  },
+  "footer_ink_bottom_mm": {
+   "Gemini/Claude": 279.61,
+   "MiniMax": 287.59,
+   "GPT-6": 292.59,
+   "spread": 13.0
+  }
+ }
+}

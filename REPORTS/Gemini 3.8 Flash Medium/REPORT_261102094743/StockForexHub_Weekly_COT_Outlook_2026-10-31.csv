@@ -1,0 +1,29 @@
+Rank,Pair,Base,Quote,Base_Score,Quote_Score,Separation,Implied_Direction,Bias,Tier
+1,NZDJPY,NZD,JPY,-35.18,+27.35,62.53,SELL,Bearish,Tier 1 (High Conviction)
+2,NZDUSD,NZD,USD,-35.18,+15.32,50.50,SELL,Bearish,Tier 1 (High Conviction)
+3,GBPJPY,GBP,JPY,-23.02,+27.35,50.37,SELL,Bearish,Tier 1 (High Conviction)
+4,AUDJPY,AUD,JPY,-22.75,+27.35,50.10,SELL,Bearish,Tier 1 (High Conviction)
+5,CHFJPY,CHF,JPY,-22.04,+27.35,49.39,SELL,Bearish,Tier 1 (High Conviction)
+6,CADJPY,CAD,JPY,-16.30,+27.35,43.65,SELL,Bearish,Tier 1 (High Conviction)
+7,EURJPY,EUR,JPY,-15.36,+27.35,42.71,SELL,Bearish,Tier 1 (High Conviction)
+8,GBPUSD,GBP,USD,-23.02,+15.32,38.34,SELL,Bearish,Tier 2 (Moderate Conviction)
+9,AUDUSD,AUD,USD,-22.75,+15.32,38.07,SELL,Bearish,Tier 2 (Moderate Conviction)
+10,USDCHF,USD,CHF,+15.32,-22.04,37.36,BUY,Bullish,Tier 2 (Moderate Conviction)
+11,USDCAD,USD,CAD,+15.32,-16.30,31.62,BUY,Bullish,Tier 2 (Moderate Conviction)
+12,EURUSD,EUR,USD,-15.36,+15.32,30.68,SELL,Bearish,Tier 2 (Moderate Conviction)
+13,EURNZD,EUR,NZD,-15.36,-35.18,19.82,BUY,Bullish,Tier 3 (Low Conviction)
+14,NZDCAD,NZD,CAD,-35.18,-16.30,18.88,SELL,Bearish,Tier 3 (Low Conviction)
+15,NZDCHF,NZD,CHF,-35.18,-22.04,13.14,SELL,Bearish,Tier 3 (Low Conviction)
+16,AUDNZD,AUD,NZD,-22.75,-35.18,12.43,BUY,Bullish,Tier 3 (Low Conviction)
+17,GBPNZD,GBP,NZD,-23.02,-35.18,12.16,BUY,Bullish,Tier 3 (Low Conviction)
+18,USDJPY,USD,JPY,+15.32,+27.35,12.03,SELL,Bearish,Tier 3 (Low Conviction)
+19,EURGBP,EUR,GBP,-15.36,-23.02,7.66,BUY,Bullish,Neutral / Noise
+20,EURAUD,EUR,AUD,-15.36,-22.75,7.39,BUY,Bullish,Neutral / Noise
+21,GBPCAD,GBP,CAD,-23.02,-16.30,6.72,SELL,Bearish,Neutral / Noise
+22,EURCHF,EUR,CHF,-15.36,-22.04,6.68,BUY,Bullish,Neutral / Noise
+23,AUDCAD,AUD,CAD,-22.75,-16.30,6.45,SELL,Bearish,Neutral / Noise
+24,CADCHF,CAD,CHF,-16.30,-22.04,5.74,BUY,Bullish,Neutral / Noise
+25,GBPCHF,GBP,CHF,-23.02,-22.04,0.98,SELL,Bearish,Neutral / Noise
+26,EURCAD,EUR,CAD,-15.36,-16.30,0.94,BUY,Bullish,Neutral / Noise
+27,AUDCHF,AUD,CHF,-22.75,-22.04,0.71,SELL,Bearish,Neutral / Noise
+28,GBPAUD,GBP,AUD,-23.02,-22.75,0.27,SELL,Bearish,Neutral / Noise

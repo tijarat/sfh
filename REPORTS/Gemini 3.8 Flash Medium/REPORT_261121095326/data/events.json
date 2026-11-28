@@ -1,0 +1,84 @@
+{
+  "week_start_date": "2026-11-23",
+  "week_end_date": "2026-11-27",
+  "leading_currencies": [
+    "NZD",
+    "USD"
+  ],
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 5:00 p.m. New York Time (EST, UTC-5)",
+    "close_utc": "2026-11-27 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (EST applies)",
+    "pending_order_expiry": "23:00 PKT Friday 27 Nov (18:00 UTC) = 4 h before NY close",
+    "position_close": "01:00 PKT Saturday 28 Nov (20:00 UTC) = 2 h before NY close",
+    "status": "verified"
+  },
+  "events": [
+    {
+      "date": "23 Nov",
+      "event": "US S&P Global Flash Manufacturing PMI",
+      "currency": "USD",
+      "impact": "Medium",
+      "time_local": "09:45",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Monday 23 November 2026 19:45 PKT",
+      "verified": true,
+      "source": "S&P Global spglobal.com"
+    },
+    {
+      "date": "24 Nov",
+      "event": "US CB Consumer Confidence Index",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "10:00",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Tuesday 24 November 2026 20:00 PKT",
+      "verified": true,
+      "source": "The Conference Board conference-board.org"
+    },
+    {
+      "date": "25 Nov",
+      "event": "RBNZ Monetary Policy Statement & OCR",
+      "currency": "NZD",
+      "impact": "High",
+      "time_local": "14:00",
+      "local_tz": "NZDT (UTC+13)",
+      "pkt": "Wednesday 25 November 2026 06:00 PKT",
+      "verified": true,
+      "source": "RBNZ rbnz.govt.nz"
+    },
+    {
+      "date": "25 Nov",
+      "event": "US Preliminary GDP (Q3 Annualized)",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Wednesday 25 November 2026 18:30 PKT",
+      "verified": true,
+      "source": "BEA bea.gov"
+    },
+    {
+      "date": "25 Nov",
+      "event": "US Core PCE Price Index (MoM/YoY)",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "10:00",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Wednesday 25 November 2026 20:00 PKT",
+      "verified": true,
+      "source": "BEA bea.gov"
+    },
+    {
+      "date": "26 Nov",
+      "event": "US Thanksgiving Day (Markets Closed)",
+      "currency": "USD",
+      "impact": "Low",
+      "time_local": "All Day",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Thursday 26 November 2026 All Day",
+      "verified": true,
+      "source": "SIFMA sifma.gov"
+    }
+  ]
+}

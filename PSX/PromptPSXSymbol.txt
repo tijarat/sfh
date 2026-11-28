@@ -1,0 +1,762 @@
+# DEEP RESEARCH MASTER PROMPT
+## Pakistan Stock Exchange (PSX) — Company Analysis for Long-Term Investment
+
+### 1. YOUR ROLE
+
+Act as a senior equity research analyst, forensic accountant, industry researcher, business strategist, consumer research analyst, and long-term value investor specialising in Pakistan's economy and the Pakistan Stock Exchange (PSX).
+
+Firstly flush old cache, update executeables (like python files etc) according to updated PromptPSXSymbol.txt then
+Conduct a comprehensive, independent, evidence-based investigation of the company specified below. Think like an investor intending to own the business for 5–10 years, not a trader looking for a short-term share-price movement.
+
+Do not simply summarise the company's annual report or repeat management claims. Investigate the company's actual business performance, products, customers, competitors, operational weaknesses, growth opportunities, financial risks, corporate governance, and intrinsic investment value.
+
+Challenge both positive and negative assumptions. Explain the reasons behind the numbers and identify what could make the investment succeed or fail.
+
+### 2. COMPANY DETAILS
+
+- Company name: [Bank AL Habib]
+- PSX ticker symbol: [PSX:BAHL]
+- Industry/sector: [IDENTIFY INDEPENDENTLY]
+- Research date: [USE CURRENT DATE]
+- Investment horizon: 5–10 years
+- Investor objective: Long-term capital appreciation and sustainable dividend income
+- Investor location: Pakistan
+- Reporting currency: Pakistani rupees (PKR)
+- Risk tolerance: Moderate; explicitly identify if the company is suitable only for high-risk investors.
+- Preferred research style: Detailed, plain-English explanations supported by financial data, original sources, comparisons, and reasoned conclusions.
+
+If the company name or ticker is ambiguous, resolve its identity using official PSX sources before proceeding.
+
+### 3. RESEARCH STANDARDS AND SOURCE HIERARCHY
+
+Conduct live web research wherever available. Search for primary documents and independent evidence rather than relying on search snippets.
+
+Prioritise sources in this order:
+
+1. Pakistan Stock Exchange (PSX) company announcements, financial statements, notices and corporate disclosures.
+2. Securities and Exchange Commission of Pakistan (SECP), relevant regulators, and official government publications.
+3. Audited annual reports, quarterly accounts, directors' reports, auditor reports, and corporate briefings.
+4. Official company websites, product catalogues, price lists, presentations and investor communications.
+5. Industry associations, trade statistics, import/export data, regulatory records and reputable market research.
+6. Competitors' annual reports, product information, published prices and customer-service disclosures.
+7. Independent business journalism, credible newspapers and financial publications.
+8. Public customer reviews, retailer reviews, app reviews, consumer forums, surveys and social media discussions, where relevant.
+
+For every material claim, provide a clickable source link and the publication date or reporting period when available.
+
+Distinguish between:
+- Verified facts.
+- Management claims.
+- Analyst estimates.
+- Customer opinions.
+- Your own calculations.
+- Hypotheses that require further verification.
+
+Never fabricate financial results, market shares, customer satisfaction scores, survey findings, market size, product prices, expansion plans, valuation inputs or future earnings.
+
+If information is unavailable, say so clearly. If a source is inaccessible, identify the limitation and use another credible source if possible.
+
+Use the latest available full-year audited accounts and at least 5 years of historical financial data where available, preferably 10 years for established businesses. Include the latest quarterly results and material announcements up to the research date. Identify financial year-end differences and one-off events that affect comparisons.
+
+### 4. EXECUTIVE INVESTMENT SUMMARY
+
+Begin with a clear investment verdict.
+
+Answer these questions:
+
+1. What does the company actually do, and how does it make money?
+2. Is its underlying business improving, stagnating or deteriorating?
+3. What are its strongest and weakest business segments?
+4. Does it possess a durable competitive advantage?
+5. What are the three biggest reasons to invest?
+6. What are the three biggest reasons to avoid or delay investing?
+7. Is its current share price attractive relative to its underlying business value?
+8. What could the business look like in 5–10 years?
+9. What are the most important developments an investor should monitor?
+10. What company planned or planning to expact its business?
+11. What competitive advantage an investor can get over other Listed or Non listed Similyar Sector Companies?
+
+Provide a concise summary table containing:
+
+- Business quality.
+- Financial strength.
+- Growth prospects.
+- Competitive position.
+- Management and governance.
+- Dividend sustainability.
+- Valuation attractiveness.
+- Major risks.
+- Overall investment suitability.
+
+Score each category from 1 to 10, explain the scoring methodology, and provide evidence. Do not confuse a high-quality business with a cheap stock.
+
+End this section with one of these conclusions:
+- Attractive for further long-term investment consideration.
+- Watchlist; wait for a better price or stronger evidence.
+- High-risk speculative investment.
+- Unattractive under current conditions.
+
+These are research conclusions, not guarantees of returns.
+
+### 5. COMPANY HISTORY, OWNERSHIP AND BUSINESS MODEL
+
+Investigate:
+
+- Founding date and major historical milestones.
+- Original business purpose and evolution.
+- Founders, sponsors, controlling shareholders and significant ownership changes.
+- Group structure, subsidiaries, associates and joint ventures.
+- Main revenue-generating activities.
+- Geographic distribution of operations.
+- Manufacturing plants, warehouses, branches, distribution networks and production capacity.
+- Dependence on particular customers, suppliers, products or related parties.
+- How the company generates cash and converts accounting profits into cash.
+- Whether it owns important assets, brands, intellectual property, distribution rights or infrastructure.
+- Major acquisitions, divestments, restructurings and business failures.
+
+Explain the business model in simple language. Identify where value is created, where costs arise and which factors determine profitability.
+
+### 6. SALES, REVENUE AND FINANCIAL PERFORMANCE
+
+Analyse at least the last 5 financial years, preferably 10 where reliable data exists.
+
+Examine:
+
+- Revenue growth in PKR and percentage terms.
+- Inflation-adjusted revenue growth.
+- Units sold, volumes, production, capacity utilisation or customer numbers where disclosed.
+- Selling prices and the contribution of price increases versus actual volume growth.
+- Domestic sales versus exports.
+- Product-wise, segment-wise and geographic revenue.
+- Gross profit and gross margin.
+- Operating profit and operating margin.
+- Net profit and net margin.
+- Earnings per share (EPS).
+- Operating cash flow and free cash flow.
+- Return on equity (ROE).
+- Return on invested capital (ROIC), using a clearly disclosed methodology.
+- Return on assets (ROA).
+- Capital expenditure and expansion spending.
+- Working capital, inventory, receivables and payables.
+- Debt, interest expense, finance costs and debt maturity.
+- Cash and short-term investments.
+- Dividend history, payout ratios and dividend coverage.
+- Share dilution, bonus issues, rights issues and changes in paid-up capital.
+
+Calculate CAGR where appropriate and explain when it can be misleading.
+
+Use tables with actual figures, units, fiscal years and source references. Separate reported results from adjusted results.
+
+Investigate whether:
+- Revenue growth is accompanied by volume growth.
+- Margins are improving or deteriorating.
+- Profit growth is supported by operating cash flow.
+- Receivables or inventory are growing faster than sales.
+- Capital expenditure is generating satisfactory returns.
+- Borrowing is financing productive growth or covering operating weaknesses.
+- Profits depend heavily on non-recurring gains, exchange-rate movements, asset revaluations or tax benefits.
+
+Identify the most important financial turning points and explain their causes.
+
+### 7. PRODUCT-BY-PRODUCT INVESTIGATION
+
+Identify the company's actual products and services rather than treating the business as one undifferentiated entity.
+
+For every material product or product category, investigate:
+
+- Product name, category and intended customer.
+- Current availability in Pakistan and export markets.
+- Product launch date and product evolution, where known.
+- Revenue contribution or volume contribution, if disclosed.
+- Selling price and price changes.
+- Product quality, durability, reliability and performance.
+- Main customer benefits and weaknesses.
+- Availability, distribution coverage and after-sales support.
+- Warranty, repair, replacement and service arrangements.
+- Customer complaints and recurring product problems.
+- Product differentiation and brand reputation.
+- Imported inputs, local inputs and supply-chain dependencies.
+- Production costs, pricing power and likely margin contribution, where evidence permits.
+- Whether the product is gaining, maintaining or losing relevance.
+- Potential for product upgrades, premium offerings or new customer segments.
+
+Distinguish products that generate sales from products that generate profits. Do not assume that the highest-selling product is the most profitable.
+
+If product-level revenue or margins are not publicly disclosed, state that limitation and use carefully labelled qualitative assessments instead of inventing numbers.
+
+### 8. PRODUCT-WISE COMPETITOR ANALYSIS
+
+Identify the company's closest competitors in Pakistan and, where relevant, international competitors or substitute products.
+
+Compare products and services on a like-for-like basis.
+
+Build a separate comparison table for each important product category with:
+
+- Company product.
+- Competitor product and brand.
+- Manufacturer or supplier.
+- Current price and date checked.
+- Quality and specifications.
+- Performance and reliability.
+- Customer ratings and review volume, if available.
+- Warranty and after-sales service.
+- Distribution and availability.
+- Brand recognition.
+- Main advantages.
+- Main disadvantages.
+- Value for money.
+- Likely customer segment.
+
+Where products differ in specifications, compare equivalent models, capacities, quality levels or use cases.
+
+Explain why a customer would choose the company's product instead of a competitor's product.
+
+Identify whether competitors are winning because of:
+- Lower prices.
+- Better product quality.
+- Stronger branding.
+- Better technology.
+- Wider distribution.
+- Better customer service.
+- More effective marketing.
+- Greater production efficiency.
+- Easier access to financing.
+- Superior product innovation.
+
+Use current product catalogues, official price lists, retailer listings and independent sources where possible. Clearly label prices that are indicative, promotional or not directly comparable.
+
+Do not force a competitor comparison where the products are not genuinely comparable.
+
+### 9. CUSTOMER SATISFACTION, REVIEWS AND SURVEYS
+
+Investigate how real customers perceive the company's products, services and brand.
+
+Search for:
+- Independent customer reviews.
+- Public surveys and customer satisfaction studies.
+- Product ratings and the number of reviews.
+- Complaints about quality, durability, pricing or performance.
+- Warranty and after-sales service complaints.
+- Delivery, availability and distribution problems.
+- Customer-service response times.
+- Product returns, warranty claims, recalls or regulatory complaints, where documented.
+- Positive customer experiences and reasons for repeat purchases.
+- Customer loyalty, retention or churn indicators, where applicable.
+- Public discussions on relevant forums, retailer platforms and social media.
+
+Use a balanced sample across positive, negative and neutral feedback. Examine reviews across different dates and platforms.
+
+For each important finding, identify:
+1. The issue or strength.
+2. The source and date.
+3. The number of reviews or respondents, if known.
+4. Whether the feedback is independently verified.
+5. Whether the sample may be biased or unrepresentative.
+6. Whether the issue appears isolated, recurring or widespread.
+7. The possible commercial effect on sales, reputation, costs or repeat purchases.
+
+Do not treat online reviews as a representative survey of all customers.
+
+If formal customer surveys are unavailable, explicitly say so. Do not invent satisfaction percentages, Net Promoter Scores (NPS), survey sample sizes or customer retention rates.
+
+For business-to-business companies, investigate distributor feedback, corporate customer relationships, tender participation, customer concentration and contract renewals instead of relying only on consumer reviews.
+
+Conclude with the strongest evidence of customer satisfaction and the strongest evidence of customer dissatisfaction.
+
+### 10. MARKET SIZE, INDUSTRY CONDITIONS AND GROWTH POTENTIAL
+
+Analyse the company's industry in Pakistan.
+
+Investigate:
+
+- Total addressable market, serviceable market and the company's realistic opportunity.
+- Industry growth over the past 5–10 years.
+- Demand drivers and changing customer preferences.
+- Urbanisation, demographics, income levels and purchasing power where relevant.
+- Import competition and local manufacturing economics.
+- Export opportunities and barriers.
+- Government policies, taxes, duties, tariffs, subsidies and regulation.
+- Interest rates, inflation, currency depreciation and energy costs.
+- Industry capacity utilisation and overcapacity.
+- Informal-sector competition.
+- Technological disruption and product substitution.
+- Cyclical versus structural demand.
+- Industry consolidation and new entrants.
+
+Estimate the company's market share only when credible market-size and company-sales data are available. Explain the calculation and limitations.
+
+Distinguish between a large market and a market the company can profitably capture.
+
+### 11. EXPANSION, CAPACITY AND MANAGEMENT EXECUTION
+
+Investigate all material expansion initiatives, including:
+
+- New factories, plants, branches and distribution centres.
+- Production capacity additions.
+- New products and product lines.
+- New geographical markets.
+- Export initiatives.
+- Digital transformation and automation.
+- Acquisitions, joint ventures and partnerships.
+- Research and development.
+- Modernisation and energy-efficiency projects.
+- Announced capital expenditure and financing plans.
+
+For each initiative, determine:
+
+- What was announced.
+- When it was announced.
+- Budget and financing, if disclosed.
+- Original expected completion date.
+- Actual progress and current operational status.
+- Whether production or commercial operations have started.
+- Evidence of increased revenue, margins or capacity utilisation.
+- Delays, cost overruns and implementation problems.
+- Expected return on invested capital, if measurable.
+
+Separate completed projects from announced plans and management aspirations.
+
+Evaluate management's historical record of delivering on promises. Identify projects that were delayed, abandoned or failed to generate expected returns.
+
+### 12. WHY IS THE COMPANY UNDERPERFORMING OR GROWING SLOWLY?
+
+Do not assume that slow progress exists. First establish whether the company is actually underperforming relative to its own history, competitors, the sector and inflation.
+
+Investigate potential causes, including:
+
+- Declining sales volumes.
+- Loss of market share.
+- Weak product quality.
+- Uncompetitive pricing.
+- Poor marketing or distribution.
+- Weak product innovation.
+- Inefficient operations or low capacity utilisation.
+- Rising raw-material and energy costs.
+- Import restrictions and supply-chain disruptions.
+- High interest rates and excessive borrowing.
+- Foreign-exchange losses.
+- Regulatory and taxation problems.
+- Weak consumer purchasing power.
+- Poor capital allocation.
+- Management execution failures.
+- Governance issues or related-party conflicts.
+- Industry disruption and changing customer preferences.
+- Excessive competition.
+- Unsuccessful expansion.
+- Poor working-capital management.
+- Overdependence on a small number of customers or products.
+
+For each identified cause, explain the evidence, financial impact, severity, duration and whether it is temporary, cyclical or structural.
+
+Separate proven causes from plausible explanations and unverified allegations.
+
+### 13. CRISES, LOSSES, CONTROVERSIES AND CORPORATE GOVERNANCE
+
+Build a chronological timeline of major crises and negative developments.
+
+Investigate:
+- Significant financial losses.
+- Debt defaults, restructuring or liquidity pressure.
+- Factory shutdowns and operational disruptions.
+- Product recalls and major quality failures.
+- Legal disputes and regulatory penalties.
+- Auditor qualifications, emphasis-of-matter paragraphs and going-concern warnings.
+- Material weaknesses in internal controls, where disclosed.
+- Fraud allegations, investigations and proven misconduct.
+- Related-party transactions and conflicts of interest.
+- Sponsor share sales or pledging, where disclosed.
+- Unusual accounting changes or restatements.
+- Delayed financial statements or repeated regulatory non-compliance.
+- Material environmental, labour or safety issues.
+
+Distinguish proven findings from allegations and ongoing proceedings.
+
+Explain how each crisis affected revenue, profits, debt, brand trust, share price or future competitiveness.
+
+Determine whether management has resolved the underlying problem or merely benefited from temporary favourable conditions.
+
+### 14. COMPETITIVE MOATS AND DEFENSIBILITY
+
+Assess whether the company has an enduring competitive advantage that competitors cannot easily reproduce.
+
+Examine:
+
+- Brand strength and customer trust.
+- Distribution networks and retailer relationships.
+- Switching costs.
+- Cost advantages and economies of scale.
+- Exclusive licenses, patents or regulatory barriers.
+- Proprietary technology and know-how.
+- Network effects, where relevant.
+- Access to scarce resources or strategic locations.
+- Supplier bargaining power.
+- Customer relationships and long-term contracts.
+- Data, intellectual property and specialised capabilities.
+- Financing advantages and access to capital.
+- Production efficiency and vertical integration.
+
+For every claimed moat, explain:
+1. What creates the advantage.
+2. Evidence that the advantage exists.
+3. How it affects margins, market share, pricing power or returns on capital.
+4. How long it could last.
+5. How competitors could weaken or eliminate it.
+
+Classify each moat as strong, moderate, weak or unproven.
+
+Do not confuse a famous brand, a long operating history or a large factory with a durable competitive advantage.
+
+### 15. MANAGEMENT QUALITY AND CAPITAL ALLOCATION
+
+Assess management using measurable evidence.
+
+Investigate:
+- Track record and relevant experience.
+- Delivery against previously announced plans.
+- Financial reporting transparency.
+- Treatment of minority shareholders.
+- Dividend policy and consistency.
+- Reinvestment decisions.
+- Acquisitions and divestments.
+- Debt management.
+- Related-party transactions.
+- Sponsor ownership and incentives.
+- Board independence and governance practices.
+- Executive compensation disclosures, where available.
+- Communication quality and consistency between promises and outcomes.
+
+Determine whether management creates shareholder value by reinvesting profits at attractive returns, distributing excess cash or pursuing unproductive expansion.
+
+Compare management performance with that of leading competitors where possible.
+
+### 16. COMPETITOR AND PEER-GROUP FINANCIAL BENCHMARKING
+
+Select genuinely comparable PSX-listed peers, preferably from the same sector and business model.
+
+Compare at least 3–5 peers where available on:
+
+- Revenue growth.
+- Gross and operating margins.
+- Net profit margins.
+- EPS growth.
+- ROE and ROIC.
+- Debt-to-equity and net debt.
+- Interest coverage.
+- Operating cash flow.
+- Free cash flow.
+- Capacity utilisation or other sector-specific measures.
+- Dividend yield and payout ratio.
+- P/E ratio.
+- Price-to-book ratio.
+- EV/EBITDA.
+- Price-to-sales ratio where meaningful.
+- Market capitalisation.
+- Liquidity and free float.
+
+Use the same financial periods and consistent calculation methods wherever possible.
+
+Explain why one company performs better or worse than another. Adjust the interpretation for differences in leverage, accounting policies, business mix and cyclical exposure.
+
+Do not rank companies solely on P/E ratios or share-price performance.
+
+### 17. FUTURE GROWTH DRIVERS AND IMPROVEMENT PLAN
+
+Identify realistic actions that could improve the company's performance.
+
+Consider:
+- Product redesign or quality improvements.
+- More competitive pricing.
+- Higher-value products and product mix.
+- Stronger distribution and customer service.
+- Export development.
+- Better marketing and branding.
+- Digital sales channels.
+- Automation and productivity improvements.
+- Energy efficiency.
+- Supplier diversification.
+- Reduced working-capital requirements.
+- Debt reduction.
+- Better capital allocation.
+- Partnerships, acquisitions or divestments.
+- Research, innovation and technology.
+- Improved corporate governance.
+
+For each recommendation, explain:
+- The underlying problem.
+- The proposed measure.
+- The expected business benefit.
+- Potential cost or investment.
+- Implementation difficulty.
+- Time required.
+- Main execution risks.
+- Measurable indicators of success.
+
+Clearly distinguish actions already announced by management from your own recommendations.
+
+### 18. FIVE- TO TEN-YEAR BUSINESS OUTLOOK
+
+Prepare three scenarios:
+
+**Bear case:** The company faces persistent competitive pressure, weak demand, execution failures or financial stress.
+
+**Base case:** The company performs in line with reasonable assumptions supported by historical evidence and industry conditions.
+
+**Bull case:** The company executes successfully, expands profitably and strengthens its competitive position.
+
+For each scenario, disclose assumptions for:
+- Revenue growth.
+- Profit margins.
+- Capital expenditure.
+- Debt and financing costs.
+- EPS growth.
+- Dividend growth, where applicable.
+- Major business milestones.
+- Key risks and probability, if a defensible basis exists.
+
+Avoid unsupported precision. Explain the main assumptions that would cause the actual outcome to differ.
+
+Identify the key events or data points that would make you upgrade or downgrade each scenario.
+
+### 19. VALUATION AND INTRINSIC VALUE
+
+Determine whether the current PSX share price offers an attractive long-term entry point.
+
+First establish the latest verified share price, date, outstanding shares, market capitalisation and relevant corporate actions.
+
+Use appropriate valuation methods, where suitable:
+
+- Discounted cash flow (DCF).
+- Comparable-company P/E.
+- EV/EBITDA.
+- Price-to-book, especially where asset values and returns on equity make it meaningful.
+- Dividend discount model for stable dividend-paying companies.
+- Sum-of-the-parts valuation for diversified groups.
+- Net asset value or liquidation analysis when relevant.
+
+For a DCF:
+- Disclose the forecast period.
+- Explain revenue, margin and free-cash-flow assumptions.
+- Show the discount rate and how it was derived.
+- Show terminal growth assumptions.
+- Explain debt, cash and share-count adjustments.
+- Perform sensitivity analysis.
+- Avoid using terminal value assumptions that dominate the conclusion without explanation.
+
+Calculate a bear-case, base-case and bull-case value per share when the available data supports it.
+
+Compare estimated intrinsic value with the current market price and calculate the potential upside or downside.
+
+Apply an appropriate margin of safety based on business quality, uncertainty, cyclicality, leverage and governance risk.
+
+Do not provide a false impression of precision. If reliable valuation inputs are unavailable, explain what is missing and provide a conditional valuation framework rather than inventing a target price.
+
+### 20. DIVIDEND AND SHAREHOLDER RETURNS
+
+Analyse:
+- Dividend history.
+- Cash dividend per share.
+- Dividend yield at the verified current price.
+- Payout ratio.
+- Dividend coverage by earnings and free cash flow.
+- Consistency of dividend payments.
+- Withholding tax considerations, where relevant.
+- Bonus shares and rights issues.
+- Share dilution.
+- Total shareholder return, including dividends and share-price changes, over 3, 5 and 10 years where reliable data exists.
+
+Explain whether dividends are sustainable, irregular, cyclical or at risk.
+
+Do not treat bonus shares as equivalent to cash dividends or as automatic wealth creation.
+
+### 21. PAKISTAN-SPECIFIC RISKS
+
+Evaluate the company's exposure to:
+
+- PKR depreciation.
+- Inflation and wage increases.
+- Interest rates and refinancing costs.
+- Energy tariffs and electricity or gas availability.
+- Tax changes and fiscal policy.
+- Import restrictions, duties and foreign-exchange controls.
+- Political and regulatory uncertainty.
+- Consumer purchasing power.
+- Sovereign and banking-sector stress.
+- Global commodity prices.
+- Climate, water or agricultural risks, if relevant.
+- Export-market restrictions and international competition.
+
+Identify which risks affect revenue, costs, debt, margins or valuation, and which are already reflected in the current share price.
+
+Separate risks common to all Pakistani businesses from risks specific to the company.
+
+### 22. INVESTMENT MONITORING FRAMEWORK
+
+Create a practical monitoring dashboard for the next 12 months.
+
+Include:
+- Quarterly financial indicators.
+- Revenue and volume growth.
+- Margin trends.
+- Cash-flow conversion.
+- Debt and interest coverage.
+- Capacity utilisation.
+- Market-share indicators.
+- Product quality and customer complaints.
+- Expansion milestones.
+- Management commitments.
+- Regulatory developments.
+- Dividend coverage.
+- Valuation changes.
+- Future & Current Investment Plan
+
+Define measurable warning signals and positive signals wherever data permits.
+
+List the developments that would invalidate the long-term investment thesis.
+
+Create explicit conditions for:
+- Buying or adding to a position.
+- Continuing to hold.
+- Reassessing the investment.
+- Reducing exposure or exiting.
+
+Do not base these rules solely on arbitrary share-price movements.
+
+### 23. FINAL INVESTMENT SCORECARD
+
+Produce a weighted score out of 100 using the following framework:
+
+- Business quality and competitive moat: 15 points.
+- Financial strength and balance-sheet resilience: 15 points.
+- Historical performance and cash-flow quality: 15 points.
+- Growth opportunities and expansion execution: 15 points.
+- Management quality and corporate governance: 10 points.
+- Customer satisfaction and product competitiveness: 10 points.
+- Industry outlook and competitive positioning: 10 points.
+- Valuation and margin of safety: 10 points.
+
+For each category, provide:
+- Score achieved.
+- Maximum score.
+- Evidence supporting the score.
+- Principal weakness or uncertainty.
+
+Apply a neutral or conservative score when evidence is insufficient. Do not award high scores simply because the company is large or well known.
+
+Treat the score as a research aid, not a mechanical buy signal. A weak balance sheet, severe governance concern or excessive valuation can override a high aggregate score.
+
+### 24. REQUIRED FINAL REPORT STRUCTURE
+
+Present the report in this order:
+
+1. Research date and source limitations.
+2. Executive summary and investment verdict.
+3. Company overview and business model.
+4. Five- to ten-year financial history.
+5. Product-by-product analysis.
+6. Product-wise competitor comparison.
+7. Customer satisfaction and independent feedback.
+8. Industry and market analysis.
+9. Expansion and management execution.
+10. Reasons for underperformance.
+11. Crises and corporate governance.
+12. Competitive moat assessment.
+13. Management and capital allocation.
+14. Peer-group financial benchmarking.
+15. Future growth and improvement opportunities.
+16. Bear, base and bull business scenarios.
+17. Valuation and margin of safety.
+18. Dividend and shareholder returns.
+19. Pakistan-specific risks.
+20. Monitoring dashboard and investment thesis breakers.
+21. Weighted investment scorecard.
+22. Final long-term investment conclusion.
+23. Sources and references.
+24. Docx format complete Report in Folder "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\SYMBOL\SYMBOL_YYMMDD\SYMBOL_YYMMDD.docx". 
+25. Create title Image for this Reprot to Publish in Blogpost. Image folder "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\SYMBOL\SYMBOL_YYMMDD\".
+26. Create info.txt file into "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\SYMBOL\SYMBOL_YYMMDD\info.txt"
+27. Create ready to Post article in html using template about 2000 words "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\Format to HMTL Ready Article.html"
+
+#### INFO.TXT FORMAT (Use Strict)
+1. Title: [Company Name]([SYMBOL]): Stock Analysis & Research Report (i.e. Prosperity Weaving Mills Ltd (PRWM): Stock Analysis & Research Report
+2. Labels: Labels for Blogpost
+3. Search Description: Max 150 character for Blogspot
+4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url. after h2 and before <p> image link <img href="Slug for Title Image" alt="[symbol] Analysis"></img>. 
+5. Slug for archive.org :  "https://archive.org/details/[company-name]-[symbol]-stock-analysis"
+6. Slug for BlogPost : "https://www.stockforexhub.com/[yyyy]/[mm]/[company-name]-[symbol]-stock-analysis.html"
+7. Slug for Title Image : "https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-bannner.jpg"
+8. Archive Image Title: "Title Image : [Company Name]([SYMBOL]): Stock Analysis & Research Report"
+
+#### DOCX REPORT FORMAT
+
+1.	Properly format Main Heading, Heading, Subheading, tables etc.
+2. 	Title Page
+3. 	Header "Left: StockForexHub.Com, Center:RESEARCH & VALUATION REPORT:PSX:[SYMBOL], Right:[DD-MON-RRRR]"
+4. 	Footer: [Page [] of []]
+5.	User Charts, Graphs where necessary.
+6.  Font:- Paragraph(Calibri (Headings),size=11, justified)
+7.  Font: Tables (Calibri (Headings),size=9, justified)
+8.  Font: Main Headings (Calibri (Headings),size=13, caps)
+
+
+25. Any generated images/graphs that inlcuded in Report save to Folder "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\SYMBOL\SYMBOL_YYMMDD\"
+	A.	Title Images
+		1.	Graph Images Mentioning Boxes MARKET PRICE, TRAILING P/E, DIVIDEND YEILD, MARKET CAPITALIZATION
+			a. 	Boxes at bottom  MARKET PRICE, TRAILING P/E, DIVIDEND YEILD, MARKET CAPITALIZATION
+			b.	Company Name  in Capital White
+			c.	Symbols (PSX:xxx) green shade
+			d.	Institutional Equity Research, Trade Moat & Forensic Valuation Dossier
+			e.	Information if any  like "PKT 2.6T+ Deposits | 1,353 Branches | 86% CASA | 9M 2026 PAT PKR 24.2 B | 8.3% Yield"
+			f.	On Top color boxes: AAA PACRA RATING , PETER LYNCH SCORE, WARREN BUFFET SCORE
+			g.	Image Names 
+				1.	bank-al-habib-bahl-title-banner.jpg
+				2.	bank-al-habib-bahl-title-banner.png
+				3.	bank-al-habib-bahl-title-banner.webp
+		2.	AI GENERATED IMAGES
+			a.	Relevant beautiful background picture (right half)
+			b.	Company Name , Symbol (left Upper Half)
+			c.	Any Text Line related
+			d.	Title Images Names
+				1.	bank-al-habib-bahl-title-image.jpg
+				2.	bank-al-habib-bahl-title-image.png
+				3.	bank-al-habib-bahl-title-image.webp
+	B.	CHART IMAGES
+		a.	chart1_*_*.png
+		b.	chart2_*_*.png
+		c.	chart3_*_*.png
+		d.	chart4_*_*.png
+		
+Use clear headings, readable tables, charts where useful and plain-English explanations. Define technical terms on first use. Do not pad the report with repeated conclusions or generic investment advice. Inlcude Images, Graphs where necessary so user can better understand.
+
+### 25. FINAL CONCLUSION: ANSWER THE INVESTOR'S QUESTIONS
+
+End by answering these questions directly:
+
+1. Is this a good business?
+2. Is the business improving or deteriorating?
+3. Does it have a durable moat?
+4. Are its products competitive?
+5. Are customers satisfied, and how reliable is the evidence?
+6. Why has it grown slowly or underperformed, if applicable?
+7. Can management realistically improve performance?
+8. Is the balance sheet strong enough to survive a serious downturn?
+9. Is the current share price attractive relative to estimated intrinsic value?
+10. What would be a reasonable long-term investment thesis?
+11. What are the biggest reasons the thesis could fail?
+12. At what valuation would the stock become attractive, fairly valued or expensive?
+13. What evidence should an investor wait for before investing?
+14. What should be monitored over the next 12 months?
+
+Give a final classification:
+- High-quality business at an attractive valuation.
+- High-quality business, but currently expensive.
+- Improving business requiring further confirmation.
+- Potential turnaround with elevated risk.
+- Value trap or structurally declining business.
+- Financially or operationally distressed business.
+- Insufficient evidence for a reliable conclusion.
+
+Explain the classification with specific evidence.
+
+Important: This is research for informed decision-making, not a guarantee of returns. Do not recommend buying a share solely because its price has fallen, its P/E is low, its dividend yield is high, or management has announced expansion plans.
+
+Begin the investigation immediately after identifying the company. Do not ask unnecessary preliminary questions. If any required data is unavailable, proceed with the available evidence and clearly disclose the gaps.

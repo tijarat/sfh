@@ -1,0 +1,78 @@
+{
+  "pair": "NZDUSD",
+  "direction": "SELL",
+  "score_separation": 59.49,
+  "reference_price": 0.547,
+  "reference_time_utc": "2026-11-20T22:00:00",
+  "venue": "Yahoo Finance daily OHLC (NZDUSD=X); 530 verified bars Oct 2024-Nov 2026",
+  "entry_zone": [
+    0.552,
+    0.554
+  ],
+  "entry": 0.552,
+  "stop": 0.559,
+  "tp1": 0.538,
+  "tp2": 0.53,
+  "stop_pips": 70.0,
+  "tp1_pips": 140.0,
+  "tp2_pips": 220.0,
+  "rr_tp1": 2.0,
+  "rr_tp2": 3.14,
+  "distance_current_to_entry_pips": 50.0,
+  "setup_expiry": "23:00 PKT Fri 27 Nov",
+  "setup_expiry_rationale": "Cancels before weekend close; defensive exit ahead of weekend gap risk.",
+  "invalidation": "Daily close above 0.5590",
+  "invalidation_rationale": "A daily close above the 0.5590 structural supply shelf invalidates the bearish bias.",
+  "levels": {
+    "entry_zone_low_daily_high": 0.552,
+    "entry_zone_h4_double_touch": {
+      "price": 0.5534,
+      "dates": [
+        "2026-11-18",
+        "2026-11-19"
+      ]
+    },
+    "stop_shelf_h4": {
+      "price": 0.5585,
+      "touches": 2
+    },
+    "tp1_h4": {
+      "price": 0.538,
+      "touches": 3,
+      "dates": [
+        "2024-10-15",
+        "2024-11-02"
+      ]
+    },
+    "tp2_h4": {
+      "price": 0.53,
+      "touches": 4,
+      "dates": [
+        "2020-03-19",
+        "2020-03-23"
+      ]
+    }
+  },
+  "sizing": {
+    "account_usd": 10000,
+    "risk_pct": 0.01,
+    "risk_budget_usd": 100.0,
+    "stop_distance_pips": 70.0,
+    "pip_size_jpy": 0.0001,
+    "contract_size": 100000,
+    "usd_jpy_derived": 1.0,
+    "pip_value_usd_per_lot": 10.0,
+    "risk_per_lot_usd": 700.0,
+    "raw_lots": 0.1429,
+    "rounded_lots": 0.14,
+    "planned_risk_usd": 98.0
+  },
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 5:00 p.m. New York Time (EST, UTC-5)",
+    "close_utc": "2026-11-27 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (EST applies)",
+    "pending_order_expiry": "23:00 PKT Friday 27 Nov (18:00 UTC) = 4 h before NY close",
+    "position_close": "01:00 PKT Saturday 28 Nov (20:00 UTC) = 2 h before NY close",
+    "status": "verified"
+  }
+}

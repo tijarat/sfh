@@ -1,0 +1,21 @@
+Create File into Report Folder : \REPORTS\[FULL_MODEL_NAME_AND_VERSION]\REPORT_YYMMDDHH24MISS\Information.txt
+
+The above file includes following information
+
+1. Slug: "[paircde]-cot-report-weekly-analysis-forecast-[mmdd].html". (i.e.[paircde] nzdjpy, eurusd, eurgbp etc)
+2. Short Description: 150 character Max Description for Blogpost.
+3. Comma Seperated Suggested Labels for Blogpost
+4. Blog Title: NZDJPY COT Report | Weekly Analysis & Forecast | 31 Oct 2026
+5. html description for archive.org "Description" Field. Proper Two Paragraph in html tags and link to Post. Before Paragraph Image in html [Archive.org Heading]
+6. Image Slug : "[paircde]-sfh-cot-[mmdd]\post-title-image.jpg". (i.e.[paircde] nzdjpy, eurusd, eurgbp etc)
+7. Archive.org Heading : "Title Image - [PAIRCODE] COT Report | Weekly Analysis & Forecast | [DD MMM YYYY]"
+8. Image Creator :  "StockForexHub.Com Archive"
+9. Report Creator : "StockForexHub.Com"
+10. Arhive PDF URL : "https://archive.org/download/[paircde]-cot-report-weekly-analysis-forecast-[mmdd]/report.pdf
+11. Arhive URL : "https://archive.org/details/[paircde]-cot-report-weekly-analysis-forecast-[mmdd]"
+
+
+
+
+
+

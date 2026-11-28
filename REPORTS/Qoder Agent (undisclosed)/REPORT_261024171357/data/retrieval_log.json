@@ -1,0 +1,45 @@
+{
+  "data_retrieved_final_pkt": "Saturday, 24 October 2026, 17:24 PKT",
+  "data_retrieved_final_utc": "Saturday, 24 October 2026, 12:24 UTC",
+  "basis": "write time of the last source file saved by this run (e-Stat October 2026 release calendar, 17:24:31 PKT / 12:24:31 UTC); not the build time",
+  "sources": {
+    "cftc_legacy": {
+      "url": "https://www.cftc.gov/files/dea/history/deacot2026.zip",
+      "saved_as": "data/raw/deacot2026.zip",
+      "retrieved_pkt": "2026-10-24 17:14:45 PKT",
+      "retrieved_utc": "2026-10-24T12:14:45Z"
+    },
+    "cftc_tff": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
+      "saved_as": "data/raw/fut_fin_txt_2026.zip",
+      "retrieved_pkt": "2026-10-24 17:14:46 PKT",
+      "retrieved_utc": "2026-10-24T12:14:46Z"
+    },
+    "prices": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NZDJPY=X",
+      "saved_as": "data/raw/yahoo_1d.json",
+      "retrieved_pkt": "2026-10-24 17:17:29 PKT",
+      "retrieved_utc": "2026-10-24T12:17:29Z",
+      "kraken_status": "unreachable - DNS resolution failed on two attempts; Yahoo fallback used, recorded in price_data.json"
+    },
+    "calendar_nz": {
+      "url": "https://www.stats.govt.nz/assets/Uploads/Release-calendar/2026-10.json",
+      "saved_as": "data/raw/statsnz_2026-10.json",
+      "retrieved_pkt": "2026-10-24 17:20:20 PKT",
+      "retrieved_utc": "2026-10-24T12:20:20Z"
+    },
+    "calendar_jp": {
+      "url": "https://www.e-stat.go.jp/release-calendar?page_month=202610",
+      "saved_as": "data/raw/estat_202610_ja.html",
+      "retrieved_pkt": "2026-10-24 17:24:31 PKT",
+      "retrieved_utc": "2026-10-24T12:24:31Z"
+    },
+    "calendar_jp_boj": {
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "saved_as": "data/raw/boj_mpm_schedule.html",
+      "retrieved_pkt": "2026-10-24 17:18:35 PKT",
+      "retrieved_utc": "2026-10-24T12:18:35Z",
+      "note": "MPM dates 29-30 October 2026, statement and Outlook Report on 30 October; release time not pre-announced"
+    }
+  }
+}

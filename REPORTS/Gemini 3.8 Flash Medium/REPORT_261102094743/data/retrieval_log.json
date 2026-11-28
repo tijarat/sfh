@@ -1,0 +1,14 @@
+{
+  "cftc_source": "CFTC.gov — Commitments of Traders, Futures Only, Legacy format",
+  "cftc_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+  "as_of_date": "2026-10-27",
+  "official_release_date": "2026-10-30",
+  "official_release_time_et": "15:30 EDT",
+  "price_source": "Yahoo Finance — NZDJPY=X daily OHLC",
+  "price_symbol": "NZDJPY=X",
+  "price_bars_verified": 524,
+  "price_range": "Oct 2024 – Oct 2026",
+  "data_retrieved_final_pkt": "Saturday, 31 October 2026, 09:48 PKT",
+  "data_retrieved_final_utc": "Saturday, 31 October 2026, 04:48 UTC",
+  "notes": "CFTC data retrieved via direct download; price data via Yahoo Finance. TFF report retrieved from same CFTC release."
+}

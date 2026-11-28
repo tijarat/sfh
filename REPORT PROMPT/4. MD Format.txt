@@ -1,0 +1,63 @@
+STOCKFOREXHUB.COM — WEEKLY COT ARTICLE (MARKDOWN) FORMAT
+Version: 1.0 — Extracted from the article-structure and editable-article sections of 2. Instructions.txt
+Purpose: This file controls the editable Markdown article only — its file format, naming, content structure, word count, and consistency requirements. The approved COT methodology, formulas, scoring weights, pair-selection rules, technical-analysis rules, and risk-management rules remain defined in 2. Instructions.txt. Do not change those rules to fit the article.
+Authority split: 2. Instructions.txt = data processing and methodology. 3. PDF Format.txt = the six-page PDF. This file = the Markdown article.
+
+#####################################################################
+A. DELIVERABLE FORMAT (moved from 2. Instructions.txt §21A in BACKUP_2026-10-24)#####################################################################
+
+Generate the complete, publication-ready article in an editable Markdown file with the .md extension, or another genuinely editable format if Markdown file creation is unavailable.
+
+The article must comply with the word-count, structure, writing style, methodology, and disclosure requirements specified in this file and in 2. Instructions.txt.
+
+Ensure that the article is complete and consistent with the corresponding PDF and CSV, including reporting dates, currency scores, pair rankings, technical analysis, and conclusions.
+
+Save the file using a date-specific filename, such as StockForexHub_Weekly_COT_Outlook_YYYY-MM-DD.md.
+
+Do not provide only an excerpt, a summary, or instructions for creating the article.
+
+#####################################################################
+B. REQUIRED ARTICLE STRUCTURE (moved from 2. Instructions.txt §20 in BACKUP_2026-10-24)
+#####################################################################
+
+Produce a publication-ready article of approximately 750–900 words, targeting about 850 words. The article should use natural, clear English that a retail trader can understand without sacrificing analytical precision.
+
+Use the title:
+
+**Weekly Forex COT Outlook — [Publication Date]**
+
+Use the subtitle:
+
+**Institutional Positioning, Currency Strength & the Weekly Trade Plan**
+
+Include these sections:
+
+1. Executive answer: identify the leading pair, the strongest currency, the weakest currency, and whether a trade is currently actionable.
+2. COT data snapshot: explain the reporting date, release date, source, and primary classification.
+3. Currency-strength results: summarize the scorecard and strongest-versus-weakest separation.
+4. Weekly positioning change: explain what changed since the previous comparable report.
+5. TFF comparison: explain relevant agreement, disagreement, or missing data.
+6. USD methodology: disclose the synthetic USD calculation and equal-weighting assumption.
+7. Why this pair leads: explain the actual score evidence and why the other six currencies were not selected as the extreme pair.
+8. Technical trade plan: provide supported entry, stop, targets, risk/reward, and invalidation, or explicitly state that no acceptable entry is available.
+9. Economic catalysts and risks: cover verified high-impact events and relevant uncertainties.
+10. Weekly conclusion: summarize the directional outlook, trade conditions, and weekend-gap precautions.
+
+The main article should not be overloaded with every raw number. Place detailed calculations and the full scorecard in separate supporting material.
+
+Do not pad the article with generic market commentary. Each material conclusion should connect to verified data or a clearly disclosed modelling assumption.
+
+#####################################################################
+C. ARTICLE ACCEPTANCE CHECK
+#####################################################################
+
+Before presenting the article as complete, verify only what this file and 2. Instructions.txt already require:
+
+□ The article is an actual .md file with a date-specific filename.
+□ The title and subtitle match section B and use the real dates.
+□ The length is within the 750–900 word range.
+□ All ten sections from section B are present and in order.
+□ Dates, currency scores, pair ranking, direction, technical levels and conclusions match the PDF and CSV exactly.
+□ The synthetic USD method, K = 20, C3 = 0.00, and the model-selected leading pair are reported as approved, with no rule changed for presentation.
+□ Unverified or unavailable data is disclosed rather than invented.
+□ The article is complete, not an excerpt, summary, outline, or set of instructions.

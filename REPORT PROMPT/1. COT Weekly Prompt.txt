@@ -1,0 +1,86 @@
+Flush Cache, Read all five instruction files UNDER PROJECT \REPORT PROMPT completely before starting and update executebales (python etc) before start.
+\REPORT PROMPT\2. Instructions.txt
+\REPORT PROMPT\3. PDF Format.txt
+\REPORT PROMPT\4. MD Format.txt
+\REPORT PROMPT\5. Institutional Review & QA Checklist.txt
+\REPORT PROMPT\6. MD Format to HMTL Ready Article.html"
+\REPORT PROMPT\7. Info.txt"
+
+2. Instructions.txt is the authoritative source for COT methodology, formulas, scoring weights, currency-pair ranking, trading rules, and risk management. It also owns the CSV, Python source, execution and verification, and failure-handling deliverables.
+
+3. PDF Format.txt is the authoritative source for the six-page PDF structure, page layouts, typography, tables, charts, footers, editorial standards, and removal of redundant, duplicate, irrelevant, or unsupported content. Strictly follow inststructions while making pdf.
+
+3A. MD Format.txt is the authoritative source for the Markdown article: its editable file format and date-specific filename, title, subtitle, word count, ten-section structure, and article acceptance check. Strictly follow its instructions while making the .md article.
+
+3B. Frozen layout: the six-page PDF is produced only by \SFH_COT_LAYOUT\build_pdf.py from \SFH_COT_LAYOUT\master_6page.html. A weekly run edits \SFH_COT_LAYOUT\tokens.json (values, table rows and prose slots) and never edits the master or renders with another script. Read \SFH_COT_LAYOUT\AGENT_RULES.md and \SFH_COT_LAYOUT\TOKENS.md before starting. The build prints the conformance gate; the PDF is not final until that gate reports 0 failures.
+
+3C. 5. Institutional Review & QA Checklist.txt is the authoritative source for the Pre-Finalization Gate: operational expiry synchronization, worst-case boundary risk sizing, real candlestick charting, negative carry disclosure, macroeconomic context, cross-asset veto, and post-TP1 trailing rules. The report, PDF, and article MUST satisfy its 10-gate audit before delivery.
+
+4. After pdf Report Finlized and QA Passed. Take jpg screenshot into folder for each page. size (910x1287)
+
+Follow all five files together. Do not change the approved calculations, scoring weights, or trading rules merely to improve the report's presentation. Do not repeat information unnecessarily or invent missing data, prices, technical levels, or economic events.
+
+If the files contain a genuine conflict, identify it explicitly and ask for clarification rather than silently choosing a rule. Validate the calculations, the final PDF, and the final article against all five files before delivery.
+
+Note1: Work independently regardless of previous analysis. No change in other files, executeables in the project
+Note2: Create a new Fresh Folder according to Point No. 5 and do not use older analysis folders.
+Note3: Mandatory 4-Day Cycle Delta & Holiday Delay Hard-Stop Gate:
+	-- Verify D_pub - D_as_of == exactly 4 calendar days (Tuesday snapshot for Saturday publication).
+	-- If D_pub - D_as_of > 4 days (e.g. 11 days), verify the official CFTC release schedule for US Federal Holiday delays (e.g. Veterans Day, Thanksgiving).
+	-- When the CFTC delays release to Monday, STOP IMMEDIATELY. State the delay reason and refuse to compile.
+	-- NEVER re-publish or duplicate a previous week's COT report under the current calendar date.
+
+5. Report Folder : \REPORTS\[FULL_MODEL_NAME_AND_VERSION]\REPORT_YYMMDDHH24MISS\
+	--	Rule for [FULL_MODEL_NAME_AND_VERSION]: 
+		---	State your complete model name, version, and tier/effort which user selected at prompt 
+		---	(e.g. "Gemini 3.8 Flash High", "GPT-6 Pro","Qwen3.8-Flash Medium","6 Luna High"). 
+		---	Never output just the family name like "GEMINI".
+		--- if model name, version and tier/effort not authorize to disclose. use user selected model name, version, and tier/effort
+		
+6.	User best approach to save time and check list repititive process in order to save resources but not compromize any prompt instruction.		
+
+MANDATORY PDF CONFORMANCE GATE — NO EXCEPTIONS
+
+The PDF is NOT final and MUST NOT be delivered unless every applicable
+requirement in this file passes against the rendered PDF.
+
+For each page, create a conformance record mapping each numbered or bulleted
+specification to observed evidence from the rendered PDF. For Page 1, record
+the specification line, expected value, observed value, and PASS or FAIL for
+every text item and layout requirement.
+
+Check the rendered PDF itself, not just the source code or intended drawing
+coordinates. Verify exact wording and punctuation; font family, weight, and
+size; text color; alignment; visible position; line spacing; box dimensions
+and padding; and required text-run count. Define positions using the visible
+text or box edge named in the specification. Do not treat a baseline as a
+text-top position.
+
+A check is PASS only when the observed rendered value matches the specification.
+“Looks close,” “present,” or “not clipped” is not a pass. Any mismatch,
+unverified value, missing evidence, or ambiguity is FAIL. Do not substitute
+smaller fonts, altered wording, approximate spacing, or extra cover text.
+
+Data-retrieval time must be the verified source-retrieval time, recorded with
+PKT and UTC. Never substitute the PDF build time. If retrieval time cannot be
+verified, mark it unavailable and do not claim PDF acceptance.
+
+Do not create final JPG screenshots or mark QA passed until all conformance
+checks pass. If any check fails, correct the PDF, render it again, and repeat
+the checks. If the instructions conflict or do not define a measurable
+reference, stop and report the conflict instead of choosing silently.
+
+MANDATORY ARTICLE CONFORMANCE CHECK — SAME DISCIPLINE
+
+Apply the same verification method to the Markdown article, measured against
+4. MD Format.txt instead of the rendered PDF. The article is NOT final and MUST
+NOT be delivered until each specification line in that file shows observed
+evidence from the saved file itself: an actual .md file with the date-specific
+filename, the title and subtitle exactly as specified, the length inside the
+approved word range, all required sections present and in order, and reporting
+dates, currency scores, pair ranking, direction, technical levels and
+conclusions identical to the PDF and CSV.
+
+The article has no geometry to measure, so the checks are content, filename and
+cross-file consistency. Use the same PASS / FAIL record. Any mismatch, missing
+section, or unverified value is FAIL: correct the article and repeat the check.

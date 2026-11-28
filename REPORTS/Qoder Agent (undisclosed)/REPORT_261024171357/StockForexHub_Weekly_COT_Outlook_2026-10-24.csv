@@ -1,0 +1,37 @@
+Record,Rank,Currency_or_Pair,Base_Currency,Base_Score,Quote_Currency,Quote_Score,Legacy_Long,Legacy_Short,Current_NPI,Previous_NPI,Delta_NPI,C2_Scaled,C3,Final_Score,TFF_NPI,TFF_Comparison,Separation,Implied_Direction,Note
+Currency,1,JPY,,,,,200186,130308,21.14,15.11,6.03,30.17,0.00,20.23,-14.17,Disagreement,,,Legacy Futures-Only Non-Commercial
+Currency,2,USD,,,,,N/A,N/A,27.28,30.37,-3.09,-15.44,0.00,12.51,N/A,N/A,,,"Synthetic USD proxy, Method 1A equal-weighted; no CFTC USD contract"
+Currency,3,CAD,,,,,101653,176362,-26.87,-34.49,7.62,38.10,0.00,-6.60,-61.65,Agreement,,,Legacy Futures-Only Non-Commercial
+Currency,4,CHF,,,,,29938,48088,-23.26,-28.68,5.42,27.11,0.00,-7.18,-40.25,Agreement,,,Legacy Futures-Only Non-Commercial
+Currency,5,GBP,,,,,54228,134648,-42.58,-54.76,12.18,60.91,0.00,-10.32,25.38,Disagreement,,,Legacy Futures-Only Non-Commercial
+Currency,6,EUR,,,,,226421,360945,-22.90,-23.58,0.68,3.39,0.00,-12.90,-21.60,Agreement,,,Legacy Futures-Only Non-Commercial
+Currency,7,AUD,,,,,98419,225711,-39.27,-37.35,-1.92,-9.62,0.00,-25.97,41.99,Disagreement,,,Legacy Futures-Only Non-Commercial
+Currency,8,NZD,,,,,21725,79874,-57.23,-48.84,-8.40,-41.98,0.00,-44.84,-41.16,Agreement,,,Legacy Futures-Only Non-Commercial
+Pair,1,NZDJPY,NZD,-44.84,JPY,20.23,,,,,,,,,,,65.06,SELL,Buy the stronger currency against the weaker
+Pair,2,NZDUSD,NZD,-44.84,USD,12.51,,,,,,,,,,,57.35,SELL,Buy the stronger currency against the weaker
+Pair,3,AUDJPY,AUD,-25.97,JPY,20.23,,,,,,,,,,,46.20,SELL,Buy the stronger currency against the weaker
+Pair,4,AUDUSD,AUD,-25.97,USD,12.51,,,,,,,,,,,38.48,SELL,Buy the stronger currency against the weaker
+Pair,5,NZDCAD,NZD,-44.84,CAD,-6.60,,,,,,,,,,,38.24,SELL,Buy the stronger currency against the weaker
+Pair,6,NZDCHF,NZD,-44.84,CHF,-7.18,,,,,,,,,,,37.66,SELL,Buy the stronger currency against the weaker
+Pair,7,GBPNZD,GBP,-10.32,NZD,-44.84,,,,,,,,,,,34.52,BUY,Buy the stronger currency against the weaker
+Pair,8,EURJPY,EUR,-12.90,JPY,20.23,,,,,,,,,,,33.13,SELL,Buy the stronger currency against the weaker
+Pair,9,EURNZD,EUR,-12.90,NZD,-44.84,,,,,,,,,,,31.94,BUY,Buy the stronger currency against the weaker
+Pair,10,GBPJPY,GBP,-10.32,JPY,20.23,,,,,,,,,,,30.55,SELL,Buy the stronger currency against the weaker
+Pair,11,CHFJPY,CHF,-7.18,JPY,20.23,,,,,,,,,,,27.41,SELL,Buy the stronger currency against the weaker
+Pair,12,CADJPY,CAD,-6.60,JPY,20.23,,,,,,,,,,,26.83,SELL,Buy the stronger currency against the weaker
+Pair,13,EURUSD,EUR,-12.90,USD,12.51,,,,,,,,,,,25.41,SELL,Buy the stronger currency against the weaker
+Pair,14,GBPUSD,GBP,-10.32,USD,12.51,,,,,,,,,,,22.83,SELL,Buy the stronger currency against the weaker
+Pair,15,USDCHF,USD,12.51,CHF,-7.18,,,,,,,,,,,19.69,BUY,Buy the stronger currency against the weaker
+Pair,16,AUDCAD,AUD,-25.97,CAD,-6.60,,,,,,,,,,,19.37,SELL,Buy the stronger currency against the weaker
+Pair,17,USDCAD,USD,12.51,CAD,-6.60,,,,,,,,,,,19.11,BUY,Buy the stronger currency against the weaker
+Pair,18,AUDNZD,AUD,-25.97,NZD,-44.84,,,,,,,,,,,18.87,BUY,Buy the stronger currency against the weaker
+Pair,19,AUDCHF,AUD,-25.97,CHF,-7.18,,,,,,,,,,,18.79,SELL,Buy the stronger currency against the weaker
+Pair,20,GBPAUD,GBP,-10.32,AUD,-25.97,,,,,,,,,,,15.65,BUY,Buy the stronger currency against the weaker
+Pair,21,EURAUD,EUR,-12.90,AUD,-25.97,,,,,,,,,,,13.07,BUY,Buy the stronger currency against the weaker
+Pair,22,USDJPY,USD,12.51,JPY,20.23,,,,,,,,,,,7.72,SELL,Buy the stronger currency against the weaker
+Pair,23,EURCAD,EUR,-12.90,CAD,-6.60,,,,,,,,,,,6.30,SELL,Buy the stronger currency against the weaker
+Pair,24,EURCHF,EUR,-12.90,CHF,-7.18,,,,,,,,,,,5.72,SELL,Buy the stronger currency against the weaker
+Pair,25,GBPCAD,GBP,-10.32,CAD,-6.60,,,,,,,,,,,3.72,SELL,Buy the stronger currency against the weaker
+Pair,26,GBPCHF,GBP,-10.32,CHF,-7.18,,,,,,,,,,,3.14,SELL,Buy the stronger currency against the weaker
+Pair,27,EURGBP,EUR,-12.90,GBP,-10.32,,,,,,,,,,,2.58,SELL,Buy the stronger currency against the weaker
+Pair,28,CADCHF,CAD,-6.60,CHF,-7.18,,,,,,,,,,,0.58,BUY,Buy the stronger currency against the weaker

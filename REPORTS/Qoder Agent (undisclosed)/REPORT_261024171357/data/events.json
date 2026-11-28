@@ -1,0 +1,92 @@
+{
+  "as_of_date": "2026-10-20",
+  "week": "2026-10-26 to 2026-10-30",
+  "leading_pair": "NZDJPY",
+  "events": [
+    {
+      "date": "2026-10-28",
+      "event": "Employment indicators: September 2026 (filled jobs, gross earnings)",
+      "currency": "NZD",
+      "impact": "Medium",
+      "verified": true,
+      "time_local": "10:45",
+      "local_tz": "NZDT, UTC+13",
+      "pkt": "Wed, 28 Oct 2026, 02:45 PKT",
+      "source": "StatsNZ information-release calendar (stats.govt.nz, October 2026)"
+    },
+    {
+      "date": "2026-10-29",
+      "event": "Trade statistics: September 2026 (exports detailed, imports provisional)",
+      "currency": "JPY",
+      "impact": "Medium",
+      "verified": true,
+      "time_local": "09:30",
+      "local_tz": "JST, UTC+9",
+      "pkt": "Thu, 29 Oct 2026, 05:30 PKT",
+      "source": "e-Stat official release calendar (Ministry of Finance Japan)"
+    },
+    {
+      "date": "2026-10-30",
+      "event": "Labour Force Survey: September 2026 (unemployment rate, employment change)",
+      "currency": "JPY",
+      "impact": "High",
+      "verified": true,
+      "time_local": "08:30",
+      "local_tz": "JST, UTC+9",
+      "pkt": "Fri, 30 Oct 2026, 04:30 PKT",
+      "source": "e-Stat official release calendar (Statistics Bureau of Japan)"
+    },
+    {
+      "date": "2026-10-30",
+      "event": "Consumer Price Index, Tokyo wards: October 2026 mid-month flash",
+      "currency": "JPY",
+      "impact": "Medium",
+      "verified": true,
+      "time_local": "08:30",
+      "local_tz": "JST, UTC+9",
+      "pkt": "Fri, 30 Oct 2026, 04:30 PKT",
+      "source": "e-Stat official release calendar (Statistics Bureau of Japan)"
+    },
+    {
+      "date": "2026-10-30",
+      "event": "Indices of Industrial Production: September 2026 preliminary",
+      "currency": "JPY",
+      "impact": "Medium",
+      "verified": true,
+      "time_local": "08:50",
+      "local_tz": "JST, UTC+9",
+      "pkt": "Fri, 30 Oct 2026, 04:50 PKT",
+      "source": "e-Stat official release calendar (METI)"
+    },
+    {
+      "date": "2026-10-30",
+      "event": "Current Survey of Commerce: September 2026 retail sales preliminary",
+      "currency": "JPY",
+      "impact": "Medium",
+      "verified": true,
+      "time_local": "08:50",
+      "local_tz": "JST, UTC+9",
+      "pkt": "Fri, 30 Oct 2026, 04:50 PKT",
+      "source": "e-Stat official release calendar (METI)"
+    },
+    {
+      "date": "2026-10-30",
+      "event": "Bank of Japan Monetary Policy Meeting decision and Outlook Report (meeting 29-30 October)",
+      "currency": "JPY",
+      "impact": "High",
+      "verified": false,
+      "time_local": "not published",
+      "local_tz": "JST, UTC+9",
+      "pkt": "not published",
+      "source": "BoJ Monetary Policy Meetings schedule (boj.or.jp); statement time not pre-announced"
+    }
+  ],
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 17:00 New York time (EDT, UTC-4 on 30 October 2026)",
+    "close_utc": "2026-10-30T21:00:00Z",
+    "us_dst_ends": "Sunday 1 November 2026",
+    "pending_order_expiry": "Friday, 30 October 2026, 23:00 PKT",
+    "position_close": "Saturday, 31 October 2026, 01:00 PKT",
+    "status": "EDT in force on 30 October 2026; EST deadlines do not apply until 6 November 2026"
+  }
+}

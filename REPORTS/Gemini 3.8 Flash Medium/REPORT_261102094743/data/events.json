@@ -1,0 +1,62 @@
+{
+  "week_start_date": "2026-11-02",
+  "week_end_date": "2026-11-06",
+  "leading_currencies": [
+    "NZD",
+    "JPY"
+  ],
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 5:00 p.m. New York Time (EST, UTC-5)",
+    "close_utc": "2026-11-06 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (US DST ended 1 Nov — EST applies)",
+    "pending_order_expiry": "23:00 PKT Friday 6 Nov (18:00 UTC) = 4 h before NY close",
+    "position_close": "01:00 PKT Saturday 7 Nov (20:00 UTC) = 2 h before NY close",
+    "status": "verified"
+  },
+  "events": [
+    {
+      "date": "03 Nov",
+      "event": "RBA Cash Rate Decision & Monetary Policy Statement",
+      "currency": "AUD",
+      "impact": "High",
+      "time_local": "14:30",
+      "local_tz": "AEDT (UTC+11)",
+      "pkt": "Tuesday 3 November 2026 08:30 PKT",
+      "verified": true,
+      "source": "RBA rba.gov.au/monetary-policy/calendar.html"
+    },
+    {
+      "date": "03 Nov",
+      "event": "NZ Quarterly Employment Change & Unemployment Rate",
+      "currency": "NZD",
+      "impact": "High",
+      "time_local": "10:45",
+      "local_tz": "NZDT (UTC+13)",
+      "pkt": "Tuesday 3 November 2026 22:45 PKT",
+      "verified": true,
+      "source": "StatsNZ stats.govt.nz"
+    },
+    {
+      "date": "05 Nov",
+      "event": "Bank of England Official Bank Rate & Monetary Policy Report",
+      "currency": "GBP",
+      "impact": "High",
+      "time_local": "12:00",
+      "local_tz": "GMT (UTC+0)",
+      "pkt": "Thursday 5 November 2026 17:00 PKT",
+      "verified": true,
+      "source": "Bank of England bankofengland.co.uk"
+    },
+    {
+      "date": "06 Nov",
+      "event": "US Non-Farm Payrolls & Unemployment Rate",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Friday 6 November 2026 18:30 PKT",
+      "verified": true,
+      "source": "BLS bls.gov/schedule/news_release/empsit.htm"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+C:\Users\muhiuddin\AppData\Local\Programs\Python\Python312\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+check                                                    spec       observed    delta  status
+--------------------------------------------------------------------------------------------------
+p1 super-header ink top                                  18.0         18.043    0.043  PASS
+p1 title ink top                                         65.0         65.059    0.059  PASS
+p1 subtitle 1 ink top                                    77.0         77.055    0.055  PASS
+p1 subtitle 2 ink top                                    82.5         82.474   -0.026  PASS
+p1 divider y                                             24.0           24.0      0.0  PASS
+p1 metadata box top                                      97.0           97.0      0.0  PASS
+p1 callout box top                                      207.0          207.0      0.0  PASS
+p1 prepared-by ink bottom                               271.0        271.039    0.039  PASS
+p1 disclaimer ink bottom                                285.0        284.975   -0.025  PASS
+p2 header ink top                                       17.82         17.789   -0.031  PASS
+p2 footer ink top                                      276.89        276.863   -0.027  PASS
+p2 footer ink bottom                                   279.61        279.572   -0.038  PASS
+p2 header rule y                                         23.0           23.0      0.0  PASS
+p2 section-1 heading ink top                            29.05         29.072    0.022  PASS
+p3 header ink top                                       17.82         17.789   -0.031  PASS
+p3 footer ink top                                      276.89        276.863   -0.027  PASS
+p3 footer ink bottom                                   279.61        279.572   -0.038  PASS
+p3 header rule y                                         23.0           23.0      0.0  PASS
+p4 header ink top                                       17.82         17.789   -0.031  PASS
+p4 footer ink top                                      276.89        276.863   -0.027  PASS
+p4 footer ink bottom                                   279.61        279.572   -0.038  PASS
+p4 header rule y                                         23.0           23.0      0.0  PASS
+p5 header ink top                                       17.82         17.789   -0.031  PASS
+p5 footer ink top                                      276.89        276.863   -0.027  PASS
+p5 footer ink bottom                                   279.61        279.572   -0.038  PASS
+p5 header rule y                                         23.0           23.0      0.0  PASS
+p6 header ink top                                       17.82         17.789   -0.031  PASS
+p6 footer ink top                                      276.89        276.863   -0.027  PASS
+p6 footer ink bottom                                   279.61        279.572   -0.038  PASS
+p6 header rule y                                         23.0           23.0      0.0  PASS
+--------------------------------------------------------------------------------------------------
+page count                                                  6              6        0  PASS
+page width mm                                           210.0         209.89   -0.111  PASS
+page height mm                                          297.0         297.01    0.011  PASS
+p1 divider x0                                            30.0         29.898   -0.102  PASS
+p1 divider width                                        150.0        150.019    0.019  PASS
+p1 box1 width                                           165.0          165.1      0.1  PASS
+p1 box2 width                                           165.0          165.1      0.1  PASS
+p2 header rule x0                                        9.88           9.79    -0.09  PASS
+p2 divider1 x0                                            5.0          5.027    0.027  PASS
+p2 divider2 x0                                            5.0          5.027    0.027  PASS
+p2 content bottom clearance mm                         >= 2.0         32.005   30.005  PASS
+p2 chart box 150.0x42.1                            150.0x42.0   150.02x42.07    0.069  PASS
+p3 header rule x0                                        9.88           9.79    -0.09  PASS
+p3 divider1 x0                                            5.0          5.027    0.027  PASS
+p3 divider2 x0                                            5.0          5.027    0.027  PASS
+p3 content bottom clearance mm                         >= 2.0         75.302   73.302  PASS
+p3 chart box 150.0x42.1                            150.0x42.0   150.02x42.07    0.069  PASS
+p4 header rule x0                                        9.88           9.79    -0.09  PASS
+p4 divider1 x0                                            5.0          5.027    0.027  PASS
+p4 divider2 x0                                            5.0          5.027    0.027  PASS
+p4 content bottom clearance mm                         >= 2.0         28.036   26.036  PASS
+p4 chart box 150.0x42.1                            150.0x42.0   150.02x42.07    0.069  PASS
+p5 header rule x0                                        9.88           9.79    -0.09  PASS
+p5 divider1 x0                                            5.0          5.027    0.027  PASS
+p5 divider2 x0                                            5.0          5.027    0.027  PASS
+p5 content bottom clearance mm                         >= 2.0          3.071    1.071  PASS
+p5 chart box 150.0x42.1                            150.0x42.0   150.02x42.07    0.069  PASS
+p6 header rule x0                                        9.88           9.79    -0.09  PASS
+p6 divider1 x0                                            5.0          5.027    0.027  PASS
+p6 divider2 x0                                            5.0          5.027    0.027  PASS
+p6 divider3 x0                                            5.0          5.027    0.027  PASS
+p6 content bottom clearance mm                         >= 2.0         28.461   26.461  PASS
+
+0 failing check(s)
+
+--------------------------------------------------------------------------------------------------
+no leftover template tokens                                    PASS  
+every span in Arial                                            PASS  {}
+colours inside the approved palette                            PASS  {}
+no text below 7.0 pt                                           PASS  []
+all ten section headings present                               PASS  
+10 headings at 16 pt                                           PASS  10 spans
+4 chart titles, Arial Bold 14 pt navy                          PASS  [('Chart 1: Eig', 14.0, '#12
+cover super-header 20 pt bold navy                             PASS  
+cover title 28 pt bold navy                                    PASS  
+cover subtitle 14 pt bold black                                PASS  
+cover disclaimer 8 pt navy                                     PASS  
+body copy 12 pt on pages 2-6                                   PASS  90 spans
+leading candidate is two runs, direction coloured              PASS  
+Section 10 disclosure 11 pt                                    PASS  [8.2, 8.6, 11.0]
+scorecard highlights highest in pale blue                      PASS  
+scorecard highlights lowest in pale red                        PASS  
+28-pair table highlights rank 1                                PASS  
+trade-plan table 10 pt                                         PASS  [10.0]
+events table 10 pt                                             PASS  [10.0]
+p2 header and footer text                                      PASS  
+p3 header and footer text                                      PASS  
+p4 header and footer text                                      PASS  
+p5 header and footer text                                      PASS  
+p6 header and footer text                                      PASS  
+cover has no footer or page number                             PASS  
+--------------------------------------------------------------------------------------------------
+25 content checks, 0 failure(s)
