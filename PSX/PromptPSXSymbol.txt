@@ -24,6 +24,7 @@ Challenge both positive and negative assumptions. Explain the reasons behind the
 - Reporting currency: Pakistani rupees (PKR)
 - Risk tolerance: Moderate; explicitly identify if the company is suitable only for high-risk investors.
 - Preferred research style: Detailed, plain-English explanations supported by financial data, original sources, comparisons, and reasoned conclusions.
+- About Author : "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\AboutAuthor.txt#MUHIUDDIN"
 
 If the company name or ticker is ambiguous, resolve its identity using official PSX sources before proceeding.
 
@@ -696,6 +697,7 @@ Present the report in this order:
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/chart1_*_*.png
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/chart2_*_*.png	
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/[SYMBOL]/[SYMBOL]_[YYMMDD]/chartn_*_*.png
+10. Creator : StockForexHub.Com Archive	
 
 
 #### DOCX REPORT FORMAT

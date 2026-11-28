@@ -8,7 +8,7 @@
 <p>Read the complete in-depth equity valuation report and financial model on StockForexHub: <a href="https://www.stockforexhub.com/2026/11/bank-al-habib-bahl-stock-analysis.html">https://www.stockforexhub.com/2026/11/bank-al-habib-bahl-stock-analysis.html</a>.</p>
 5. Slug for archive.org : "https://archive.org/details/bank-al-habib-bahl-stock-analysis"
 6. Slug for BlogPost : "https://www.stockforexhub.com/2026/11/bank-al-habib-bahl-stock-analysis.html"
-7. Slug for Title Image : "https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-bannner.jpg"
+7. Slug for Title Image : "https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-image.webp"
 8. Archive Image Title: "Title Image : Bank AL Habib Limited(BAHL): Stock Analysis & Research Report"
 9. Slug for Images : 
 	https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-image.webp
@@ -22,3 +22,14 @@
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/chart2_deposits_casa_advances.png
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/chart3_peer_comparison.png
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/BAHL/BAHL_261128/chart4_dividends_npl_coverage.png
+
+
+https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-image.webp
+
+https://archive.org/download/bahl-sfh-1128/bank-al-habib-bahl-title-image.webp
+
+
+
+
+https://archive.org/download/bank-al-habib-bahl-stock-analysis/BAHL-261128.pdf
+https://archive.org/download/bank-al-habib-bahl-stock-analysis/BAHL_261128.pdf

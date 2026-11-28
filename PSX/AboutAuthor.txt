@@ -1,0 +1,30 @@
+#MUHIUDDIN:
+	<aside id="about-author">
+	  <img alt="Author muhiuddin" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEgVl1rbAQjqPGC0XMGAaMMk67dR0RUjH3bA3gNB7CRAErxtUGVtMrz249qrQaPdZIx_1msz3Az_phxKfh0NnU_P0E7HgbDnsKxm0OLJvq4i5ZkOqdiWG34toMW8mWa4QupnYq5VaMbTCNaorcY7IEsHgjQrgvpmSwfRd_ygIg2VPtp_vhOaHWYdAcDZ8AS7=rw" />
+	  <div>
+		<p><strong>About the Author</strong></p>
+		<h3><a href="https://www.stockforexhub.com/p/ghulam-muhiuddin.html" rel="author">Muhiuddin, Certified Technical Market Analyst</a></h3>
+		<p><b>Experience</b>: This analysis reflects the insights gained from 18 Years of consistent market analysis and forecasting, specializing in the application of the Elliott Wave Principle and advanced technical structures</p>
+	  </div>
+	</aside>
+	
+	
+#REASEARCH_DESK:
+	<aside id="about-author">
+		<img alt="StockForexHub Research Desk" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEiHJvOWmJyGx-M80sHET98yZyB04hXBestzUthnVstACcwgvWWeTIMVZo6FPB9ZzeFxuwXKlRDkjfLaQnVWlH2z-YFbOyzhlHCOdLWnulw9k_g9u1yQT3EBgznwt6-SsmiE929PlD1K37LTidinEWceBuL_fVrTLZHWrM2e_IZRncAu5zPyfo8RITQsIUID=s512" />
+		<div>
+			<p><strong>About the Author</strong></p>
+			<h3><a href="https://www.stockforexhub.com" rel="author">StockForexHub Research Desk</a></h3>
+			<p><b>Experience</b>: The StockForexHub Institutional Research Desk specializes in forensic financial analysis, equity valuation, macroeconomic forecasting, and energy sector research across Pakistan and global emerging markets.</p>
+		</div>
+	</aside> 	
+	
+#NAVEED:
+	<aside id="about-author">
+	  <img alt="Author Naveed Anjum" loading="lazy" src="https://blogger.googleusercontent.com/img/a/AVvXsEggD2aVAkUb7nzimQHSKB48wekPgixzDyRFuh0ZxdORNCdR7qla75GepbG1Pb6ppJd6vVWDd3jRQrJMQ1fSMP5ymuSeldGiEqNXc5dzehm7S4uhBlQgYMhOb2qq08jo4nDNtRxrY4ek6lkINmewu9HzKQtOTlTTvgI85Ca5h4SDVZlayFwf6fAhX3i4M9Y2=rw" />
+	  <div>
+		<p><strong>About the Author</strong></p>
+		<h3><a href="https://www.stockforexhub.com/p/naveed-anjum.html" rel="author">Naveed Anjum - Senior Gold Market Analyst</a></h3>
+		<p><b>Experience</b>: Professional trader, market strategist, and Senior Gold Analyst contributing in-depth market research to StockForexHub. He is also the founder and CEO of GoldFxPro.com, an analytical platform dedicated to spot gold market dynamics, macroeconomic cycle research, and technical trader education.</p>
+	  </div>
+	</aside> 	
