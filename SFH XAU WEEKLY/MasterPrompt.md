@@ -109,7 +109,6 @@ SEO METADATA
 - **Title image URL Slug:** `https://archive.org/details/gold-sfh-[yymmdd]`
 - **Images slugs:** 
 	--	`https://archive.org/download/gold-sfh-[yymmdd]/gold-weekly-analysis-[yymmdd]-title-image.webp`
-	--	`https://archive.org/download/gold-sfh-market-structure-[yymmdd]/gold-weekly-market-structure.webp`
 	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-4h-smc-order-block-setup.webp`
 	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-market-structure.webp`
 	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-analysis-[yymmdd]-title-image.webp`

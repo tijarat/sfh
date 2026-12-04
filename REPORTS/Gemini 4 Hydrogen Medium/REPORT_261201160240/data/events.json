@@ -1,0 +1,73 @@
+{
+  "week_start_date": "2026-12-01",
+  "week_end_date": "2026-12-04",
+  "leading_currencies": [
+    "AUD",
+    "JPY"
+  ],
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 5:00 p.m. New York Time (EST, UTC-5)",
+    "close_utc": "2026-12-04 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (EST applies)",
+    "pending_order_expiry": "23:00 PKT Friday 4 Dec (18:00 UTC) = 4 h before NY close",
+    "position_close": "01:00 PKT Saturday 5 Dec (20:00 UTC) = 2 h before NY close",
+    "status": "verified"
+  },
+  "events": [
+    {
+      "date": "1 Dec",
+      "event": "US ISM Manufacturing PMI",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "10:00",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Tuesday 1 December 2026 20:00 PKT",
+      "verified": true,
+      "source": "ISM ismworld.org"
+    },
+    {
+      "date": "2 Dec",
+      "event": "Australia Q3 GDP (QoQ / YoY)",
+      "currency": "AUD",
+      "impact": "High",
+      "time_local": "11:30",
+      "local_tz": "AEDT (UTC+11)",
+      "pkt": "Wednesday 2 December 2026 05:30 PKT",
+      "verified": true,
+      "source": "ABS abs.gov.au"
+    },
+    {
+      "date": "2 Dec",
+      "event": "US ADP Non-Farm Employment Change",
+      "currency": "USD",
+      "impact": "Medium",
+      "time_local": "08:15",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Wednesday 2 December 2026 18:15 PKT",
+      "verified": true,
+      "source": "ADP adpemploymentreport.com"
+    },
+    {
+      "date": "3 Dec",
+      "event": "US ISM Services PMI",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "10:00",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Thursday 3 December 2026 20:00 PKT",
+      "verified": true,
+      "source": "ISM ismworld.org"
+    },
+    {
+      "date": "4 Dec",
+      "event": "US Non-Farm Payrolls (NFP) & Unemployment Rate",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Friday 4 December 2026 18:30 PKT",
+      "verified": true,
+      "source": "BLS bls.gov"
+    }
+  ]
+}

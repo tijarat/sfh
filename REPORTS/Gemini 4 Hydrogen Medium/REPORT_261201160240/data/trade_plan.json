@@ -1,0 +1,78 @@
+{
+  "pair": "AUDJPY",
+  "direction": "SELL",
+  "score_separation": 62.61,
+  "reference_price": 106.199,
+  "reference_time_utc": "2026-12-01T11:04:00",
+  "venue": "Yahoo Finance daily OHLC (AUDJPY=X); 517 verified bars Dec 2024-Dec 2026",
+  "entry_zone": [
+    106.4,
+    106.6
+  ],
+  "entry": 106.4,
+  "stop": 107.4,
+  "tp1": 104.4,
+  "tp2": 102.3,
+  "stop_pips": 100.0,
+  "tp1_pips": 200.0,
+  "tp2_pips": 410.0,
+  "rr_tp1": 2.0,
+  "rr_tp2": 4.1,
+  "distance_current_to_entry_pips": 20.1,
+  "setup_expiry": "23:00 PKT Fri 4 Dec",
+  "setup_expiry_rationale": "Cancels before weekend close; defensive exit ahead of US NFP and weekend gap risk.",
+  "invalidation": "Daily close above 107.40",
+  "invalidation_rationale": "A daily close above the 107.40 structural supply shelf invalidates the bearish bias.",
+  "levels": {
+    "entry_zone_low_daily_high": 106.412,
+    "entry_zone_h4_double_touch": {
+      "price": 106.556,
+      "dates": [
+        "2026-11-20",
+        "2026-11-27"
+      ]
+    },
+    "stop_shelf_h4": {
+      "price": 107.412,
+      "touches": 3
+    },
+    "tp1_h4": {
+      "price": 104.43,
+      "touches": 3,
+      "dates": [
+        "2025-12-29",
+        "2026-11-25"
+      ]
+    },
+    "tp2_h4": {
+      "price": 102.3,
+      "touches": 3,
+      "dates": [
+        "2025-12-04",
+        "2025-12-17"
+      ]
+    }
+  },
+  "sizing": {
+    "account_usd": 10000,
+    "risk_pct": 0.01,
+    "risk_budget_usd": 100.0,
+    "stop_distance_pips": 100.0,
+    "pip_size_jpy": 0.01,
+    "contract_size": 100000,
+    "usd_jpy_derived": 159.748,
+    "pip_value_usd_per_lot": 6.26,
+    "risk_per_lot_usd": 626.0,
+    "raw_lots": 0.1597,
+    "rounded_lots": 0.15,
+    "planned_risk_usd": 93.9
+  },
+  "weekend_deadlines": {
+    "new_york_close_convention": "Friday 5:00 p.m. New York Time (EST, UTC-5)",
+    "close_utc": "2026-12-04 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (EST applies)",
+    "pending_order_expiry": "23:00 PKT Friday 4 Dec (18:00 UTC) = 4 h before NY close",
+    "position_close": "01:00 PKT Saturday 5 Dec (20:00 UTC) = 2 h before NY close",
+    "status": "verified"
+  }
+}

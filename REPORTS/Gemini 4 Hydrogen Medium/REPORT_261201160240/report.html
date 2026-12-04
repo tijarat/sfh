@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weekly Forex COT Outlook — master 6-page layout</title>
+<style>
+  /* ============================================================
+     FROZEN LAYOUT. Positions are millimetres from the A4 page edge.
+     A weekly run never edits this file: it replaces {{TOKENS}} in
+     tokens.json. Fixed positions live in the :root block below.
+     ============================================================ */
+  :root{
+    --navy:#122E59; --blue:#2563eb; --green:#16a34a; --red:#dc2626;
+    --pale-blue:#dbeafe; --pale-red:#fee2e2; --gray:#64748b;
+    --page-w:210mm; --page-h:297mm; --tolerance:0.15mm;
+    /* ---- CALIBRATION BLOCK: `top` is the snapped base, `*-dy` the fine nudge.
+       Values produced by calibrate.py against geometry_spec.json.
+       Do not hand-edit; re-run calibrate.py after any CSS change. ---- */
+    /* cover */
+    --c-sh-top:17.242mm;      --c-sh-dy:0.124mm;
+    --c-div-top:23.923mm;     --c-div-dy:0.188mm;
+    --c-title-top:63.845mm;   --c-title-dy:0.161mm;
+    --c-sub1-top:76.70mm;     --c-sub1-dy:-0.335mm;
+    --c-sub2-top:82.03mm;     --c-sub2-dy:-0.176mm;
+    --c-box-top:97mm;         --c-box-dy:-0.102mm;
+    --c-callout-top:207mm;    --c-callout-dy:0.096mm;
+    --c-prepared-top:266.705mm; --c-prepared-dy:-0.286mm;
+    --c-disclaimer-top:278.325mm; --c-disclaimer-dy:-0.009mm;
+    /* pages 2-6 */
+    --m-left:9.88mm; --m-width:190.14mm; --hdr-width:190.24mm;
+    --hdr-top:17.708mm;   --hdr-dy:-0.077mm;
+    --hdr-rule:23mm;      --hdr-rule-dy:-0.019mm;
+    --content-top:28.71mm;--content-dy:-0.150mm;
+    --ftr-top:276.693mm;  --ftr-dy:0.154mm;
+    --div-width:200mm;
+    --chart-w:150mm; --chart-h:42mm;
+  }
+  @page{ size:A4 portrait; margin:0 }
+  *{ box-sizing:border-box }
+  html,body{ margin:0; padding:0; background:#fff }
+  body{ font-family:Arial,Helvetica,sans-serif; color:var(--navy);
+        -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  .page{ position:relative; width:var(--page-w); height:var(--page-h);
+         page-break-after:always; break-after:page; overflow:hidden }
+  .page:last-child{ page-break-after:auto; break-after:auto }
+
+  /* ---------- cover ---------- */
+  .cover-line{ position:absolute; left:0; width:var(--page-w); text-align:center;
+               line-height:1; white-space:nowrap;
+               transform:translateY(var(--dy,0mm)) }
+  .cover-rule{ position:absolute; left:30mm; width:150mm; height:0;
+               border-top:0.6pt solid var(--navy);
+               transform:translateY(var(--dy,0mm)) }
+  .obs{ position:absolute; left:22.5mm; width:165mm; border:0.6pt solid var(--navy);
+        border-radius:5px; transform:translateY(var(--dy,0mm)) }
+  .obs-title{ text-align:center; font-size:12pt; font-weight:bold; line-height:15pt }
+  .obs-underline{ height:0; border-bottom:0.6pt solid var(--navy);
+                  margin:1.5pt auto 6pt auto }
+  table.meta{ width:100%; border-collapse:collapse }
+  table.meta td{ vertical-align:top; text-align:left; font-size:12pt;
+                 line-height:15pt; padding:0 }
+  table.meta td.k{ width:30%; font-weight:bold }
+  table.meta td.v{ width:70% }
+  .lead-sell{ font-weight:bold; color:var(--red) }
+  .lead-buy{ font-weight:bold; color:var(--green) }
+  .lead-sep{ font-weight:normal; color:var(--navy); margin-left:3pt }
+  .callout-head{ text-align:center; font-size:12pt; font-weight:bold; line-height:14pt }
+  .callout-body{ font-size:12pt; line-height:14pt; text-align:justify; margin-top:4pt }
+  .prepared{ font-size:12pt }
+  .disclaimer{ font-size:8pt; line-height:10pt }
+
+  /* ---------- pages 2-6 chrome ---------- */
+  .runhead{ position:absolute; top:var(--hdr-top); left:var(--m-left);
+            width:var(--hdr-width); height:3mm;
+            font-size:8.5pt; line-height:.9;
+            transform:translateY(var(--hdr-dy,0mm)) }
+  .runhead .l{ position:absolute; left:0; top:0 }
+  .runhead .c{ position:absolute; left:0; right:0; top:0; text-align:center }
+  .runhead .r{ position:absolute; right:0; top:0 }
+  .headrule{ position:absolute; top:var(--hdr-rule); left:var(--m-left);
+             width:var(--hdr-width); height:0; border-top:0.6pt solid var(--pale-blue);
+             transform:translateY(var(--hdr-rule-dy,0mm)) }
+  .runfoot{ position:absolute; top:var(--ftr-top); left:var(--m-left);
+            width:var(--hdr-width); height:4mm; font-size:8.2pt; line-height:.9;
+            transform:translateY(var(--ftr-dy,0mm)) }
+  .runfoot .l{ position:absolute; left:0; top:0 }
+  .runfoot .r{ position:absolute; right:0; top:0 }
+  .content{ position:absolute; top:var(--content-top); left:var(--m-left);
+            width:var(--m-width); transform:translateY(var(--content-dy,0mm)) }
+
+  /* ---------- typography ---------- */
+  h2{ font-size:16pt; font-weight:bold; color:var(--navy); margin:0 0 1.6mm 0;
+      line-height:1; page-break-after:avoid }
+  p{ font-size:12pt; line-height:15pt; margin:0 0 1.8mm 0; text-align:justify }
+  ul{ font-size:12pt; line-height:15pt; margin:0 0 1.8mm 0; padding-left:5mm }
+  li{ margin-bottom:0.2mm; text-align:justify }
+  .divider{ width:var(--div-width); height:0; border-top:0.6pt solid var(--navy);
+            margin:3.528mm -4.93mm 2.822mm -4.93mm }
+
+  /* ---------- cards (page 2) ---------- */
+  .cards{ display:flex; gap:3mm; margin:0 0 1mm 0 }
+  .card{ flex:1; border:0.6pt solid var(--navy); border-left-width:2.2pt;
+         border-radius:3px; padding:2mm 2.4mm; font-size:9pt; line-height:11.5pt }
+  .card .k{ font-size:7.5pt; font-weight:bold; letter-spacing:.4pt }
+  .card .v{ font-size:11pt; font-weight:bold; line-height:13pt }
+  .card.up{ border-left-color:var(--green) }
+  .card.down{ border-left-color:var(--red) }
+  .card.neutral{ border-left-color:var(--gray) }
+
+  /* ---------- tables ---------- */
+  table.data{ width:100%; border-collapse:collapse; font-size:9pt;
+              line-height:11.4pt }
+  table.data th{ background:var(--navy); color:#fff; font-weight:bold;
+                 padding:0.9mm 0.8mm; text-align:center; font-size:8pt;
+                 line-height:10pt }
+  table.data td{ padding:0.75mm 0.8mm; text-align:center; border-bottom:0.4pt solid #e2e8f0 }
+  table.data td.l{ text-align:left }
+  tr.top td{ background:var(--pale-blue) }
+  tr.bottom td{ background:var(--pale-red) }
+  .num{ font-variant-numeric:tabular-nums }
+  .pos{ color:var(--green) } .neg{ color:var(--red) }
+  .buy{ color:var(--green); font-weight:bold } .sell{ color:var(--red); font-weight:bold }
+
+  table.pairs{ width:100%; border-collapse:collapse; font-size:8.6pt; line-height:10.6pt }
+  table.pairs th{ background:var(--navy); color:#fff; font-size:7.6pt;
+                  font-weight:bold; padding:0.8mm 0.6mm; text-align:center }
+  table.pairs td{ padding:0.55mm 0.6mm; text-align:center; border-bottom:0.4pt solid #e2e8f0 }
+  table.pairs td.l{ text-align:left }
+  table.pairs tr.rank1 td{ background:var(--pale-blue) }
+  .paircols{ display:flex; gap:4mm }
+  .paircols > div{ flex:1 }
+
+  table.plan{ width:100%; border-collapse:collapse; font-size:10pt; line-height:11.2pt }
+  table.plan th{ background:var(--navy); color:#fff; font-size:10pt; font-weight:bold;
+                 padding:0.7mm 1mm; text-align:left }
+  table.plan td{ padding:0.15mm 1mm; border-bottom:0.4pt solid #e2e8f0; vertical-align:top }
+  table.plan td.p{ width:26%; font-weight:bold }
+  table.plan td.v{ width:31% }
+  table.plan td.j{ width:43% }
+
+  table.events{ width:100%; border-collapse:collapse; font-size:10pt; line-height:12pt;
+                table-layout:fixed }
+  table.events th{ background:var(--navy); color:#fff; font-size:10pt; font-weight:bold;
+                   padding:0.7mm 0.6mm; text-align:center }
+  table.events td{ padding:0.4mm 0.7mm; border-bottom:0.4pt solid #e2e8f0; text-align:center }
+  table.events td.l{ text-align:left }
+  table.events tr.unverified td{ color:var(--red) }
+
+  /* ---------- charts ---------- */
+  .chart-title{ font-size:14pt; font-weight:bold; text-align:center; color:var(--navy);
+                line-height:1; margin:0.9mm 0 0.9mm 0 }
+  .chart{ width:var(--chart-w); height:var(--chart-h); margin:0 auto 1mm auto }
+  .chart img{ width:100%; height:100%; object-fit:contain; display:block }
+  .chart-note{ font-size:7.2pt; line-height:8.6pt; color:var(--gray); text-align:center;
+               margin:0 0 0.6mm 0 }
+
+  .sizing{ font-size:12pt; line-height:15pt }
+  .sizing ul{ margin:0 }
+  .disclosure{ font-size:11pt; line-height:13.5pt }
+  .disclosure p{ font-size:11pt; line-height:13.5pt; margin-bottom:1.4mm }
+  .srcline{ font-size:8.6pt; line-height:11pt; color:var(--gray); margin-top:1.5mm }
+  .small{ font-size:8.6pt; line-height:11pt }
+</style>
+</head>
+<body>
+
+<div class="page" id="p1">
+  <div class="cover-line" style="top:var(--c-sh-top);--dy:var(--c-sh-dy);font-size:20pt;font-weight:bold;color:var(--navy)">STOCKFOREXHUB.COM RESEARCH DESK</div>
+  <div class="cover-rule" style="top:var(--c-div-top);--dy:var(--c-div-dy)"></div>
+  <div class="cover-line" style="top:var(--c-title-top);--dy:var(--c-title-dy);font-size:28pt;font-weight:bold;color:var(--navy)">Weekly Forex COT Outlook</div>
+  <div class="cover-line" style="top:var(--c-sub1-top);--dy:var(--c-sub1-dy);font-size:14pt;font-weight:bold;color:#000">Institutional Positioning, Eight-Currency Strength Model &amp;</div>
+  <div class="cover-line" style="top:var(--c-sub2-top);--dy:var(--c-sub2-dy);font-size:14pt;font-weight:bold;color:#000">the Weekly Trade Plan</div>
+
+  <div class="obs" style="top:var(--c-box-top);--dy:var(--c-box-dy);padding:12pt 3mm">
+    <div class="obs-title">REPORT DETAILS</div>
+    <div class="obs-underline" style="width:74pt"></div>
+    <table class="meta">
+      <tr><td class="k">Publication Date:</td><td class="v">Tuesday, 1 December 2026</td></tr>
+      <tr><td class="k">COT As-Of Date:</td><td class="v">24 November 2026 (Tuesday Snapshot)</td></tr>
+      <tr><td class="k">Official Release:</td><td class="v">Monday, 30 November 2026, 15:30 EST (Delayed by US Thanksgiving)</td></tr>
+      <tr><td class="k">Data Retrieved:</td><td class="v">Tuesday, 1 December 2026, 16:04 PKT (11:04 UTC)</td></tr>
+      <tr><td class="k">Research Analysts:</td><td class="v">Naveed Najum, Muhiuddin, Nabi Ahmad Khan</td></tr>
+      <tr><td class="k">Market Universe:</td><td class="v">Eight Currencies (USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD) &amp; 28 Pairs</td></tr>
+      <tr><td class="k">Leading Candidate:</td><td class="v"><span class="lead-sell">SELL AUDJPY</span><span class="lead-sep">(Score Separation: 62.61 Points)</span></td></tr>
+    </table>
+  </div>
+
+  <div class="obs" style="top:var(--c-callout-top);--dy:var(--c-callout-dy);padding:4mm">
+    <div class="callout-head">THE WEEK AHEAD: PREPARE BEFORE MONDAY</div>
+    <div class="callout-body">The best market decisions begin before the start of week. Understand where speculative positioning stands, identify the gaining or losing momentums, and prepare your scenarios before the market presents its next opportunity. Before Monday&rsquo;s session begins, have this report on your desk with a cup of coffee&mdash;whether you&rsquo;re a trader, analyst, or finance professional.</div>
+  </div>
+
+  <div class="cover-line prepared" style="top:var(--c-prepared-top);--dy:var(--c-prepared-dy)">Prepared by StockForexHub.com Research Desk</div>
+  <div class="cover-line disclaimer" style="top:var(--c-disclaimer-top);--dy:var(--c-disclaimer-dy);left:22.5mm;width:165mm;white-space:normal">COT data reflects delayed futures positioning reported by market participants. This report is prepared for analytical, quantitative, and educational purposes only and does not constitute individual investment advice.</div>
+</div>
+
+<div class="page" id="p2">
+  <div class="runhead"><span class="l">STOCKFOREXHUB.COM</span><span class="c">Weekly Forex COT Outlook &amp; Quantitative Currency Strength</span><span class="r">Tuesday, 1 December 2026</span></div>
+  <div class="headrule"></div>
+  <div class="content">
+    <h2>Section 1. Executive Summary &amp; Market Direction</h2>
+    <p>The proprietary quantitative currency strength model selects <b>SELL AUDJPY</b> as the primary institutional opportunity for the week ahead. The pair establishes the widest directional divergence across the 28-pair universe, registering an absolute score separation of <b>62.61 points</b>. Speculative demand for the Japanese Yen surged back to the top rank (+27.50) on accelerating long accumulation and short covering, while the Australian Dollar fell to the weakest rank (-35.11) amid sustained speculative short interest.</p><p>Despite this decisive institutional polarity, <b>the trade is not actionable at current market prices</b>. Spot trades at 106.199 (Yahoo Finance, 1 Dec 11:04 UTC), sitting 20.1 pips below our structural supply boundary. Execution requires a disciplined Sell Limit order within the 106.40–106.60 resistance zone, with structural invalidation above 107.40 and targets at 104.40 (TP1) and 102.30 (TP2).</p>
+    <div class="cards">
+      <div class="card up"><div class="k">STRONGEST CURRENCY</div><div class="v">JPY (27.50)</div><div>Highest final score in the eight-currency model.</div></div>
+      <div class="card down"><div class="k">WEAKEST CURRENCY</div><div class="v">AUD (-35.11)</div><div>Lowest final score; the short leg of the leading pair.</div></div>
+      <div class="card neutral"><div class="k">PRIMARY MODEL BIAS</div><div class="v">SELL AUDJPY</div><div>Separation 62.61 points · limit order, not filled</div></div>
+    </div>
+    <div class="divider"></div>
+    <h2>Section 2. Eight-Currency Strength Scorecard</h2>
+    <table class="data">
+      <thead><tr>
+        <th>Rank</th><th>Currency</th><th>Legacy Long</th><th>Legacy Short</th>
+        <th>Current NPI (%)</th><th>Previous NPI (%)</th><th>Delta NPI</th>
+        <th>C2 Scaled</th><th>Final Score</th><th>TFF NPI (%)</th><th>TFF Comparison</th>
+      </tr></thead>
+      <tbody><tr class="top">
+  <td>1</td><td class="l"><b>JPY</b></td><td class="num">272,624</td><td class="num">132,906</td>
+  <td class="num">34.45</td><td class="num">28.99</td><td class="num">+5.46</td>
+  <td class="num">27.30</td><td class="num"><b>27.50</b></td><td class="num">-3.78</td><td>Disagreement</td>
+</tr><tr class="">
+  <td>2</td><td class="l"><b>Synthetic USD</b></td><td class="num">N/A</td><td class="num">N/A</td>
+  <td class="num">20.52</td><td class="num">22.65</td><td class="num">-2.13</td>
+  <td class="num">-10.65</td><td class="num"><b>9.65</b></td><td class="num">N/A</td><td>N/A</td>
+</tr><tr class="">
+  <td>3</td><td class="l"><b>CHF</b></td><td class="num">36,148</td><td class="num">40,183</td>
+  <td class="num">-5.29</td><td class="num">-11.01</td><td class="num">+5.72</td>
+  <td class="num">28.60</td><td class="num"><b>3.98</b></td><td class="num">-49.80</td><td>Agreement</td>
+</tr><tr class="">
+  <td>4</td><td class="l"><b>CAD</b></td><td class="num">111,745</td><td class="num">146,716</td>
+  <td class="num">-13.53</td><td class="num">-16.79</td><td class="num">+3.26</td>
+  <td class="num">16.30</td><td class="num"><b>-4.04</b></td><td class="num">-49.68</td><td>Agreement</td>
+</tr><tr class="">
+  <td>5</td><td class="l"><b>EUR</b></td><td class="num">233,159</td><td class="num">356,063</td>
+  <td class="num">-20.86</td><td class="num">-23.67</td><td class="num">+2.81</td>
+  <td class="num">14.05</td><td class="num"><b>-9.00</b></td><td class="num">-18.33</td><td>Agreement</td>
+</tr><tr class="">
+  <td>6</td><td class="l"><b>GBP</b></td><td class="num">66,393</td><td class="num">103,006</td>
+  <td class="num">-21.61</td><td class="num">-18.53</td><td class="num">-3.08</td>
+  <td class="num">-15.40</td><td class="num"><b>-16.82</b></td><td class="num">22.66</td><td>Disagreement</td>
+</tr><tr class="">
+  <td>7</td><td class="l"><b>NZD</b></td><td class="num">19,266</td><td class="num">82,480</td>
+  <td class="num">-62.13</td><td class="num">-64.65</td><td class="num">+2.52</td>
+  <td class="num">12.60</td><td class="num"><b>-34.13</b></td><td class="num">-43.09</td><td>Agreement</td>
+</tr><tr class="bottom">
+  <td>8</td><td class="l"><b>AUD</b></td><td class="num">76,529</td><td class="num">261,357</td>
+  <td class="num">-54.70</td><td class="num">-52.87</td><td class="num">-1.83</td>
+  <td class="num">-9.15</td><td class="num"><b>-35.11</b></td><td class="num">31.04</td><td>Disagreement</td>
+</tr></tbody>
+    </table>
+    <div class="divider"></div>
+    <div class="chart-title">Chart 1: Eight-Currency Strength Scorecard — CFTC COT Model</div>
+    <div class="chart"><img src="file:///C:/Users/muhiuddin/OneDrive%20-%20Punjab%20Group%20of%20Colleges/Projects/SFH/REPORTS/Gemini%204%20Hydrogen%20Medium/REPORT_261201160240/charts/chart1_currency_strength.png" alt="Currency strength bar chart"></div>
+    <div class="chart-note">Final Currency Score (higher = more bullish institutional positioning). Model output, not a price forecast.</div>
+  </div>
+  <div class="runfoot"><span class="l">Financial Research | For Educational &amp; Analytical Purposes Only</span><span class="r">Page 2 of 6</span></div>
+</div>
+
+<div class="page" id="p3">
+  <div class="runhead"><span class="l">STOCKFOREXHUB.COM</span><span class="c">Weekly Forex COT Outlook &amp; Quantitative Currency Strength</span><span class="r">Tuesday, 1 December 2026</span></div>
+  <div class="headrule"></div>
+  <div class="content">
+    <h2>Section 3. Weekly Institutional Positioning Dynamics</h2>
+    <p>Institutional positioning across CME currency futures reflects a decisive rotation back into Japanese Yen safe-haven liquidity alongside continued commodity-currency distribution. Speculative accounts expanded Yen gross longs by +13,868 contracts to 272,624 while cutting shorts by -9,533, lifting net exposure to +139,718 contracts (NPI +34.45%). Conversely, the Australian Dollar shed -4,619 longs to 76,529 against 261,357 shorts (NPI -54.70%).</p><p>The Swiss Franc (+3.98) and Euro (-9.00) recorded modest short-covering inflows, while the British Pound (-16.82) weakened on long liquidation. Synthetic USD held firm at +9.65 (NPI +20.52%), reinforcing broad G10 preference for defensive funding currencies over antipodean risk.</p>
+    <div class="divider"></div>
+    <div class="chart-title">Chart 2: COT Positioning — Current vs Previous Reporting Week</div>
+    <div class="chart"><img src="file:///C:/Users/muhiuddin/OneDrive%20-%20Punjab%20Group%20of%20Colleges/Projects/SFH/REPORTS/Gemini%204%20Hydrogen%20Medium/REPORT_261201160240/charts/chart2_cot_npi_comparison.png" alt="Current vs previous NPI by currency"></div>
+    <div class="chart-note">As of 24 November 2026 NPI (%) · muted blue = previous week, navy = current week. USD is Synthetic USD.</div>
+    <div class="divider"></div>
+    <h2>Section 4. TFF Leveraged Funds Comparison</h2>
+    <p>Traders in Financial Futures (TFF) disaggregated data highlights key microstructural divergences across the leading pair. In Australian Dollar futures, Leveraged Funds hold a net-long position (75,956 long vs 39,976 short; TFF NPI +31.04%), creating a sharp disagreement with Legacy Non-Commercials (-54.70%) and Asset Managers (-177,281 net short). In Japanese Yen futures, Leveraged Funds remain slightly net-short (-3.78% TFF NPI) against Asset Manager accumulation (+90,546 net long), signaling squeeze fuel if risk-off flows accelerate.</p>
+  </div>
+  <div class="runfoot"><span class="l">Financial Research | For Educational &amp; Analytical Purposes Only</span><span class="r">Page 3 of 6</span></div>
+</div>
+
+<div class="page" id="p4">
+  <div class="runhead"><span class="l">STOCKFOREXHUB.COM</span><span class="c">Weekly Forex COT Outlook &amp; Quantitative Currency Strength</span><span class="r">Tuesday, 1 December 2026</span></div>
+  <div class="headrule"></div>
+  <div class="content">
+    <h2>Section 5. Complete 28-Pair Valuation Matrix &amp; Separation Rankings</h2>
+    <p>The complete 28-pair relative valuation matrix evaluates every cross within the eight-currency universe. Score separation represents the absolute divergence between base and quote currencies, establishing objective directional bias without chart subjectivity. Tiers reflect conviction thresholds: Tier 1 (separation ≥ 40.0), Tier 2 (25.0–39.9), Tier 3 (15.0–24.9), and Tier 4 (< 15.0, neutral chop).</p><ul><li><b>Primary Selection:</b> AUDJPY leads all 28 crosses at 62.61 separation, pairing the weakest currency against the strongest.</li><li><b>Close Alternative:</b> NZDJPY ranks second with 61.63 separation, offering parallel Yen-strength and antipodean weakness.</li><li><b>Dollar Crosses:</b> AUDUSD (44.76) and NZDUSD (43.78) occupy Tier 1 alongside GBPJPY (44.32).</li><li><b>Impact on Next Week:</b> AUDJPY delivers peak institutional polarity; avoid congested crosses like EURCAD (4.96).</li></ul>
+    <div class="divider"></div>
+    <div class="paircols">
+      <div><table class="pairs"><thead><tr><th>Rank</th><th>Pair</th><th>Base (Score)</th><th>Quote (Score)</th><th>Sep.</th><th>Direction</th></tr></thead><tbody><tr class="rank1">
+  <td>1</td><td class="l"><b>AUDJPY</b></td><td>AUD (-35.11)</td><td>JPY (27.50)</td>
+  <td class="num">62.61</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>2</td><td class="l"><b>NZDJPY</b></td><td>NZD (-34.13)</td><td>JPY (27.50)</td>
+  <td class="num">61.63</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>3</td><td class="l"><b>AUDUSD</b></td><td>AUD (-35.11)</td><td>USD (9.65)</td>
+  <td class="num">44.76</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>4</td><td class="l"><b>GBPJPY</b></td><td>GBP (-16.82)</td><td>JPY (27.50)</td>
+  <td class="num">44.32</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>5</td><td class="l"><b>NZDUSD</b></td><td>NZD (-34.13)</td><td>USD (9.65)</td>
+  <td class="num">43.78</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>6</td><td class="l"><b>AUDCHF</b></td><td>AUD (-35.11)</td><td>CHF (3.98)</td>
+  <td class="num">39.09</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>7</td><td class="l"><b>NZDCHF</b></td><td>NZD (-34.13)</td><td>CHF (3.98)</td>
+  <td class="num">38.11</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>8</td><td class="l"><b>EURJPY</b></td><td>EUR (-9.00)</td><td>JPY (27.50)</td>
+  <td class="num">36.50</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>9</td><td class="l"><b>CADJPY</b></td><td>CAD (-4.04)</td><td>JPY (27.50)</td>
+  <td class="num">31.54</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>10</td><td class="l"><b>AUDCAD</b></td><td>AUD (-35.11)</td><td>CAD (-4.04)</td>
+  <td class="num">31.07</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>11</td><td class="l"><b>NZDCAD</b></td><td>NZD (-34.13)</td><td>CAD (-4.04)</td>
+  <td class="num">30.09</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>12</td><td class="l"><b>GBPUSD</b></td><td>GBP (-16.82)</td><td>USD (9.65)</td>
+  <td class="num">26.47</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>13</td><td class="l"><b>EURAUD</b></td><td>EUR (-9.00)</td><td>AUD (-35.11)</td>
+  <td class="num">26.11</td><td class="buy">BUY</td>
+</tr><tr class="">
+  <td>14</td><td class="l"><b>EURNZD</b></td><td>EUR (-9.00)</td><td>NZD (-34.13)</td>
+  <td class="num">25.13</td><td class="buy">BUY</td>
+</tr></tbody></table></div>
+      <div><table class="pairs"><thead><tr><th>Rank</th><th>Pair</th><th>Base (Score)</th><th>Quote (Score)</th><th>Sep.</th><th>Direction</th></tr></thead><tbody><tr class="">
+  <td>15</td><td class="l"><b>CHFJPY</b></td><td>CHF (3.98)</td><td>JPY (27.50)</td>
+  <td class="num">23.52</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>16</td><td class="l"><b>GBPCHF</b></td><td>GBP (-16.82)</td><td>CHF (3.98)</td>
+  <td class="num">20.80</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>17</td><td class="l"><b>EURUSD</b></td><td>EUR (-9.00)</td><td>USD (9.65)</td>
+  <td class="num">18.65</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>18</td><td class="l"><b>GBPAUD</b></td><td>GBP (-16.82)</td><td>AUD (-35.11)</td>
+  <td class="num">18.29</td><td class="buy">BUY</td>
+</tr><tr class="">
+  <td>19</td><td class="l"><b>USDJPY</b></td><td>USD (9.65)</td><td>JPY (27.50)</td>
+  <td class="num">17.85</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>20</td><td class="l"><b>GBPNZD</b></td><td>GBP (-16.82)</td><td>NZD (-34.13)</td>
+  <td class="num">17.31</td><td class="buy">BUY</td>
+</tr><tr class="">
+  <td>21</td><td class="l"><b>USDCAD</b></td><td>USD (9.65)</td><td>CAD (-4.04)</td>
+  <td class="num">13.69</td><td class="buy">BUY</td>
+</tr><tr class="">
+  <td>22</td><td class="l"><b>EURCHF</b></td><td>EUR (-9.00)</td><td>CHF (3.98)</td>
+  <td class="num">12.98</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>23</td><td class="l"><b>GBPCAD</b></td><td>GBP (-16.82)</td><td>CAD (-4.04)</td>
+  <td class="num">12.78</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>24</td><td class="l"><b>CADCHF</b></td><td>CAD (-4.04)</td><td>CHF (3.98)</td>
+  <td class="num">8.02</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>25</td><td class="l"><b>EURGBP</b></td><td>EUR (-9.00)</td><td>GBP (-16.82)</td>
+  <td class="num">7.82</td><td class="buy">BUY</td>
+</tr><tr class="">
+  <td>26</td><td class="l"><b>USDCHF</b></td><td>USD (9.65)</td><td>CHF (3.98)</td>
+  <td class="num">5.67</td><td class="buy">BUY</td>
+</tr><tr class="">
+  <td>27</td><td class="l"><b>EURCAD</b></td><td>EUR (-9.00)</td><td>CAD (-4.04)</td>
+  <td class="num">4.96</td><td class="sell">SELL</td>
+</tr><tr class="">
+  <td>28</td><td class="l"><b>AUDNZD</b></td><td>AUD (-35.11)</td><td>NZD (-34.13)</td>
+  <td class="num">0.98</td><td class="sell">SELL</td>
+</tr></tbody></table></div>
+    </div>
+    <div class="divider"></div>
+    <div class="chart-title">Chart 3: Leading Currency Pairs — Score Separation</div>
+    <div class="chart"><img src="file:///C:/Users/muhiuddin/OneDrive%20-%20Punjab%20Group%20of%20Colleges/Projects/SFH/REPORTS/Gemini%204%20Hydrogen%20Medium/REPORT_261201160240/charts/chart3_pair_separation.png" alt="Top eight pairs by score separation"></div>
+    <div class="chart-note">Score Separation (absolute difference in final currency scores). Top eight of 28 pairs.</div>
+  </div>
+  <div class="runfoot"><span class="l">Financial Research | For Educational &amp; Analytical Purposes Only</span><span class="r">Page 4 of 6</span></div>
+</div>
+
+<div class="page" id="p5">
+  <div class="runhead"><span class="l">STOCKFOREXHUB.COM</span><span class="c">Weekly Forex COT Outlook &amp; Quantitative Currency Strength</span><span class="r">Tuesday, 1 December 2026</span></div>
+  <div class="headrule"></div>
+  <div class="content">
+    <h2>Section 6. Leading Pair Technical Analysis: SELL AUDJPY</h2>
+    <p>AUDJPY trades within a descending daily structure beneath its falling 20-day moving average, at 106.199 (Yahoo Finance, 1 Dec 11:04 UTC), 20.1 pips below the 106.40–106.60 supply shelf. Immediate market shorts are prohibited. The plan deploys a conditional Sell Limit awaiting an H4 supply retest.</p><ul><li><b>Entry Zone:</b> 106.40–106.60, aligned with the 20 Nov daily high (106.412) and 27 Nov H4 high (106.556).</li><li><b>Structural Invalidation:</b> 107.40 (100.0 pips above entry), clearing the 17–19 Nov resistance shelf (107.412).</li><li><b>Profit Targets:</b> TP1 at 104.40 (200.0 pips, 2.00x RR); TP2 at 102.30 (410.0 pips, 4.10x RR).</li><li><b>Carry &amp; Trailing:</b> Negative swap (~-0.55 pips/day); at TP1 close 50% and trail stop to BE + 5 pips.</li></ul>
+    <div class="divider"></div>
+    <div class="chart-title">Chart 4: AUDJPY — Technical Structure &amp; Trade Plan</div>
+    <div class="chart"><img src="file:///C:/Users/muhiuddin/OneDrive%20-%20Punjab%20Group%20of%20Colleges/Projects/SFH/REPORTS/Gemini%204%20Hydrogen%20Medium/REPORT_261201160240/charts/chart4_technical_trade_plan.png" alt="Price chart with entry, stop and targets"></div>
+    <div class="chart-note">AUDJPY · Yahoo Finance composite · daily candles · latest completed 1 Dec 2026 11:04 UTC · levels from the plan table</div>
+    <table class="plan">
+      <thead><tr><th>Parameter</th><th>Specification &amp; Level</th><th>Structural Justification</th></tr></thead>
+      <tbody><tr>
+  <td class="p">1. Symbol &amp; Direction</td><td class="v"><b>SELL AUDJPY</b></td><td class="j">Rank-1 pair by separation (62.61 points).</td>
+</tr><tr>
+  <td class="p">2. Current Price (with timestamp/source)</td><td class="v"><b>106.199 (2026-12-01 11:04 UTC)</b></td><td class="j">Yahoo Finance daily OHLC (AUDJPY=X); 517 verified bars Dec 2024-Dec 2026.</td>
+</tr><tr>
+  <td class="p">3. Order Type / Status</td><td class="v"><b>Limit sell, unfilled (20.1 pips above the zone)</b></td><td class="j">Executable only on a return into the zone.</td>
+</tr><tr>
+  <td class="p">4. Entry Level or Zone</td><td class="v"><b>106.40-106.60</b></td><td class="j">Daily high 106.41; H4 double touch 106.56.</td>
+</tr><tr>
+  <td class="p">5. Structural Stop Loss</td><td class="v"><b>107.40</b></td><td class="j">Above H4 shelf 107.41 (3 touches).</td>
+</tr><tr>
+  <td class="p">6. Take Profit 1</td><td class="v"><b>104.40 (200.0 pips, RR 2.00)</b></td><td class="j">H4 level 104.43; 3 touches, 29 Dec-25 Nov.</td>
+</tr><tr>
+  <td class="p">7. Take Profit 2 (if valid; otherwise "Not assigned")</td><td class="v"><b>102.30 (410.0 pips, RR 4.10)</b></td><td class="j">H4 level 102.30; 3 touches, 4 Dec-17 Dec.</td>
+</tr><tr>
+  <td class="p">8. Invalidation Trigger</td><td class="v"><b>Daily close above 107.40</b></td><td class="j">A daily close above the 107.40 structural supply shelf invalidates the bearish bias.</td>
+</tr><tr>
+  <td class="p">9. Setup Expiry / Reassessment Condition</td><td class="v"><b>23:00 PKT Fri 4 Dec</b></td><td class="j">Cancels before weekend close; defensive exit ahead of US NFP and weekend gap risk.</td>
+</tr></tbody>
+    </table>
+    <div class="divider"></div>
+    <h2>Section 7. Position-Sizing Example</h2>
+    <div class="sizing"><ul><li>Illustrative account: USD 10,000; maximum planned risk: 1.00% (USD 100.00 ceiling).</li><li>Worst-case boundary entry: 106.40; structural stop: 107.40; stop distance = <b>100.0 pips</b>.</li><li>Pip value (1 standard lot, USDJPY 159.748): (100,000 × 0.01) / 159.748 = <b>USD 6.260</b>.</li><li>Position sizing: USD 100.00 / (100.0 × USD 6.260) = 0.1597 lots → truncated to <b>0.15 lots</b>.</li><li>Planned capital risk: 0.15 × 100.0 × USD 6.260 = <b>USD 93.90</b> (0.94% of equity, within 1% budget).</li><li>Caveat: Strictly calibrated to boundary condition; cross-asset veto triggers if USDJPY closes above 161.50.</li></ul></div>
+  </div>
+  <div class="runfoot"><span class="l">Financial Research | For Educational &amp; Analytical Purposes Only</span><span class="r">Page 5 of 6</span></div>
+</div>
+
+<div class="page" id="p6">
+  <div class="runhead"><span class="l">STOCKFOREXHUB.COM</span><span class="c">Weekly Forex COT Outlook &amp; Quantitative Currency Strength</span><span class="r">Tuesday, 1 December 2026</span></div>
+  <div class="headrule"></div>
+  <div class="content">
+    <h2>Section 8. Upcoming High-Impact Economic Events</h2>
+    <p>High-impact economic releases trigger sharp spread expansion and slippage. A mandatory 30-minute trading blackout applies before and after verified events. Orders must remain automated with hard stops across key catalysts: US ISM Manufacturing PMI (1 Dec), Australia Q3 GDP (2 Dec), US ADP Employment (2 Dec), US ISM Services PMI (3 Dec), and US Non-Farm Payrolls (4 Dec).</p>
+    <div class="divider"></div>
+    <table class="events">
+      <colgroup><col style="width:21mm"><col style="width:24mm"><col style="width:22mm">
+        <col style="width:12mm"><col style="width:61mm"><col style="width:14mm">
+        <col style="width:36mm"></colgroup>
+      <thead><tr><th>Date</th><th>Original Time / TZ</th><th>Time (PKT, UTC+5)</th><th>Currency</th><th>Event</th><th>Impact</th><th>Trade Policy</th></tr></thead>
+      <tbody><tr data-v="true">
+  <td>1 Dec</td><td>10:00 (EST (UTC-5))</td><td>20:00 PKT</td><td><b>USD</b></td>
+  <td class="l">US ISM Manufacturing PMI</td><td>High</td><td>No trading 30 min before/after</td>
+</tr><tr data-v="true">
+  <td>2 Dec</td><td>11:30 (AEDT (UTC+11))</td><td>05:30 PKT</td><td><b>AUD</b></td>
+  <td class="l">Australia Q3 GDP (QoQ / YoY)</td><td>High</td><td>No trading 30 min before/after</td>
+</tr><tr data-v="true">
+  <td>2 Dec</td><td>08:15 (EST (UTC-5))</td><td>18:15 PKT</td><td><b>USD</b></td>
+  <td class="l">US ADP Non-Farm Employment Change</td><td>Medium</td><td>No restriction</td>
+</tr><tr data-v="true">
+  <td>3 Dec</td><td>10:00 (EST (UTC-5))</td><td>20:00 PKT</td><td><b>USD</b></td>
+  <td class="l">US ISM Services PMI</td><td>High</td><td>No trading 30 min before/after</td>
+</tr><tr data-v="true">
+  <td>4 Dec</td><td>08:30 (EST (UTC-5))</td><td>18:30 PKT</td><td><b>USD</b></td>
+  <td class="l">US Non-Farm Payrolls (NFP) &amp; Unemployment Rate</td><td>High</td><td>No trading 30 min before/after</td>
+</tr></tbody>
+    </table>
+    <div class="divider"></div>
+    <h2>Section 9. Mandatory Weekend-Gap Risk Protocol</h2>
+    <ul><li><b>Benchmark Market Close:</b> Friday 5:00 p.m. New York Time (EST, UTC−5), corresponding to 22:00 UTC / 03:00 PKT Saturday.</li><li><b>Pending Order Cancellation:</b> Purge all untriggered limit orders at <b>23:00 PKT Friday, 4 December</b> (18:00 UTC), four hours prior to close.</li><li><b>Position Liquidation:</b> Close open trades at <b>01:00 PKT Saturday, 5 December</b> (20:00 UTC), eliminating unhedged weekend gap risk.</li></ul>
+    <div class="divider"></div>
+    <h2>Section 10. Methodology Limitations &amp; Risk Disclosure</h2>
+    <div class="disclosure"><p>This report is prepared for analytical, quantitative, and educational purposes only and does not constitute individual investment advice. Foreign exchange trading carries substantial risk of capital loss. Past positioning divergence and quantitative model scores do not guarantee future market outcomes. StockForexHub Research Desk operates under strict quantitative risk governance.</p></div>
+    <div class="srcline">Sources: CFTC Commitments of Traders (Legacy and TFF), as of 24 November 2026; prices: Yahoo Finance daily OHLC (AUDJPY=X) for AUDJPY; calendar: ABS, ADP, BLS, ISM schedules.</div>
+  </div>
+  <div class="runfoot"><span class="l">Financial Research | For Educational &amp; Analytical Purposes Only</span><span class="r">Page 6 of 6</span></div>
+</div>
+
+<script type="application/json" id="plan-labels">
+["1. Symbol & Direction",
+ "2. Current Price (with timestamp/source)",
+ "3. Order Type / Status",
+ "4. Entry Level or Zone",
+ "5. Structural Stop Loss",
+ "6. Take Profit 1",
+ "7. Take Profit 2 (if valid; otherwise \"Not assigned\")",
+ "8. Invalidation Trigger",
+ "9. Setup Expiry / Reassessment Condition"]
+</script>
+
+</body>
+</html>

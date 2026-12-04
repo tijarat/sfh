@@ -1,0 +1,14 @@
+{
+  "cftc_source": "CFTC.gov \u2013 Commitments of Traders, Futures Only, Legacy format",
+  "cftc_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+  "as_of_date": "2026-11-24",
+  "official_release_date": "2026-11-30",
+  "official_release_time_et": "15:30 EST (Delayed by US Thanksgiving)",
+  "price_source": "Yahoo Finance \u2013 AUDJPY=X daily OHLC",
+  "price_symbol": "AUDJPY=X",
+  "price_bars_verified": 517,
+  "price_range": "Dec 2024 \u2013 Dec 2026",
+  "data_retrieved_final_pkt": "Tuesday, 1 December 2026, 16:04 PKT",
+  "data_retrieved_final_utc": "Tuesday, 1 December 2026, 11:04 UTC",
+  "notes": "CFTC data retrieved via direct download from deacmesf.htm; release delayed to Monday 30 Nov 15:30 EST due to US Thanksgiving holiday. Price data via Yahoo Finance."
+}

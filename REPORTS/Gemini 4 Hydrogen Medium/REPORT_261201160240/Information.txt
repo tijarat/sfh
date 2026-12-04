@@ -1,0 +1,14 @@
+1. Slug: audjpy-cot-report-weekly-analysis-forecast-1201.html
+2. Short Description: Weekly Forex COT report: AUDJPY Sell Limit (106.40-106.60) based on institutional divergence, 62.61 score separation, and strict 1% risk controls.
+3. Suggested Labels: Forex, COT Report, AUDJPY, Australian Dollar, Japanese Yen, CFTC, Currency Strength, Technical Analysis, Trading Strategy, Risk Management
+4. Blog Title: AUDJPY COT Report | Weekly Analysis & Forecast | 01 Dec 2026
+5. Archive.org Description:
+<img src="https://archive.org/download/audjpy-sfh-cot-1201/post-title-image.jpg" alt="Title Image - AUDJPY COT Report | Weekly Analysis & Forecast | 01 Dec 2026" title="Title Image - AUDJPY COT Report | Weekly Analysis & Forecast | 01 Dec 2026" style="max-width:100%; height:auto;" />
+<p>This institutional research report delivers the comprehensive quantitative Commitments of Traders (COT) analysis for the trading week of 1 December 2026, analyzing CME non-commercial futures positioning as of 24 November 2026 (released Monday, 30 November 2026, 15:30 EST following the US Thanksgiving holiday). The proprietary eight-currency strength model identifies a decisive institutional divergence favoring the Japanese Yen (+27.50) against the Australian Dollar (-35.11), establishing SELL AUDJPY as the Rank-1 primary trade candidate with an absolute score separation of 62.61 points. The publication provides full mathematical derivations, a complete 28-pair relative valuation matrix, and an institutional execution strategy calibrated to strict 1.00% capital preservation standards.</p>
+<p>Technical confluence across daily and H4 charts establishes a conditional Sell Limit order within the 106.40–106.60 structural supply retest zone, featuring a 100.0-pip stop loss at 107.40 and dual profit targets at 104.40 (TP1, 2.00x RR) and 102.30 (TP2, 4.10x RR). Position sizing is conservatively truncated to 0.15 standard lots on a $10,000 baseline account, incorporating explicit negative carry disclosures (-0.55 pips/day), cross-asset macro veto triggers, and operational weekend-gap execution protocols ahead of US Non-Farm Payrolls. Read the full interactive article, tables, and economic calendar context at <a href="https://www.stockforexhub.com/2026/12/audjpy-cot-report-weekly-analysis-forecast-1201.html">StockForexHub Weekly COT Outlook</a>.</p>
+6. Image Slug: audjpy-sfh-cot-1201\post-title-image.jpg
+7. Archive.org Heading: Title Image - AUDJPY COT Report | Weekly Analysis & Forecast | 01 Dec 2026
+8. Image Creator: StockForexHub.Com Archive
+9. Report Creator: StockForexHub.Com
+10. Archive PDF URL: https://archive.org/download/audjpy-cot-report-weekly-analysis-forecast-1201/report.pdf
+11. Archive URL: https://archive.org/details/audjpy-cot-report-weekly-analysis-forecast-1201

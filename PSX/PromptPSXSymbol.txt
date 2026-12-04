@@ -14,8 +14,8 @@ Challenge both positive and negative assumptions. Explain the reasons behind the
 
 ### 2. COMPANY DETAILS
 
-- Company name: [Bank AL Habib]
-- PSX ticker symbol: [PSX:BAHL]
+- Company name: [United Bank Ltd.]
+- PSX ticker symbol: [PSX:UBL]
 - Industry/sector: [IDENTIFY INDEPENDENTLY]
 - Research date: [USE CURRENT DATE]
 - Investment horizon: 5–10 years
@@ -549,6 +549,15 @@ Compare estimated intrinsic value with the current market price and calculate th
 
 Apply an appropriate margin of safety based on business quality, uncertainty, cyclicality, leverage and governance risk.
 
+MANDATORY VALUATION, DISCOUNT & ACTIONABLE BUY-RATE TABLE (REQUIRED IN CHAT, DOCX & HTML):
+- Disclose exact Cost of Equity (Ke) / WACC, terminal growth rate (g), and derived Fair Value per share (DCF / DDM / Residual Income + P/E & P/B).
+- Explicitly calculate the Current Discount / Premium to Base Fair Value in both PKR/share and Percentage (%).
+- Provide a unified Actionable Price-Zone / Buy-Rate Ladder with exact PKR price bands:
+  1. Strong Buy / Aggressive Accumulation Rate (20%–25% discount to Base Fair Value).
+  2. Buy / Starter Tranche Accumulation Rate (10%–15% discount to Base Fair Value).
+  3. Hold / Fairly Valued Zone (within ±5% of Base Fair Value).
+  4. Expensive / Trim Zone (above Bull Fair Value or >15% premium to Base Fair Value).
+
 Do not provide a false impression of precision. If reliable valuation inputs are unavailable, explain what is missing and provide a conditional valuation framework rather than inventing a target price.
 
 ### 20. DIVIDEND AND SHAREHOLDER RETURNS
@@ -647,6 +656,8 @@ Treat the score as a research aid, not a mechanical buy signal. A weak balance s
 
 ### 24. REQUIRED FINAL REPORT STRUCTURE
 
+ANTI-COMPRESSION RULE: Do NOT merge, group, or skip any section (e.g., do not combine Sections 5–7 or 8–13). Both the final chat report and the DOCX file MUST contain every single numbered heading (1 through 23) individually, plus Section 25 (all 14 investor questions) and clickable source URLs with dates. Run `audit_report.py` before final delivery to confirm zero omissions.
+
 Present the report in this order:
 
 1. Research date and source limitations.
@@ -681,10 +692,10 @@ Present the report in this order:
 1. Title: [Company Name]([SYMBOL]): Stock Analysis & Research Report (i.e. Prosperity Weaving Mills Ltd (PRWM): Stock Analysis & Research Report
 2. Labels: Labels for Blogpost
 3. Search Description: Max 150 character for Blogspot
-4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url. after h2 and before <p> image link <img href="https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-image.webp" alt="[symbol] Analysis"></img>. 
+4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url. after h2 and before <p> image link <img src="https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-image.webp" alt="[symbol] Analysis"></img>. 
 5. Slug for archive.org :  "https://archive.org/details/[company-name]-[symbol]-stock-analysis"
 6. Slug for BlogPost : "https://www.stockforexhub.com/[yyyy]/[mm]/[company-name]-[symbol]-stock-analysis.html"
-7. Slug for Title Image : "https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-bannner.jpg"
+7. Slug for Title Image : "https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-banner.jpg"
 8. Archive Image Title: "Title Image : [Company Name]([SYMBOL]): Stock Analysis & Research Report"
 9. Slug for Images : 
 	https://archive.org/download/[symbol]-sfh-[mmdd]/[company-name]-[symbol]-title-image.webp
@@ -712,27 +723,27 @@ Present the report in this order:
 8.  Font: Main Headings (Calibri (Headings),size=13, caps)
 
 
-25. Any generated images/graphs that inlcuded in Report save to Folder "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\SYMBOL\SYMBOL_YYMMDD\"
+28. Any generated images/graphs that inlcuded in Report save to Folder "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\PSX\SYMBOL\SYMBOL_YYMMDD\"
 	A.	Title Images
 		1.	Graph Images Mentioning Boxes MARKET PRICE, TRAILING P/E, DIVIDEND YEILD, MARKET CAPITALIZATION
 			a. 	Boxes at bottom  MARKET PRICE, TRAILING P/E, DIVIDEND YEILD, MARKET CAPITALIZATION
 			b.	Company Name  in Capital White
 			c.	Symbols (PSX:xxx) green shade
-			d.	Institutional Equity Research, Trade Moat & Forensic Valuation Dossier
-			e.	Information if any  like "PKT 2.6T+ Deposits | 1,353 Branches | 86% CASA | 9M 2026 PAT PKR 24.2 B | 8.3% Yield"
-			f.	On Top color boxes: AAA PACRA RATING , PETER LYNCH SCORE, WARREN BUFFET SCORE
+			d.	Institutional Equity Research, Moat & Forensic Valuation Dossier
+			e.	Key Summary Metrics Line (e.g. Deposits / Revenue, Branches / Capacity, PAT, Yield)
+			f.	On Top color boxes: CREDIT / QUALITY RATING , PETER LYNCH SCORE, WARREN BUFFET SCORE
 			g.	Image Names 
-				1.	bank-al-habib-bahl-title-banner.jpg
-				2.	bank-al-habib-bahl-title-banner.png
-				3.	bank-al-habib-bahl-title-banner.webp
+				1.	[company-name]-[symbol]-title-banner.jpg
+				2.	[company-name]-[symbol]-title-banner.png
+				3.	[company-name]-[symbol]-title-banner.webp
 		2.	AI GENERATED IMAGES
 			a.	Relevant beautiful background picture (right half)
 			b.	Company Name , Symbol (left Upper Half)
 			c.	Any Text Line related
 			d.	Title Images Names
-				1.	bank-al-habib-bahl-title-image.jpg
-				2.	bank-al-habib-bahl-title-image.png
-				3.	bank-al-habib-bahl-title-image.webp
+				1.	[company-name]-[symbol]-title-image.jpg
+				2.	[company-name]-[symbol]-title-image.png
+				3.	[company-name]-[symbol]-title-image.webp
 	B.	CHART IMAGES
 		a.	chart1_*_*.png
 		b.	chart2_*_*.png

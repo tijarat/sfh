@@ -35,6 +35,7 @@
 		<link href='//www.google-analytics.com' rel='dns-prefetch'/>
       	<link href='https://blogger.googleusercontent.com/img/a/AVvXsEiHJvOWmJyGx-M80sHET98yZyB04hXBestzUthnVstACcwgvWWeTIMVZo6FPB9ZzeFxuwXKlRDkjfLaQnVWlH2z-YFbOyzhlHCOdLWnulw9k_g9u1yQT3EBgznwt6-SsmiE929PlD1K37LTidinEWceBuL_fVrTLZHWrM2e_IZRncAu5zPyfo8RITQsIUID=s512' rel='apple-touch-icon' sizes='180x180'/>
 		<b:include data='blog' name='all-head-content'/>
+<link expr:href='data:view.url.canonical params { m: &quot;1&quot; }' media='only screen and (max-width: 640px)' rel='alternate'/>
 		<b:if cond='data:view.isHomepage'> 
 			<script type='application/ld+json'>
 			{
@@ -2518,7 +2519,6 @@ article p a[download]:active {
               </section>
             </b:includable>
                 <b:includable id='tooltipCss'>
-  <!-- LINT.IfChange -->
   <style>
     .post-body a.b-tooltip-container {
       position: relative;
@@ -2553,7 +2553,6 @@ article p a[download]:active {
       }
     }
   </style>
-  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
 </b:includable>
               </b:widget>
             </b:section> 
@@ -3302,7 +3301,7 @@ article p a[download]:active {
             <b:widget-settings>
               <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
               <b:widget-setting name='display'>LIST</b:widget-setting>
-              <b:widget-setting name='selectedLabelsList'>PSX:DCR,PSX:GWLC,PSX:POL,PSX:PREMA,PSX:PRWM,PSX:THALL,PSX:UNITY</b:widget-setting>
+              <b:widget-setting name='selectedLabelsList'>PSX:APL,PSX:BAHL,PSX:DCR,PSX:GWLC,PSX:POL,PSX:PREMA,PSX:PRWM,PSX:THALL,PSX:UNITY</b:widget-setting>
               <b:widget-setting name='showType'>USER_SELECTED</b:widget-setting>
               <b:widget-setting name='showFreqNumbers'>false</b:widget-setting>
             </b:widget-settings>

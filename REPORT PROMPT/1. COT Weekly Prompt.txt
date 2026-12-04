@@ -84,3 +84,5 @@ conclusions identical to the PDF and CSV.
 The article has no geometry to measure, so the checks are content, filename and
 cross-file consistency. Use the same PASS / FAIL record. Any mismatch, missing
 section, or unverified value is FAIL: correct the article and repeat the check.
+
+As Weekly COT Repport Published on Friday Night that was up to wednesday data. (2 days lag). But if Friday is Holiday than same report published on Monday Night (5 days lag)
