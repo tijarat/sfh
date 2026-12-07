@@ -5,14 +5,26 @@
 	<head>
       	<meta content='80A2B87FDB0A727DA6D619E1A06A3CFC' name='msvalidate.01'/>
     	<meta content='width=device-width, initial-scale=1' name='viewport'/>
+      
+<!-- Selective Noindex: Allow only approved pillar labels -->
+<b:if cond='data:view.isSearch or data:view.isLabelSearch or data:view.isArchive'>
+  <b:if cond='data:view.isLabelSearch and not (data:view.url.canonical contains &quot;updated-max&quot;) and (data:view.search.label == &quot;آیوروید&quot; or data:view.search.label == &quot;طب یونانی&quot; or data:view.search.label == &quot;تحقیقات مفردات&quot;)'>
+    <meta content='index, follow' name='robots'/>
+  <b:else/>
+    <meta content='noindex, follow' name='robots'/>
+  </b:if>
+</b:if>      
+      
 		<b:if cond='data:view.isHomepage'>
 		  <title><data:blog.title.escaped/> | Unani &amp; Ayurvedic Herbal Medicine Guide</title>
 		<b:elseif cond='data:view.isPost or data:view.isPage'/>
-		  <title><data:blog.pageName.escaped/> - Benefits, Uses &amp; Herbal Remedies | UniTib</title>
+		  <title><data:blog.pageName.escaped/> | UniTib</title>
 		<b:elseif cond='data:view.isLabelSearch'/>
 		  <title><data:view.search.label.escaped/> - Herbal Remedies &amp; Unani Guide | UniTib</title>
-		<b:elseif cond='data:view.isSearch'/>
+		<b:elseif cond='data:view.isSearch and data:view.search.query'/>
 		  <title>Search: <data:view.search.query.escaped/> - Herbal &amp; Ayurvedic Medicine | UniTib</title>
+		<b:elseif cond='data:view.isSearch'/>
+		  <title>All Articles - Herbal &amp; Ayurvedic Medicine | UniTib</title>
 		<b:elseif cond='data:view.isArchive'/>
 		  <title><data:blog.title.escaped/> - Archive <data:view.archive.range.escaped/></title>
 		<b:elseif cond='data:view.isError'/>
@@ -20,6 +32,7 @@
 		<b:else/>
 		  <title><data:view.title.escaped/> | UniTib</title>
 		</b:if>
+      
     	<link href='//1.bp.blogspot.com' rel='dns-prefetch'/>
     	<link href='//2.bp.blogspot.com' rel='dns-prefetch'/>
     	<link href='//3.bp.blogspot.com' rel='dns-prefetch'/>
@@ -5304,17 +5317,15 @@ body#layout:after{content:'Design by unitib.com';display:block;font-family:Robot
               <b:section class='blogazine-pro-main-menu' id='blogazine-pro-main-menu' maxwidgets='1' name='Main Menu' showaddelement='no'>
                 <b:widget id='LinkList155' locked='true' title='Main Menu' type='LinkList' visible='true'>
                   <b:widget-settings>
-                    <b:widget-setting name='link-3'>https://www.unitib.com/p/error-page-unitib.html</b:widget-setting>
+                    <b:widget-setting name='link-3'>https://www.unitib.com/p/hakeem-ihsan-qadir.html</b:widget-setting>
                     <b:widget-setting name='sorting'>NONE</b:widget-setting>
-                    <b:widget-setting name='link-4'>https://www.unitib.com/p/hakeem-ihsan-qadir.html</b:widget-setting>
                     <b:widget-setting name='text-1'>قانون&#1616; مفرد اعضاء</b:widget-setting>
                     <b:widget-setting name='link-1'>https://www.unitib.com/2025/11/simple-organopathic-law.html</b:widget-setting>
                     <b:widget-setting name='text-0'>Home</b:widget-setting>
                     <b:widget-setting name='link-2'>https://www.unitib.com/p/hakeem-in-indian-subcontinent.html</b:widget-setting>
-                    <b:widget-setting name='text-3'>سائٹ ڈائریکٹری (404)</b:widget-setting>
+                    <b:widget-setting name='text-3'>حکیم احسان قادر</b:widget-setting>
                     <b:widget-setting name='link-0'>https://www.unitib.com/</b:widget-setting>
                     <b:widget-setting name='text-2'>حکماء بر صغیر</b:widget-setting>
-                    <b:widget-setting name='text-4'>حکیم احسان قادر</b:widget-setting>
                   </b:widget-settings>
                   <b:includable id='main' var='this'>
       <b:include name='widget-title'/>
@@ -6131,9 +6142,73 @@ body#layout:after{content:'Design by unitib.com';display:block;font-family:Robot
       </b:if>
     </b:includable>
           </b:widget>
+          <b:widget id='BlogArchive1' locked='false' title='' type='BlogArchive' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='showStyle'>HIERARCHY</b:widget-setting>
+              <b:widget-setting name='yearPattern'>yyyy</b:widget-setting>
+              <b:widget-setting name='showWeekEnd'>true</b:widget-setting>
+              <b:widget-setting name='monthPattern'>MMMM</b:widget-setting>
+              <b:widget-setting name='dayPattern'>MMM dd</b:widget-setting>
+              <b:widget-setting name='weekPattern'>MM/dd</b:widget-setting>
+              <b:widget-setting name='chronological'>false</b:widget-setting>
+              <b:widget-setting name='showPosts'>true</b:widget-setting>
+              <b:widget-setting name='frequency'>MONTHLY</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main' var='this'>
+      <b:include name='widget-title'/>
+      <b:include name='content'/>
+    </b:includable>
+            <b:includable id='content'>
+      <div class='widget-content'>
+        <b:class name='archive-list'/>
+        <b:include cond='data:this.style in {&quot;FLAT&quot;, &quot;MENU&quot;, &quot;HIERARCHY&quot;}' name='flat'/>
+      </div>
+    </b:includable>
+            <b:includable id='flat'>
+      <ul>
+        <b:loop values='data:data' var='i'>
+          <li>
+            <a class='archive-name' expr:href='data:i.url'>
+              <data:i.name/><span class='archive-count'>(<data:i.post-count/>)</span>
+            </a>
+          </li>
+        </b:loop>
+      </ul>
+    </b:includable>
+            <b:includable id='hierarchy'>
+  <b:include data='data' name='interval'/>
+</b:includable>
+            <b:includable id='interval' var='intervals'>
+  <ul class='hierarchy'>
+    <b:loop values='data:intervals' var='interval'>
+      <li class='archivedate'>
+        <div class='hierarchy-title'>
+          <a class='post-count-link' expr:href='data:interval.url'>
+            <data:interval.name/>
+            <span class='post-count'><data:interval.post-count/></span>
+          </a>
+        </div>
+        <div class='hierarchy-content'>
+          <b:include cond='data:interval.data' data='interval.data' name='interval'/>
+          <b:include cond='data:interval.posts' data='interval.posts' name='posts'/>
+        </div>
+      </li>
+    </b:loop>
+  </ul>
+</b:includable>
+            <b:includable id='posts' var='posts'>
+  <ul class='posts hierarchy'>
+    <b:loop values='data:posts' var='post'>
+      <li>
+        <a expr:href='data:post.url'><data:post.title/></a>
+      </li>
+    </b:loop>
+  </ul>
+</b:includable>
+          </b:widget>
         </b:section>
         <b:section class='sidebar sidebar-tabs blogazine-pro-widget-ready' id='sidebar-tabs' maxwidgets='3' name='Sidebar Tabs' showaddelement='yes'>
-          <b:widget id='PopularPosts1' locked='false' title='Recent' type='PopularPosts' visible='true'>
+          <b:widget id='PopularPosts1' locked='false' title='Recent' type='PopularPosts' visible='false'>
             <b:widget-settings>
               <b:widget-setting name='numItemsToShow'>3</b:widget-setting>
               <b:widget-setting name='showThumbnails'>true</b:widget-setting>
@@ -6589,7 +6664,61 @@ body#layout:after{content:'Design by unitib.com';display:block;font-family:Robot
         </b:widget>
       </b:section>
       <b:section class='footer-widget blogazine-pro-widget-ready' id='footer-sec2' maxwidgets='3' name='Section (Center)' showaddelement='yes'>
-        <b:widget id='PopularPosts5' locked='false' title='Latest Post' type='PopularPosts' visible='true'>
+        <b:widget id='HTML3' locked='false' title='Latest Posts' type='HTML' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='content'><![CDATA[<div id="latest-footer-posts"></div>
+<script>
+function showLatestFooter(json) {
+  var box = document.getElementById('latest-footer-posts');
+  var entries = (json.feed && json.feed.entry) || [];
+  var html = '';
+  for (var i = 0; i < entries.length; i++) {
+    var e = entries[i];
+    var title = e.title.$t;
+    var url = '#';
+    for (var j = 0; j < e.link.length; j++) {
+      if (e.link[j].rel === 'alternate') { url = e.link[j].href; break; }
+    }
+    var thumb = (e.media$thumbnail && e.media$thumbnail.url) ? e.media$thumbnail.url : '';
+    if (e.content && e.content.$t) {
+      var re = /<img[^>]+src=["'](https?:\/\/[^"']+)["']/gi, m;
+      while ((m = re.exec(e.content.$t)) !== null) {
+        if (m[1].indexOf('AVvXsEhRQ') === -1 && m[1].indexOf('AVvXsEgX41') === -1) {
+          thumb = m[1];
+          break;
+        }
+      }
+    }
+    var dateStr = new Date(e.published.$t).toLocaleDateString('en-US', { month: 'long', day: '2-digit', year: 'numeric' });
+    html += '<article style="' + (i > 0 ? 'margin-top:20px;' : 'margin-top:0;') + 'overflow:hidden;display:block;">';
+    if (thumb) {
+      html += '<a href="' + url + '" style="float:left;width:85px;height:65px;margin:0 12px 0 0;overflow:hidden;display:block;">' +
+              '<img src="' + thumb.replace(/"/g, '&quot;') + '" alt="" style="width:85px;height:65px;object-fit:cover;display:block;border:0;" /></a>';
+    }
+    html += '<div style="overflow:hidden;">' +
+            '<h2 class="entry-title" style="font-size:18px;line-height:1.2;margin:0;"><a href="' + url + '" style="font-family:system-ui,sans-serif !important;line-height:1.2;color:#f2f2f2;">' + title.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</a></h2>' +
+            '<div class="entry-meta" style="margin:4px 0 0;"><span class="entry-time"><time class="published">' + dateStr + '</time></span></div>' +
+            '</div></article>';
+  }
+  box.innerHTML = html;
+}
+</script>
+<script src="/feeds/posts/default?alt=json-in-script&max-results=3&callback=showLatestFooter"></script>]]></b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+      <b:if cond='data:widget.sectionId == &quot;ify-panel&quot;'>
+        <b:if cond='data:content != &quot;&quot;'>
+          <b:include name='global-variables'/>
+        </b:if>
+        <b:else/>
+        <b:include name='widget-title'/>
+        <div class='widget-content'>
+          <data:content/>
+        </div>
+      </b:if>
+    </b:includable>
+        </b:widget>
+        <b:widget id='PopularPosts5' locked='false' title='Latest Post' type='PopularPosts' visible='false'>
           <b:widget-settings>
             <b:widget-setting name='numItemsToShow'>3</b:widget-setting>
             <b:widget-setting name='showThumbnails'>true</b:widget-setting>
@@ -6683,7 +6812,41 @@ body#layout:after{content:'Design by unitib.com';display:block;font-family:Robot
         </b:widget>
       </b:section>
       <b:section class='footer-widget blogazine-pro-widget-ready' id='footer-sec3' maxwidgets='3' name='Section (Right)' showaddelement='yes'>
-        <b:widget id='PopularPosts3' locked='false' title='مزید مضامین' type='PopularPosts' visible='true'>
+        <b:widget id='Label1' locked='false' title='Categories / موضوعات' type='Label' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+            <b:widget-setting name='display'>LIST</b:widget-setting>
+            <b:widget-setting name='selectedLabelsList'>Blood Sugar,Organopathic Law,آیوروید,اختلاج&#1616; قلب,ادویہ مفردہ,ادویہ نباتیہ,تصلب الشرائین,خفقان&#1616; قلب</b:widget-setting>
+            <b:widget-setting name='showType'>USER_SELECTED</b:widget-setting>
+            <b:widget-setting name='showFreqNumbers'>false</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main' var='this'>
+      <b:include name='widget-title'/>
+      <b:include name='content'/>
+    </b:includable>
+          <b:includable id='cloud'>
+      <ul>
+        <b:loop values='data:labels' var='label'>
+          <li><a class='label-name' expr:href='data:label.url'><data:label.name/></a></li>
+        </b:loop>
+      </ul>
+    </b:includable>
+          <b:includable id='content'>
+      <div class='widget-content'>
+        <b:class expr:name='data:this.display + &quot;-label&quot;'/>
+        <b:include cond='data:this.display == &quot;list&quot;' name='list'/>
+        <b:include cond='data:this.display == &quot;cloud&quot;' name='cloud'/>
+      </div>
+    </b:includable>
+          <b:includable id='list'>
+      <ul>
+        <b:loop values='data:labels' var='label'>
+          <li><a class='label-name' expr:href='data:label.url'><data:label.name/><b:if cond='data:this.showFreqNumbers'><span class='label-count'>(<data:label.count/>)</span></b:if></a></li>
+        </b:loop>
+      </ul>
+    </b:includable>
+        </b:widget>
+        <b:widget id='PopularPosts3' locked='false' title='مزید مضامین' type='PopularPosts' visible='false'>
           <b:widget-settings>
             <b:widget-setting name='numItemsToShow'>3</b:widget-setting>
             <b:widget-setting name='showThumbnails'>true</b:widget-setting>
@@ -6783,7 +6946,7 @@ body#layout:after{content:'Design by unitib.com';display:block;font-family:Robot
         <div class='footer-copyright' id='footer-copyright'>&#169; <data:blog.title/> - جملہ حقوق محفوظ ہیں&#1748;</div>
 
         <b:section class='footer-menu' id='footer-menu' maxwidgets='1' name='Footer Menu' showaddelement='yes'>
-          <b:widget id='LinkList159' locked='true' title='Link List' type='LinkList' visible='true'>
+          <b:widget id='LinkList159' locked='true' title='Latest Posts' type='LinkList' visible='true'>
             <b:widget-settings>
               <b:widget-setting name='link-3'>/p/disclaimer-terms.html</b:widget-setting>
               <b:widget-setting name='sorting'>NONE</b:widget-setting>

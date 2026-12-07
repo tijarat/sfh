@@ -1,0 +1,38 @@
+SEO METADATA
+- **Target Focus Keyword:** gold technical analysis
+- **URL Slug:** https://www.stockforexhub.com/2026/12/weekly-gold-technical-analysis-forecast-07.html
+- **Title image URL Slug:** https://archive.org/details/gold-sfh-261207
+- **Images slugs:**
+	--	https://archive.org/download/gold-sfh-261207/gold-weekly-analysis-261207-title-image.webp
+	--	https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/2612070935/gold-4h-smc-order-block-setup.webp
+	--	https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/2612070935/gold-weekly-market-structure.webp
+	--	https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/2612070935/gold-weekly-analysis-261207-title-image.webp
+- **Symmetric Image Title:** Title Image - Weekly Gold Technical Analysis & Forecast : 07 Dec – 11 Dec 2026
+- **Symmetric Image Market Structure:** Market Structure - Weekly Gold Technical Analysis & Forecast : 07 Dec – 11 Dec 2026
+- **Symmetric Image Trade Setup:** Trade Setup - Weekly Gold Technical Analysis & Forecast : 07 Dec – 11 Dec 2026
+- **Keywords Used in the Article:**
+	--	gold technical analysis : 6
+	--	xauusd technical analysis : 1
+	--	gold weekly technical analysis : 1
+	--	weekly gold forecast : 3
+	--	gold price forecast next week : 1
+	--	smc gold analysis : 1
+	--	gold fair value gap : 1
+	--	xauusd order block : 1
+	--	gold liquidity sweep : 1
+	--	xauusd break of structure : 1
+	--	ict killzones gold : 1
+	--	optimal trade entry gold : 1
+	--	premium and discount zones gold : 1
+	--	xauusd trade setup this week : 1
+	--	gold stop loss and take profit : 1
+	--	gold lot size calculator : 2
+- **Symmetric Article Title (H1):** Weekly Gold Technical Analysis & Forecast : 07 Dec – 11 Dec 2026
+- **Labels / Tags:** Gold Technical Analysis, XAUUSD, Weekly Gold Forecast, Smart Money Concepts, ICT Trading, Fair Value Gap, Order Block, Forex Analysis
+- **Search Description (146 characters):** Weekly gold technical analysis (XAUUSD) for Dec 07-11, 2026. SMC liquidity sweeps, Friday close $3,794.64, and bullish Buy Limit setup (1:4.0 RR).
+- **Creator:** StockForexHub.Com Archive
+- **Two HTML paragraph for Archive.org:**
+	<img href="https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/2612070935/gold-weekly-analysis-261207-title-image.png" alt="Gold Weekly Forecast - 261207" target="_blank"></img>
+	<h2>Weekly Gold Technical Analysis & Forecast : 07 Dec – 11 Dec 2026</h2>
+	<p>Institutional Smart Money Concepts (SMC) & ICT technical analysis on Spot Gold (XAUUSD) for the trading week of 07 December – 11 December 2026. Following a decisive $226.26 weekly expansion to Friday's close at $3,794.64 and Monday's early buy-side liquidity sweep at $3,823.28, bullion is retracing toward $3,768.42. This research breakdown details the Daily Break of Structure, unmitigated 4H Bullish Order Blocks between $3,725.00 and $3,742.00, Fair Value Gap rebalancing, and institutional liquidity pools guiding gold order flow across London and New York sessions.</p>
+	<p>Traders can apply calibrated 1.00% risk management parameters using pending Buy Limit entries inside discount demand with structural invalidation at $3,704.00 and upside objectives at $3,795.00, $3,855.00, and $3,900.00. Synchronizing execution with London and New York Killzones protects capital from rollover spread spikes and premature stop hunts. For detailed article visit <a href="https://www.stockforexhub.com/2026/12/weekly-gold-technical-analysis-forecast-07.html">Stock Forex Hub</a></p>

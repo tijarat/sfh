@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "unitib-seo-analytics",
+  "private_key_id": "9e9285ca7d3fc494df9904aa77c9b78ed3050965",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDGT2E6oVNFEIQq\nn8dAjdAjeCkVUuVbR5IgY/Em9EIlSBIwigdi+rtjvRDHHPn1s7Nj3THqZPgMX/2t\n181HwXc87kQ/W0nZQyaYH2cPuE1wMNsYwLwVT1uWSdRAvksyK64N9h/sEyA4GMre\n3XZOK1my61SVZa702t4ujBuxCT2l44I3BJLRishETqO3vk0XeBllmtBPym35Dduy\ndVzCjR3LRRKN7hAb2AT+Nf5N8sqj2mSgdnHQFmK3et9DnEQoQnGdGCysl49aJfT8\nqDmoPVTlH7jzWb7oxUb25sY1KfbgrHbDAgNfHUiDcqZvd0rVCGnJGwqIfYc0wo1y\nMw55yUIxAgMBAAECggEAYgCNoL9kGuAAKN5gRj8vCrBRwUd/sD3s8ZPic6lHXQxC\nbPlxkBEv9SjUt0nTH4EImMQR7G+sg9UWVUiuGpV5+0MWuCbBlpyQYKI4OPUQU+7Y\n/+ETsgZPUTS4L6y7FZavhBfLi8uh4wchjsTsN9JFmF2jJdekAD5/iYpVDwbtj+JB\nZpqCgvH7YAjGa8aokcFjx3nDtRbfLRvVGmSeY4EbWkiFFHK3HYO5U1qOvbiSB+xJ\nmJzmODJ+vZymF3y0e7FSMLdV0K744TlZ8wZJHER91i8kfB1q1MCl4MyFgrSiJsrt\nK+B1Se3SzdryNhDnZauIEJtgizHmi43n/ULtuQr//wKBgQDwclR8/fvaNHd4oQiA\nEpBRLB2Nh5GAKKzKb2dsN0Cl7U69srXNwbr9qBYdfzx3U6T62gAxMnqwgVrQ799o\nYqwwQN4rx7gQAiwOx+gOSX2H1PUh+IvWL3b7kkz1xWWGsBMKO1xlT0hpcLNFXbkA\nMQ+5vZfSpjgTPssp+ANAP1J3dwKBgQDTI0p8lBhJvVWbCGEKXXAKM+OGaY5cPa32\na9Cp09YbTga21IbFndu7jbFL5X5son5hpX9EwLafYO2DrU6F11ly1jqfrNZZBKfA\nqmdxWKh9j3sX863swPIL6P6TWLaeZRlU05QTlmu8ElesqGr3Azn9sxNxT9dG9011\nPqsKmPpNlwKBgQDHOhQjVNb/YAW138gJRlhpyaHbCP9YL1usiE4rbkSUt2JM7+yP\nxfvH/SQF4M0bGiVS7JrIKMlbwnKbOIXmGgwOF1F++QbbzNDwllcCr4XhrGRId4Z2\nO/HcVMaLxblvtiiwi6rtDpozM3x290c4j242Oo+3rJ495AO2jJc0/sK31QKBgQDE\n0U0KPHM3qgs27eSn6NocaKpcDeHrEoQsBe0JorMf2OhhXlQTu0et2jO/8DqdwgvV\nspSk3pBemdhOuytLkKeNaS5U0qUtbi2CaFbtThwij7HLbhhfbq0zdQp7CGOT2+J1\nNJYAfGQJeX/JL2YmxRc168zf//FJ8hZ+iOCgjGIoGQKBgB4bsp3mfC5bmzw0kQ70\nDgDvbm8tp5/GXJJICiWaFSFynL6DAPYowSqcGQXwWNkLh0dUrKGazy1Yr56KqTee\n2x23G1C/eGQHVvlcXvWMHAHsILFnCXFd4XosePu88Hp7CrcjdgUqkQm57sZu4BH8\nKrFjeh9WOBTd3qk0Cmy/8YBy\n-----END PRIVATE KEY-----\n",
+  "client_email": "sfh-gsc-reader@unitib-seo-analytics.iam.gserviceaccount.com",
+  "client_id": "111725446163838185532",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sfh-gsc-reader%40unitib-seo-analytics.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

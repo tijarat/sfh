@@ -3,7 +3,7 @@
 3. Search Description: Deep research on United Bank Ltd (PSX: UBL): PKR 6.5T deposits, 30% ROE, 10.2% dividend yield at PKR 342.87 floor, UAE compliance risk & fair value.
 4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url:
 <h2>United Bank Limited (PSX: UBL) Institutional Equity Research & Valuation Report</h2>
-<img src="https://archive.org/download/ubl-sfh-1204/united-bank-ltd-ubl-title-image.webp" alt="UBL Analysis"></img>
+<img src="https://archive.org/download/ubl-sfh-1204/united-bank-ltd-ubl-title-image.jpg" alt="UBL Analysis"></img>
 <p>Plain-English and institutional equity research on United Bank Limited (PSX: UBL), Pakistan's premier digital banking and home remittance leader backed by the Bestway Group. This dossier explains UBL's PKR 6.50 Trillion deposit base, 9M 2026 Profit After Tax of PKR 116.56 Billion, the March 2025 Silkbank merger, UBL Ameen Islamic banking, the December 2026 U.S. FinCEN UAE branch restriction, today's PKR 342.87 lower-circuit floor, Fair Value of PKR 440.00, and a clear 5-10 year buy/hold guide. Download the complete DOCX and PDF research report.</p>
 <p>Read the complete in-depth equity valuation report on StockForexHub: <a href="https://www.stockforexhub.com/2026/12/united-bank-ltd-ubl-stock-analysis.html">https://www.stockforexhub.com/2026/12/united-bank-ltd-ubl-stock-analysis.html</a>.</p>
 5. Slug for archive.org : "https://archive.org/details/united-bank-ltd-ubl-stock-analysis"
@@ -23,3 +23,8 @@
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/UBL/UBL_261204/chart3_peer_comparison.png
 	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/UBL/UBL_261204/chart4_dividends_npl_coverage.png
 10. Creator : StockForexHub.Com Archive
+
+
+https://archive.org/download/united-bank-ltd-ubl-stock-analysis/UBL_261204.pdf
+
+https://archive.org/download/united-bank-ltd-ubl-stock-analysis/UBL-261204.pdf
