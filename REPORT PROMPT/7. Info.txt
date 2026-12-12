@@ -2,31 +2,43 @@ Create File into Report Folder : \REPORTS\[FULL_MODEL_NAME_AND_VERSION_WITH_UNDE
 
 The above file includes following information
 
-1. Slug: "[paircde]-cot-report-weekly-analysis-forecast-[mmdd].html". (i.e.[paircde] nzdjpy, eurusd, eurgbp etc)
+1. Post URL: "https://www.stockforexhub.com/[yyyy]/[mm]/[paircde]-cot-report-weekly-analysis-forecast-[mmdd].html". (i.e.[paircde] nzdjpy, eurusd etc)
+
 2. Short Description: 150 character Max Description for Blogpost.
+
 3. Comma Seperated Suggested Labels for Blogpost
-4. Blog Title: [PAIRCODE] COT Report | Weekly Analysis & Forecast | 31 Oct 2026
-5. html description for archive.org "Description" Field. Proper Two Paragraph in html tags and link to Post. Before Paragraph Image in html [Archive.org Heading]
-6. Image Slug : "[paircde]-sfh-cot-[mmdd]\post-title-image.jpg". (i.e.[paircde] nzdjpy, eurusd, eurgbp etc)
-7. Archive.org Heading : "Title Image - [PAIRCODE] COT Report | Weekly Analysis & Forecast | [DD MMM YYYY]"
-8. Image Creator :  "StockForexHub.Com Archive"
-9. Report Creator : "StockForexHub.Com"
-10. Arhive PDF URL : "https://archive.org/download/[paircde]-cot-report-weekly-analysis-forecast-[mmdd]/report.pdf
-11. Arhive URL : "https://archive.org/details/[paircde]-cot-report-weekly-analysis-forecast-[mmdd]"
-12. Images: 
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image1_name.png
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image2_name.png
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image3_name.png
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/imagen_name.png
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image1_name.jpg
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image2_name.jpg
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image3_name.jpg
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/imagen_name.jpg	
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image1_name.webp
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image2_name.webp
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/image3_name.webp
-	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_261024175604/charts/imagen_name.webp
+
+4. Blog Post Title: [PAIRCODE] COT Report | Weekly Analysis & Forecast | [dd Month yyyy]
 
 
+5. html description for archive.org "Description" Field. Proper Two Paragraph in html tags and link to Post. Before Paragraphs Image in html [Archive.org Heading]
+<img src="https://archive.org/download/[paircde]-cot-report-weekly-analysis-forecast-[mmdd]/post-title-image.png" alt="Title Image - [PAIRCODE] COT Report | Weekly Analysis & Forecast | [dd Month yyyy]" title="Title Image - [PAIRCODE] COT Report | Weekly Analysis & Forecast | [dd Month yyyy]" style="max-width:100%; height:auto;" />
+<p>paragraph 1 text</p>
+<p>paragraph 2 text. Read the full interactive article, tables, and economic calendar context at <a href="https://www.stockforexhub.com/[yyyy]/[mm]/[paircde]-cot-report-weekly-analysis-forecast-[mmdd].html">StockForexHub Weekly COT Outlook</a>.</p>
 
+6. Archive.org Image Heading : "Title Image - [PAIRCODE] COT Report | Weekly Analysis & Forecast | [DD MMM YYYY]"
 
+7. Image Creator :  "StockForexHub.Com Archive"
+
+8. Report Creator : "StockForexHub.Com"
+
+9. Arhive PDF URL : "https://archive.org/download/[paircde]-cot-report-weekly-analysis-forecast-[mmdd]/report.pdf
+
+10. Arhive URL : "https://archive.org/details/[paircde]-cot-report-weekly-analysis-forecast-[mmdd]"
+
+11. Images: 
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/charts/image1_name.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/charts/image2_name.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/charts/image3_name.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]E/REPORT_[yymmddhh24miss]/charts/imagen_name.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/charts/image1_name.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/charts/image2_name.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/charts/image3_name.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/charts/imagen_name.jpg	
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_[yymmddhh24miss]/charts/image1_name.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_[yymmddhh24miss]/charts/image2_name.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_[yymmddhh24miss]/charts/image3_name.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_[yymmddhh24miss]/charts/imagen_name.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_[yymmddhh24miss]/post-title-image.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE/REPORT_[yymmddhh24miss]/post-title-image.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]/REPORT_[yymmddhh24miss]/post-title-image.webp
