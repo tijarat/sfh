@@ -1,0 +1,25 @@
+1. Title: Systems Limited(SYS): Stock Analysis & Research Report
+2. Labels: PSX, Stock Analysis, SYS, Systems Limited, Technology, IT Exports, Software Services, NdcTech, TechVista, Growth Stocks, Equity Research, Pakistan
+3. Search Description: Deep research on Systems Limited (PSX: SYS): 9M 2026 revenue PKR 76.5B (+33%), 88%+ IT exports, 22% ROE, PKR 144 Fair Value & 5-10 year buy guide.
+4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url:
+<h2>Systems Limited (PSX: SYS) Institutional Equity Research & Valuation Report</h2>
+<img src="https://archive.org/download/sys-sfh-1212/systems-limited-sys-title-image.webp" alt="SYS Analysis"></img>
+<p>Comprehensive forensic equity research and long-term investment valuation analysis on Systems Limited (PSX: SYS), Pakistan's premier global IT and digital transformation exporter. This institutional research dossier evaluates Systems Limited's 9M 2026 consolidated revenue of PKR 76.49 Billion (+33.2% YoY), Profit After Tax of PKR 9.09 Billion, 90%+ foreign-currency revenue base across MEA (TechVista) and North America, BFSI leadership (NdcTech/Temenos), 22% ROE, and our PKR 144.00 intrinsic Fair Value (18.1% discount at PKR 118.00). Download the complete institutional DOCX and PDF research dossier.</p>
+<p>Read the complete in-depth equity valuation report on StockForexHub: <a href="https://www.stockforexhub.com/2026/12/systems-limited-sys-stock-analysis.html">https://www.stockforexhub.com/2026/12/systems-limited-sys-stock-analysis.html</a>.</p>
+5. Slug for archive.org : "https://archive.org/details/systems-limited-sys-stock-analysis"
+6. Slug for BlogPost : "https://www.stockforexhub.com/2026/12/systems-limited-sys-stock-analysis.html"
+7. Slug for Title Image : "https://archive.org/download/sys-sfh-1212/systems-limited-sys-title-banner.jpg"
+8. Archive Image Title: "Title Image : Systems Limited(SYS): Stock Analysis & Research Report"
+9. Slug for Images : 
+	https://archive.org/download/sys-sfh-1212/systems-limited-sys-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/systems-limited-sys-title-banner.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/systems-limited-sys-title-banner.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/systems-limited-sys-title-banner.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/systems-limited-sys-title-image.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/systems-limited-sys-title-image.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/systems-limited-sys-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/chart1_revenue_pat.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/chart2_segments_geography.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/chart3_peer_comparison.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/SYS/SYS_261212/chart4_cashflow_dividends.png
+10. Creator : StockForexHub.Com Archive

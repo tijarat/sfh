@@ -14,8 +14,8 @@ Challenge both positive and negative assumptions. Explain the reasons behind the
 
 ### 2. COMPANY DETAILS
 
-- Company name: [United Bank Ltd.]
-- PSX ticker symbol: [PSX:UBL]
+- Company name: [Systems Limited]
+- PSX ticker symbol: [PSX:SYS]
 - Industry/sector: [IDENTIFY INDEPENDENTLY]
 - Research date: [USE CURRENT DATE]
 - Investment horizon: 5–10 years
