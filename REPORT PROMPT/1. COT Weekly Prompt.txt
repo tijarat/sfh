@@ -1,4 +1,4 @@
-Flush Cache, Read all five instruction files UNDER PROJECT \REPORT PROMPT completely before starting and update executebales (python etc) before start.
+Imporatant : Flush Cache, Read all five instruction files UNDER PROJECT \REPORT PROMPT completely before starting and update executebales (python etc) before start.
 \REPORT PROMPT\2. Instructions.txt
 \REPORT PROMPT\3. PDF Format.txt
 \REPORT PROMPT\4. MD Format.txt
@@ -30,10 +30,10 @@ Note3: Mandatory 4-Day Cycle Delta & Holiday Delay Hard-Stop Gate:
 	-- When the CFTC delays release to Monday, STOP IMMEDIATELY. State the delay reason and refuse to compile.
 	-- NEVER re-publish or duplicate a previous week's COT report under the current calendar date.
 
-5. Report Folder : \REPORTS\[FULL_MODEL_NAME_AND_VERSION]\REPORT_YYMMDDHH24MISS\
-	--	Rule for [FULL_MODEL_NAME_AND_VERSION]: 
+5. Report Folder : \REPORTS\[FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]\REPORT_YYMMDDHH24MISS\
+	--	Rule for [FULL_MODEL_NAME_AND_VERSION_WITH_UNDERSCORE_AND_WITHOUT_SPACE]: 
 		---	State your complete model name, version, and tier/effort which user selected at prompt 
-		---	(e.g. "Gemini 3.8 Flash High", "GPT-6 Pro","Qwen3.8-Flash Medium","6 Luna High"). 
+		---	(e.g. "Gemini_3.8_Flash_High", "GPT-6_Pro","Qwen3.8-Flash_Medium","6_Luna_High"). 
 		---	Never output just the family name like "GEMINI".
 		--- if model name, version and tier/effort not authorize to disclose. use user selected model name, version, and tier/effort
 		

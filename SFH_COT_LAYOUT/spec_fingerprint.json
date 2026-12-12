@@ -1,13 +1,13 @@
 {
   "files": {
-    "1. COT Weekly Prompt.txt": "17ac09a21de4b234db558c7a1838ecaae7cd0069b8197156eb007e28fd0df757",
+    "1. COT Weekly Prompt.txt": "305383d1d84e717a3449e2ce8b6b8af4698e348a9f4d1bbc25040cc903d19c38",
     "2. Instructions.txt": "901d36384948c2aaf13deddd45e3f68958edf5dadae5007c404064c1dd373457",
     "3. PDF Format.txt": "3098df48297278aff5dfa83838edc6b6af04653acb966bb8c7577796becf37dc",
     "4. MD Format.txt": "8af8541fe32ba3726819cc0bb4b41833feb96010c382d73cd271df4c35ad3b11",
     "5. Institutional Review & QA Checklist.txt": "37c0c8c6396b1b4fe5ea67bac198c6000af360be9c8ce8106d77a8a00bdf9567",
     "6. MD Format to HMTL Ready Article.html": "f1b9aac0d749b6eba289b850f7a989e555e34e0e806ad2e2274919fd5c3a9e15",
-    "7. Info.txt": "81554a4647cb2eec4b9a9ec518e32187c9190cd0cb3a481242814ab3dd9c23bd"
+    "7. Info.txt": "68b92235e6dc7eff16d4b7d83189b4fe231a9afd1a620bdc893fdfcc28015db9"
   },
-  "accepted_utc": "2026-12-01 11:02:20 UTC",
-  "note": "Reviewed 1, 6, 7; PDF layout unchanged, deliverable scripts updated for Info.txt and HTML image URL"
+  "accepted_utc": "2026-12-12 05:55:09 UTC",
+  "note": "Reviewed 1 and 7; underscore model folder name and charts jpg/webp + GitHub URLs in Information.txt"
 }

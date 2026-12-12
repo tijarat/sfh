@@ -1,0 +1,27 @@
+1. Slug: usdcad-cot-report-weekly-analysis-forecast-1212.html
+2. Short Description: Weekly Forex COT report: USDCAD Buy Limit (1.4300-1.4330) based on institutional divergence, 92.44 score separation, and strict 1% risk controls.
+3. Suggested Labels: Forex, COT Report, USDCAD, US Dollar, Canadian Dollar, CFTC, Currency Strength, Technical Analysis, Trading Strategy, Risk Management
+4. Blog Title: USDCAD COT Report | Weekly Analysis & Forecast | 12 Dec 2026
+5. Archive.org Description:
+<img src="https://archive.org/download/usdcad-sfh-cot-1212/post-title-image.jpg" alt="Title Image - USDCAD COT Report | Weekly Analysis & Forecast | 12 Dec 2026" title="Title Image - USDCAD COT Report | Weekly Analysis & Forecast | 12 Dec 2026" style="max-width:100%; height:auto;" />
+<p>This institutional research report delivers the comprehensive quantitative Commitments of Traders (COT) analysis for the trading week of 12 December 2026, analyzing CME non-commercial futures positioning as of 8 December 2026 (released Friday, 11 December 2026, 15:30 EST). The proprietary eight-currency strength model identifies an extraordinary institutional divergence favoring the US Dollar (+29.67) against the Canadian Dollar (-62.77), establishing BUY USDCAD as the Rank-1 primary trade candidate with an absolute score separation of 92.44 points. The publication provides full mathematical derivations, a complete 28-pair relative valuation matrix, and an institutional execution strategy calibrated to strict 1.00% capital preservation standards.</p>
+<p>Technical confluence across daily and H4 charts establishes a conditional Buy Limit order within the 1.4300–1.4330 structural demand pullback zone, featuring an 80.0-pip stop loss at 1.4250 and dual profit targets at 1.4490 (TP1, 2.00x RR) and 1.4650 (TP2, 4.00x RR). Position sizing is conservatively truncated to 0.17 standard lots on a $10,000 baseline account, incorporating explicit positive carry disclosures (+0.35 pips/day), cross-asset macro veto triggers, and operational weekend-gap execution protocols ahead of the December FOMC decision and Canada CPI. Read the full interactive article, tables, and economic calendar context at <a href="https://www.stockforexhub.com/2026/12/usdcad-cot-report-weekly-analysis-forecast-1212.html">StockForexHub Weekly COT Outlook</a>.</p>
+6. Image Slug: usdcad-sfh-cot-1212\post-title-image.jpg
+7. Archive.org Heading: Title Image - USDCAD COT Report | Weekly Analysis & Forecast | 12 Dec 2026
+8. Image Creator: StockForexHub.Com Archive
+9. Report Creator: StockForexHub.Com
+10. Archive PDF URL: https://archive.org/download/usdcad-cot-report-weekly-analysis-forecast-1212/report.pdf
+11. Archive URL: https://archive.org/details/usdcad-cot-report-weekly-analysis-forecast-1212
+12. Images:
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart1_currency_strength.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart2_cot_npi_comparison.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart3_pair_separation.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart4_technical_trade_plan.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart1_currency_strength.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart2_cot_npi_comparison.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart3_pair_separation.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart4_technical_trade_plan.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart1_currency_strength.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart2_cot_npi_comparison.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart3_pair_separation.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_4_Hydrogen_Medium/REPORT_261212105517/charts/chart4_technical_trade_plan.webp

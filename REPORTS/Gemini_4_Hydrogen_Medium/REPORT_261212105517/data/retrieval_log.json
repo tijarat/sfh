@@ -1,0 +1,14 @@
+{
+  "cftc_source": "CFTC.gov \u2013 Commitments of Traders, Futures Only, Legacy format",
+  "cftc_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+  "as_of_date": "2026-12-08",
+  "official_release_date": "2026-12-11",
+  "official_release_time_et": "15:30 EST",
+  "price_source": "Yahoo Finance \u2013 CAD=X daily OHLC",
+  "price_symbol": "CAD=X",
+  "price_bars_verified": 519,
+  "price_range": "Dec 2024 \u2013 Dec 2026",
+  "data_retrieved_final_pkt": "Saturday, 12 December 2026, 10:55 PKT",
+  "data_retrieved_final_utc": "Saturday, 12 December 2026, 05:55 UTC",
+  "notes": "CFTC data retrieved via direct download from deacmesf.htm; regular Friday 11 Dec release. Price data via Yahoo Finance."
+}

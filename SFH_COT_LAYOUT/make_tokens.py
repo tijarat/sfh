@@ -97,20 +97,26 @@ def plan_rows(plan, weekend):
     price_mm = plan["reference_time_utc"][:16].replace("T", " ")
     filled = plan["distance_current_to_entry_pips"] <= 0
     gap = plan["distance_current_to_entry_pips"]
+    is_buy = plan["direction"].upper() == "BUY"
+    order_word = "buy" if is_buy else "sell"
+    gap_dir = "below" if is_buy else "above"
+    daily_edge = "Daily low" if is_buy else "Daily high"
+    shelf_side = "Below" if is_buy else "Above"
+    close_side = "below" if is_buy else "above"
     rows = [
         {"v": f"{plan['direction']} {plan['pair']}",
          "j": f"Rank-1 pair by separation ({plan['score_separation']:.2f} points)."},
         {"v": (ref_fmt + " ({} UTC)").format(plan['reference_price'], price_mm),
          "j": plan["venue"] + "."},
-        {"v": ("Limit sell, filled at the reference price" if filled else
-               f"Limit sell, unfilled ({gap:.1f} pips above the zone)"),
+        {"v": (f"Limit {order_word}, filled at the reference price" if filled else
+               f"Limit {order_word}, unfilled ({gap:.1f} pips {gap_dir} the zone)"),
          "j": "Executable only on a return into the zone."},
         {"v": (fmt + "-" + fmt).format(*plan["entry_zone"]),
-         "j": (f"Daily high {lv['entry_zone_low_daily_high']:.2f}; H4 double touch {dbl['price']:.2f}." if is_jpy else
-               f"Daily high {lv['entry_zone_low_daily_high']:.4f}; H4 double touch {dbl['price']:.4f}.")},
+         "j": (f"{daily_edge} {lv['entry_zone_low_daily_high']:.2f}; H4 double touch {dbl['price']:.2f}." if is_jpy else
+               f"{daily_edge} {lv['entry_zone_low_daily_high']:.4f}; H4 double touch {dbl['price']:.4f}.")},
         {"v": fmt.format(plan['stop']),
-         "j": (f"Above H4 shelf {shelf['price']:.2f} ({shelf['touches']} touches)." if is_jpy else
-               f"Above H4 shelf {shelf['price']:.4f} ({shelf['touches']} touches).")},
+         "j": (f"{shelf_side} H4 shelf {shelf['price']:.2f} ({shelf['touches']} touches)." if is_jpy else
+               f"{shelf_side} H4 shelf {shelf['price']:.4f} ({shelf['touches']} touches).")},
         {"v": (fmt + " ({:.1f} pips, RR {:.2f})").format(plan['tp1'], plan['tp1_pips'], plan['rr_tp1']),
          "j": (f"H4 level {t1['price']:.2f}; {t1['touches']} touches, {touch_span(t1['dates'])}." if is_jpy else
                f"H4 level {t1['price']:.4f}; {t1['touches']} touches, {touch_span(t1['dates'])}.")},
@@ -119,8 +125,8 @@ def plan_rows(plan, weekend):
          "j": ((f"H4 level {t2['price']:.2f}; {t2['touches']} touches, {touch_span(t2['dates'])}." if is_jpy else
                 f"H4 level {t2['price']:.4f}; {t2['touches']} touches, {touch_span(t2['dates'])}.")
                if plan.get("tp2") else "No defensible structural target verified.")},
-        {"v": plan.get("invalidation") or f"Daily close above " + fmt.format(plan['stop']),
-         "j": plan.get("invalidation_rationale") or "A close above the stop shelf ends the setup."},
+        {"v": plan.get("invalidation") or f"Daily close {close_side} " + fmt.format(plan['stop']),
+         "j": plan.get("invalidation_rationale") or f"A close {close_side} the stop shelf ends the setup."},
         {"v": plan.get("setup_expiry") or weekend["pending_order_expiry"].split(" = ")[0],
          "j": plan.get("setup_expiry_rationale") or "Weekend-gap protocol: cancel unfilled orders."},
     ]

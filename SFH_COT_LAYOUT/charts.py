@@ -219,17 +219,18 @@ def chart4(plan, price, out):
         ax.add_patch(Rectangle((i - bw / 2, body_lo), bw, body_hi - body_lo,
                                facecolor=colour, edgecolor=colour, linewidth=0.4))
 
+    pfmt = ".2f" if plan["pair"].endswith("JPY") else ".4f"
     ax.axhspan(entry_lo, entry_hi, color=PALE, zorder=0,
-               label=f"Entry zone {entry_lo:.2f}-{entry_hi:.2f}")
+               label=f"Entry zone {entry_lo:{pfmt}}-{entry_hi:{pfmt}}")
     ax.hlines(touch, 0, len(candles) - 1, color=NAVY,
-              linewidth=0.9, linestyles=(0, (4, 2)), label=f"H4 double touch {touch:.2f}")
+              linewidth=0.9, linestyles=(0, (4, 2)), label=f"H4 double touch {touch:{pfmt}}")
     ax.hlines(stop_price, 0, len(candles) - 1, color=SELL, linewidth=0.9,
-              linestyles=(0, (2, 2)), label=f"Stop {stop_price:.2f}")
+              linestyles=(0, (2, 2)), label=f"Stop {stop_price:{pfmt}}")
     ax.hlines(tp1_price, 0, len(candles) - 1, color=BUY, linewidth=0.9,
-              linestyles=(0, (5, 2)), label=f"TP1 {tp1_price:.2f}")
+              linestyles=(0, (5, 2)), label=f"TP1 {tp1_price:{pfmt}}")
     if tp2_price is not None:
         ax.hlines(tp2_price, 0, len(candles) - 1, color=BUY, linewidth=0.9,
-                  linestyles=(0, (1, 2)), label=f"TP2 {tp2_price:.2f}")
+                  linestyles=(0, (1, 2)), label=f"TP2 {tp2_price:{pfmt}}")
 
     levels = [entry_lo, entry_hi, touch, stop_price, tp1_price]
     if tp2_price is not None:
