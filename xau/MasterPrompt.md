@@ -49,7 +49,7 @@ Buy-Side Liquidity (BSL) and Sell-Side Liquidity (SSL) pools
 
 ### STEP 3: GENERATE SYMMETRIC TITLE BANNER & ANNOTATED CHARTS
 Generate and save all images in the output directory:
-`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\Sxau\YYMMDDHH24MI\`
+`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\xau\YYMMDDHH24MI\`
 
 #### 1. Symmetric Featured Title Banner (`gold-weekly-analysis-[yymmdd]-title-image.png`):
 Using Python (`Pillow` / `PIL`), generate a professional 1200x675 (16:9) branded header image with an institutional dark-gold aesthetic:
