@@ -3,7 +3,7 @@
 3. Search Description: Deep research on Systems Limited (PSX: SYS): 9M 2026 revenue PKR 76.5B (+33%), 88%+ IT exports, 22% ROE, PKR 144 Fair Value & 5-10 year buy guide.
 4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url:
 <h2>Systems Limited (PSX: SYS) Institutional Equity Research & Valuation Report</h2>
-<img src="https://archive.org/download/sys-sfh-1212/systems-limited-sys-title-image.webp" alt="SYS Analysis"></img>
+<img src="https://archive.org/download/sys-sfh-1212/systems-limited-sys-title-image.jpg" alt="SYS Analysis"></img>
 <p>Comprehensive forensic equity research and long-term investment valuation analysis on Systems Limited (PSX: SYS), Pakistan's premier global IT and digital transformation exporter. This institutional research dossier evaluates Systems Limited's 9M 2026 consolidated revenue of PKR 76.49 Billion (+33.2% YoY), Profit After Tax of PKR 9.09 Billion, 90%+ foreign-currency revenue base across MEA (TechVista) and North America, BFSI leadership (NdcTech/Temenos), 22% ROE, and our PKR 144.00 intrinsic Fair Value (18.1% discount at PKR 118.00). Download the complete institutional DOCX and PDF research dossier.</p>
 <p>Read the complete in-depth equity valuation report on StockForexHub: <a href="https://www.stockforexhub.com/2026/12/systems-limited-sys-stock-analysis.html">https://www.stockforexhub.com/2026/12/systems-limited-sys-stock-analysis.html</a>.</p>
 5. Slug for archive.org : "https://archive.org/details/systems-limited-sys-stock-analysis"
