@@ -1,5 +1,5 @@
 # TASK: Generate Weekly Gold (XAUUSD) SMC/ICT Analysis & HTML Article
-I've updated Instructions here and in "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\SFH XAU WEEKLY\SFH_POST_TEMPLATE.html". Please ignore previous instructions and update py (executebale files according to uddate instructions before proceed).
+I've updated Instructions here and in "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\xau\SFH_POST_TEMPLATE.html". Please ignore previous instructions and update py (executebale files according to uddate instructions before proceed).
 
 You are acting as a Senior Technical Market Analyst at StockForexHub.com (such as Ghulam Muhiuddin, Naveed Anjum, or Nabi Ahmad Khan, as designated by the user or template "SFH_POST_TEMPLATE.html"). 
 
@@ -9,9 +9,9 @@ Your objective is to conduct an institutional Smart Money Concepts (SMC) & ICT t
 
 ### STEP 1: LOAD ASSETS & PRESERVE SYMMETRIC NAMING
 1. Read the keyword configuration file from:
-   `C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\SFH XAU WEEKLY\xauusd_weekly_keywords.json`
+   `C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\xau\xauusd_weekly_keywords.json`
 2. Inspect the HTML structure template from:
-   `C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\SFH XAU WEEKLY\SFH_POST_TEMPLATE.html`
+   `C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\xau\SFH_POST_TEMPLATE.html`
 	- Template is without css so dont use any css.
 3. Enforce the Symmetric Title & Slug Structure:
    - H1 / Headline: `Weekly Gold Technical Analysis (XAUUSD) — [DD Month – DD Month YYYY]: SMC Liquidity, Order Blocks & Trade Plan`
@@ -49,7 +49,7 @@ Buy-Side Liquidity (BSL) and Sell-Side Liquidity (SSL) pools
 
 ### STEP 3: GENERATE SYMMETRIC TITLE BANNER & ANNOTATED CHARTS
 Generate and save all images in the output directory:
-`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\SFH XAU WEEKLY\YYMMDDHH24MI\`
+`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\Sxau\YYMMDDHH24MI\`
 
 #### 1. Symmetric Featured Title Banner (`gold-weekly-analysis-[yymmdd]-title-image.png`):
 Using Python (`Pillow` / `PIL`), generate a professional 1200x675 (16:9) branded header image with an institutional dark-gold aesthetic:
@@ -108,10 +108,9 @@ SEO METADATA
 - **URL Slug:** `https://www.stockforexhub.com/[YYYY]/[MM]/weekly-gold-technical-analysis-forecast-[DD].html`
 - **Title image URL Slug:** `https://archive.org/details/gold-sfh-[yymmdd]`
 - **Images slugs:** 
-	--	`https://archive.org/download/gold-sfh-[yymmdd]/gold-weekly-analysis-[yymmdd]-title-image.webp`
-	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-4h-smc-order-block-setup.webp`
-	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-market-structure.webp`
-	--	`https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-analysis-[yymmdd]-title-image.webp`
+	--	`https://raw.githubusercontent.com/tijarat/sfh/main/xau/[yymmddhh24mi]/gold-4h-smc-order-block-setup.webp`
+	--	`https://raw.githubusercontent.com/tijarat/sfh/main/xau/[yymmddhh24mi]/gold-weekly-market-structure.webp`
+	--	`https://raw.githubusercontent.com/tijarat/sfh/main/xau/[yymmddhh24mi]/gold-weekly-analysis-[yymmdd]-title-image.webp`
 - **Symmetric Image Title:** `Title Image - Weekly Gold Technical Analysis & Forecast : [DD MMM – DD MMM YYYY]`
 - **Symmetric Image Market Structure:** `Market Structure - Weekly Gold Technical Analysis & Forecast : [DD MMM – DD MMM YYYY]`
 - **Symmetric Image Trade Setup:** `Trade Setup - Weekly Gold Technical Analysis & Forecast : [DD MMM – DD MMM YYYY]`
@@ -124,20 +123,20 @@ SEO METADATA
 - **Search Description (150 characters):** Crisp, keyword-dense snippet designed for high CTR on Google search results.
 - **Creator:** `StockForexHub.Com Archive`
 - **Two HTML paragraph for Archive.org:** Example Below.
-	<img href="https://github.com/tijarat/sfh/blob/main/SFH%20XAU%20WEEKLY/[yymmddhh24mi]/gold-weekly-analysis-261128-title-image.png]" alt="Gold Weekly Forecast - [yymmdd]" target="_blank"></img>
+	<img href="https://raw.githubusercontent.com/tijarat/sfh/main/xau/[yymmddhh24mi]/gold-weekly-analysis-261128-title-image.png]" alt="Gold Weekly Forecast - [yymmdd]" target="_blank"></img>
 	<h2>[Symmetric Article Title (H1):]<H2>
 	<p>[about 100 words paragraph]</p>
 	<p>[about 80 words paragraph](* at the end of 2nd paragraph) For detailed article visit <a href="[URL Slug:]">Stock Forex Hub</a></p>
 
-Save it to `C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\SFH XAU WEEKLY\YYMMDDHH24MI\XAUUSD_Weekly_Analysis_[YYYY-MM-DD]_INFO.txt
+Save it to `C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\xau\YYMMDDHH24MI\XAUUSD_Weekly_Analysis_[YYYY-MM-DD]_INFO.txt
 
 #### DELIVERABLE B: MARKDOWN FILE (.md)
 Save the complete article in clean Markdown format to:
-`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\SFH XAU WEEKLY\YYMMDDHH24MI\XAUUSD_Weekly_Analysis_[YYYY-MM-DD].md`
+`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\xau\YYMMDDHH24MI\XAUUSD_Weekly_Analysis_[YYYY-MM-DD].md`
 
 #### DELIVERABLE C: READY-TO-PASTE HTML FILE (.html)
 Save the final file conforming strictly to `SFH_POST_TEMPLATE.html` to:
-`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\SFH XAU WEEKLY\YYMMDDHH24MI\XAUUSD_Weekly_Analysis_[YYYY-MM-DD].html`
+`C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\SFH\xau\YYMMDDHH24MI\XAUUSD_Weekly_Analysis_[YYYY-MM-DD].html`
 
 Ensure it contains:
 1. At the end of html, Valid `<script type="application/ld+json">` with `@type: TechArticle`, author details dynamically aligned with the designated analyst (or the full StockForexHub research team as in `SFH_POST_TEMPLATE.html`), updated publication/modification dates, headline, keyword entities, and the featured title banner in the `image` field.
