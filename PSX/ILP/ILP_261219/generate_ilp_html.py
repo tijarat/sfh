@@ -10,13 +10,13 @@ html_template = """<!-- Instructions -->
 	<aside>
 		<h2>FINANCIAL RISK DISCLAIMER</h2>
 		<p>
-			This content is for <strong>educational and analytical purposes only</strong> and is <strong>not</strong> financial or investment advice. Trading and investing in equities listed on the Pakistan Stock Exchange (PSX) involves a <strong>high risk of financial loss</strong> and may not be suitable for all investors. Past financial performance, global retail demand, energy tariffs, cotton prices, exchange rates, and historical dividend payouts do not guarantee future returns. Always consult a licensed, qualified financial advisor before allocating capital.
+			This content is for <strong>educational and analytical purposes only</strong> and is <strong>not</strong> financial or investment advice. Trading financial instruments, especially on margin, carries a <strong>high risk of loss</strong> and may not be suitable for all. You could lose some or all of your initial investment. Seek advice from a qualified financial professional.
 		</p>
 	</aside>	
 	<article>
-		<div id="titleImage" style="text-align: center; margin: 0 auto 24px auto;">
-			<a href="https://www.stockforexhub.com/2026/12/interloop-ilp-stock-analysis.html" imageanchor="1">
-				<img alt="Interloop Limited PSX ILP Stock Analysis and Forensic Valuation Review" border="0" data-original-height="675" data-original-width="1200" decoding="async" fetchpriority="high" height="400" loading="eager" src="https://archive.org/download/ilp-sfh-1219/interloop-ilp-title-banner.jpg" title="Interloop Limited (PSX: ILP) Comprehensive Equity Analysis" width="600" style="display: block; margin: 0 auto; max-width: 100%; height: auto;" />
+		<div id="titleImage">
+			<a href="https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-image.webp" imageanchor="1">
+          <img alt="Interloop Limited PSX ILP Stock Analysis and Forensic Valuation Review" border="0" data-original-height="400" data-original-width="600" decoding="async" fetchpriority="high" height="400" loading="eager" src="https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-image.webp" title="Interloop Limited (PSX: ILP) Comprehensive Equity Analysis" width="600" />
 			</a>
 		</div>
 
@@ -331,8 +331,8 @@ html_template = """<!-- Instructions -->
 			<strong>Bottom-Line Portfolio Guidance:</strong> For moderate-risk Pakistani investors seeking a balanced 5–10 year equity portfolio, Interloop Limited provides world-class manufacturing quality and hard-currency export protection alongside a recovering ~4.0% cash dividend yield. Starting a 50% position in the <strong>PKR 89.00–PKR 101.00 Strong Buy Zone</strong> while holding 50% cash for dips below <strong>PKR 89.00</strong> provides a disciplined balance of upside potential and downside protection.
 		</p>
 
-		<p style="text-align: center; margin: 35px 0;">
-			<a style="display: inline-block; background-color: #059669; color: #ffffff; padding: 14px 28px; font-weight: bold; font-size: 15px; text-decoration: none; border-radius: 6px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);" target="_blank" href="https://archive.org/download/interloop-ilp-stock-analysis/ILP-261219.pdf" download>
+		<p>
+			<a target="_blank" href="https://archive.org/download/interloop-ilp-stock-analysis/ILP_261219.pdf" download>
 				Download Complete ILP Institutional Research Report (PDF)
 			</a>
 		</p>		

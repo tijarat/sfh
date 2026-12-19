@@ -34,6 +34,23 @@ def audit_folder(folder_path, symbol, yymmdd):
             if kw.lower() not in html_text.lower():
                 errors.append(f"HTML missing required element/keyword: {kw}")
 
+        # Strict template compliance checks against Format to HMTL Ready Article.html
+        if '<div id="titleImage">' not in html_text:
+            errors.append('HTML #titleImage must match template exactly (<div id="titleImage"> with no inline style).')
+        expected_img_prefix = f"https://raw.githubusercontent.com/tijarat/sfh/main/PSX/{symbol}/{symbol}_{yymmdd}/"
+        ti_match = re.search(r'<div id="titleImage">(.*?)</div>', html_text, re.DOTALL)
+        if ti_match:
+            ti_block = ti_match.group(1)
+            if expected_img_prefix not in ti_block or "-title-image.webp" not in ti_block:
+                errors.append(f"HTML #titleImage must use {expected_img_prefix}[company-name]-{symbol.lower()}-title-image.webp for both href and src.")
+            if 'style=' in ti_block:
+                errors.append("HTML #titleImage must not contain inline style attributes.")
+            if 'data-original-height="400"' not in ti_block or 'data-original-width="600"' not in ti_block:
+                errors.append('HTML #titleImage <img> must keep template dimensions (data-original-height="400" data-original-width="600").')
+        expected_pdf = f"{symbol}_{yymmdd}.pdf"
+        if expected_pdf not in html_text:
+            errors.append(f"HTML PDF download link must use underscore filename: {expected_pdf}")
+
     # 3. DOCX completeness check (all 23 sections + 14 questions + Fair Value/Discount/Buy)
     if os.path.exists(docx_path):
         d = docx.Document(docx_path)
