@@ -14,8 +14,8 @@ Challenge both positive and negative assumptions. Explain the reasons behind the
 
 ### 2. COMPANY DETAILS
 
-- Company name: [Systems Limited]
-- PSX ticker symbol: [PSX:SYS]
+- Company name: [INTERLOOP]
+- PSX ticker symbol: [PSX:ILP]
 - Industry/sector: [IDENTIFY INDEPENDENTLY]
 - Research date: [USE CURRENT DATE]
 - Investment horizon: 5–10 years

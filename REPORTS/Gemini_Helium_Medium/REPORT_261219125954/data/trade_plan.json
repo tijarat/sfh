@@ -1,0 +1,78 @@
+{
+  "pair": "USDCAD",
+  "direction": "BUY",
+  "score_separation": 53.56,
+  "reference_price": 1.4423,
+  "reference_time_utc": "2026-12-18T22:00:00",
+  "venue": "Yahoo Finance daily OHLC (CAD=X); 519 verified bars Dec 2024-Dec 2026",
+  "entry_zone": [
+    1.437,
+    1.44
+  ],
+  "entry": 1.44,
+  "stop": 1.432,
+  "tp1": 1.456,
+  "tp2": 1.472,
+  "stop_pips": 80.0,
+  "tp1_pips": 160.0,
+  "tp2_pips": 320.0,
+  "rr_tp1": 2.0,
+  "rr_tp2": 4.0,
+  "distance_current_to_entry_pips": 23.0,
+  "setup_expiry": "23:00 PKT Thu 24 Dec",
+  "setup_expiry_rationale": "Cancels before Christmas Day closure (Fri 25 Dec markets closed).",
+  "invalidation": "Daily close below 1.4320",
+  "invalidation_rationale": "A daily close below the 1.4320 breakout support shelf invalidates the bullish bias.",
+  "levels": {
+    "entry_zone_low_daily_high": 1.4372,
+    "entry_zone_h4_double_touch": {
+      "price": 1.4399,
+      "dates": [
+        "2026-12-15",
+        "2026-12-18"
+      ]
+    },
+    "stop_shelf_h4": {
+      "price": 1.4326,
+      "touches": 2
+    },
+    "tp1_h4": {
+      "price": 1.4542,
+      "touches": 2,
+      "dates": [
+        "2025-01-31",
+        "2025-03-11"
+      ]
+    },
+    "tp2_h4": {
+      "price": 1.472,
+      "touches": 2,
+      "dates": [
+        "2025-02-03",
+        "2025-02-03"
+      ]
+    }
+  },
+  "sizing": {
+    "account_usd": 10000,
+    "risk_pct": 0.01,
+    "risk_budget_usd": 100.0,
+    "stop_distance_pips": 80.0,
+    "pip_size_jpy": 0.0001,
+    "contract_size": 100000,
+    "usd_jpy_derived": 1.4423,
+    "pip_value_usd_per_lot": 6.933,
+    "risk_per_lot_usd": 554.64,
+    "raw_lots": 0.1803,
+    "rounded_lots": 0.18,
+    "planned_risk_usd": 99.84
+  },
+  "weekend_deadlines": {
+    "new_york_close_convention": "Thursday 5:00 p.m. New York Time (EST, UTC-5) \u2014 Christmas Eve early close",
+    "close_utc": "2026-12-24 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (EST applies)",
+    "pending_order_expiry": "23:00 PKT Thursday 24 Dec (18:00 UTC) = 4 h before Christmas closure",
+    "position_close": "01:00 PKT Friday 25 Dec (20:00 UTC) = 2 h before Christmas closure",
+    "status": "verified"
+  }
+}

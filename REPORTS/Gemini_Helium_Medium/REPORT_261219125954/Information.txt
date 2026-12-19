@@ -1,0 +1,39 @@
+1. Post URL: https://www.stockforexhub.com/2026/12/usdcad-cot-report-weekly-analysis-forecast-1219.html
+
+2. Short Description: Weekly Forex COT report: USDCAD Buy Limit (1.4370-1.4400) based on institutional divergence, 53.56 score separation, and strict 1% risk controls.
+
+3. Suggested Labels: Forex, COT Report, USDCAD, US Dollar, Canadian Dollar, CFTC, Currency Strength, Technical Analysis, Trading Strategy, Risk Management
+
+4. Blog Post Title: USDCAD COT Report | Weekly Analysis & Forecast | 19 December 2026
+
+5. Archive.org Description:
+<img src="https://archive.org/download/usdcad-cot-report-weekly-analysis-forecast-1219/post-title-image.png" alt="Title Image - USDCAD COT Report | Weekly Analysis & Forecast | 19 December 2026" title="Title Image - USDCAD COT Report | Weekly Analysis & Forecast | 19 December 2026" style="max-width:100%; height:auto;" />
+<p>This institutional research report delivers the comprehensive quantitative Commitments of Traders (COT) analysis for the trading week of 19 December 2026, analyzing CME non-commercial futures positioning as of Wednesday, 16 December 2026 (released Friday, 18 December 2026, 15:30 EST; 2-day lag). The proprietary eight-currency strength model identifies a clear institutional divergence favoring the US Dollar (+17.18) against the Canadian Dollar (-36.38), establishing BUY USDCAD as the Rank-1 primary trade candidate with an absolute score separation of 53.56 points. The publication provides full mathematical derivations, a complete 28-pair relative valuation matrix, and an institutional execution strategy calibrated to strict 1.00% capital preservation standards.</p>
+<p>Technical confluence across daily and H4 charts establishes a conditional Buy Limit order within the 1.4370–1.4400 structural demand pullback zone, featuring an 80.0-pip stop loss at 1.4320 and dual profit targets at 1.4560 (TP1, 2.00x RR) and 1.4720 (TP2, 4.00x RR). Position sizing is conservatively truncated to 0.18 standard lots on a $10,000 baseline account, incorporating explicit positive carry disclosures (+0.35 pips/day), cross-asset macro veto triggers, and operational Christmas-closure execution protocols ahead of US Final GDP and Canada Monthly GDP. Read the full interactive article, tables, and economic calendar context at <a href="https://www.stockforexhub.com/2026/12/usdcad-cot-report-weekly-analysis-forecast-1219.html">StockForexHub Weekly COT Outlook</a>.</p>
+
+6. Archive.org Image Heading: Title Image - USDCAD COT Report | Weekly Analysis & Forecast | 19 Dec 2026
+
+7. Image Creator: StockForexHub.Com Archive
+
+8. Report Creator: StockForexHub.Com
+
+9. Archive PDF URL: https://archive.org/download/usdcad-cot-report-weekly-analysis-forecast-1219/report.pdf
+
+10. Archive URL: https://archive.org/details/usdcad-cot-report-weekly-analysis-forecast-1219
+
+11. Images:
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart1_currency_strength.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart2_cot_npi_comparison.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart3_pair_separation.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart4_technical_trade_plan.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart1_currency_strength.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart2_cot_npi_comparison.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart3_pair_separation.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart4_technical_trade_plan.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart1_currency_strength.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart2_cot_npi_comparison.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart3_pair_separation.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/charts/chart4_technical_trade_plan.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/post-title-image.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/post-title-image.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/REPORTS/Gemini_Helium_Medium/REPORT_261219125954/post-title-image.webp

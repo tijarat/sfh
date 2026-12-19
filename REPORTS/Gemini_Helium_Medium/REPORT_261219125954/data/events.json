@@ -1,0 +1,73 @@
+{
+  "week_start_date": "2026-12-21",
+  "week_end_date": "2026-12-25",
+  "leading_currencies": [
+    "USD",
+    "CAD"
+  ],
+  "weekend_deadlines": {
+    "new_york_close_convention": "Thursday 5:00 p.m. New York Time (EST, UTC-5) \u2014 Christmas Eve early close",
+    "close_utc": "2026-12-24 22:00 UTC",
+    "us_dst_ends": "2026-11-01 (EST applies)",
+    "pending_order_expiry": "23:00 PKT Thursday 24 Dec (18:00 UTC) = 4 h before Christmas closure",
+    "position_close": "01:00 PKT Friday 25 Dec (20:00 UTC) = 2 h before Christmas closure",
+    "status": "verified"
+  },
+  "events": [
+    {
+      "date": "22 Dec",
+      "event": "US Final GDP (Q3 Annualized)",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Tuesday 22 December 2026 18:30 PKT",
+      "verified": true,
+      "source": "BEA bea.gov"
+    },
+    {
+      "date": "23 Dec",
+      "event": "Canada Monthly GDP (MoM)",
+      "currency": "CAD",
+      "impact": "High",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Wednesday 23 December 2026 18:30 PKT",
+      "verified": true,
+      "source": "StatCan statcan.gc.ca"
+    },
+    {
+      "date": "23 Dec",
+      "event": "US Core PCE Price Index & Durable Goods",
+      "currency": "USD",
+      "impact": "High",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Wednesday 23 December 2026 18:30 PKT",
+      "verified": true,
+      "source": "BEA bea.gov"
+    },
+    {
+      "date": "24 Dec",
+      "event": "US Initial Jobless Claims",
+      "currency": "USD",
+      "impact": "Medium",
+      "time_local": "08:30",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Thursday 24 December 2026 18:30 PKT",
+      "verified": true,
+      "source": "DOL dol.gov"
+    },
+    {
+      "date": "25 Dec",
+      "event": "Christmas Day (US & Canada Markets Closed)",
+      "currency": "USD",
+      "impact": "Low",
+      "time_local": "All Day",
+      "local_tz": "EST (UTC-5)",
+      "pkt": "Friday 25 December 2026 All Day",
+      "verified": true,
+      "source": "SIFMA sifma.org"
+    }
+  ]
+}

@@ -218,11 +218,12 @@ def main():
     zone = (fmt + "-" + fmt).format(*plan["entry_zone"])
     filled = plan["distance_current_to_entry_pips"] <= 0
     entry_state = "limit order, filled" if filled else "limit order, not filled"
+    as_of_weekday = __import__("datetime").date.fromisoformat(scores["as_of_date"]).strftime("%A")
     tokens = {
         "_note": "Weekly run: replace every value below from the validated model outputs. Never edit master_6page.html.",
         "meta": {
             "publication_date": publication_date,
-            "as_of_label": f"{int(scores['as_of_date'][8:10])} {MONTHS[int(scores['as_of_date'][5:7]) - 1]} {scores['as_of_date'][:4]} (Tuesday Snapshot)",
+            "as_of_label": f"{int(scores['as_of_date'][8:10])} {MONTHS[int(scores['as_of_date'][5:7]) - 1]} {scores['as_of_date'][:4]} ({as_of_weekday} Snapshot)",
             "as_of_iso": scores["as_of_date"],
             "previous_as_of_iso": scores["previous_as_of_date"],
             "release_label": release_label,

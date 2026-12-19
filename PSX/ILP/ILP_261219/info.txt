@@ -1,0 +1,25 @@
+1. Title: Interloop Limited(ILP): Stock Analysis & Research Report
+2. Labels: PSX, Stock Analysis, ILP, Interloop Limited, Textile Composite, Hosiery, Denim, Apparel Exports, Nike Supplier, ESG Pakistan, Equity Research, Dividend Stocks
+3. Search Description: Deep research on Interloop Limited (PSX: ILP): FY26 PAT +120%, Q1 FY27 EPS Rs 3.04 (+54%), 1B-pair hosiery moat, PKR 119 Fair Value & buy guide.
+4. Two Html Paragraph with h2 Heading for archive.org description and link to blogpost url:
+<h2>Interloop Limited (PSX: ILP) Institutional Equity Research & Valuation Report</h2>
+<img src="https://archive.org/download/ilp-sfh-1219/interloop-ilp-title-image.webp" alt="ILP Analysis"></img>
+<p>Comprehensive forensic equity research and long-term investment valuation analysis on Interloop Limited (PSX: ILP), Pakistan's largest listed textile composite exporter and global partner to Nike and Adidas. This institutional research dossier evaluates ILP's FY26 recovery (revenue PKR 187.7B, PAT +120% YoY), Q1 FY27 surge (revenue PKR 50.75B, PAT +52-54% YoY), hosiery/denim/apparel capacity expansions, LEED Platinum & AWS Gold ESG leadership, PKR 6.5B CapEx plan, and our PKR 119.00 Fair Value (15.5% discount at PKR 100.50). Download the complete DOCX and PDF research dossier.</p>
+<p>Read the complete in-depth equity valuation report on StockForexHub: <a href="https://www.stockforexhub.com/2026/12/interloop-ilp-stock-analysis.html">https://www.stockforexhub.com/2026/12/interloop-ilp-stock-analysis.html</a>.</p>
+5. Slug for archive.org : "https://archive.org/details/interloop-ilp-stock-analysis"
+6. Slug for BlogPost : "https://www.stockforexhub.com/2026/12/interloop-ilp-stock-analysis.html"
+7. Slug for Title Image : "https://archive.org/download/ilp-sfh-1219/interloop-ilp-title-banner.jpg"
+8. Archive Image Title: "Title Image : Interloop Limited(ILP): Stock Analysis & Research Report"
+9. Slug for Images : 
+	https://archive.org/download/ilp-sfh-1219/interloop-ilp-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-banner.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-banner.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-banner.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-image.jpg
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-image.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/interloop-ilp-title-image.webp
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/chart1_revenue_pat.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/chart2_segments_capacity.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/chart3_peer_comparison.png
+	https://raw.githubusercontent.com/tijarat/sfh/main/PSX/ILP/ILP_261219/chart4_valuation_dividends.png
+10. Creator : StockForexHub.Com Archive
